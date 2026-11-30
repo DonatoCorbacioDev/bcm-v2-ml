@@ -1,0 +1,240 @@
+{
+  "name": "rules_baseline",
+  "createdAt": "20261130T165254Z",
+  "config": {
+    "extractor": "ContractTermsExtractor (Java, rules)",
+    "corpusSha256": "74b2246db0d2a1f33e09af9459a2ef4a555c6f22bc3e90e259099761ae34d5f2",
+    "extractorSourceSha256": "d30d9c765a3fec6f7d2c56d6d1a59e962785d88d28a679748acc1f670a5af3b4"
+  },
+  "results": {
+    "sviluppo (dev + dev2)": {
+      "cases": 42,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 30,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 12,
+          "critical_errors": 0
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 19,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 23,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 18,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 24,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 17,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 25,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 15,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 27,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 99,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 111,
+          "critical_errors": 0
+        }
+      ],
+      "latency": {
+        "mean_ms": 1.0284047619047618,
+        "p50_ms": 0.6105,
+        "p95_ms": 3.486,
+        "max_ms": 7.373
+      },
+      "critical_mistakes": []
+    },
+    "cieco holdout": {
+      "cases": 10,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 7,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 3,
+          "critical_errors": 0
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 4,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 6,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 5,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 5,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 0.5,
+          "right": 1,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 8,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 2,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 8,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 1.0,
+          "recall": 0.95,
+          "right": 19,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 30,
+          "critical_errors": 0
+        }
+      ],
+      "latency": {
+        "mean_ms": 0.2488,
+        "p50_ms": 0.2445,
+        "p95_ms": 0.462,
+        "max_ms": 0.462
+      },
+      "critical_mistakes": []
+    },
+    "cieco holdout3 (gia' visto)": {
+      "cases": 20,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 0.8,
+          "recall": 0.471,
+          "right": 8,
+          "wrong_or_invented": 2,
+          "missed": 7,
+          "right_abstentions": 3,
+          "critical_errors": 2
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 0.667,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 3,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 0.6,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 4,
+          "right_abstentions": 10,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 0.875,
+          "right": 7,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 12,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 0.625,
+          "right": 5,
+          "wrong_or_invented": 0,
+          "missed": 3,
+          "right_abstentions": 12,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 0.941,
+          "recall": 0.615,
+          "right": 32,
+          "wrong_or_invented": 2,
+          "missed": 18,
+          "right_abstentions": 48,
+          "critical_errors": 2
+        }
+      ],
+      "latency": {
+        "mean_ms": 0.6715500000000001,
+        "p50_ms": 0.543,
+        "p95_ms": 1.293,
+        "max_ms": 1.316
+      },
+      "critical_mistakes": [
+        {
+          "case": "h3-05",
+          "field": "AUTO_RENEW",
+          "got": "false",
+          "expected": "true"
+        },
+        {
+          "case": "h3-13",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": "false"
+        }
+      ]
+    }
+  }
+}

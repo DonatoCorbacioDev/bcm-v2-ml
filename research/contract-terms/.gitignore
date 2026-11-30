@@ -1,0 +1,15 @@
+# Contract-terms research: what must never reach Git.
+
+# Real contracts, as received: they stay on the owner's machine. Only their
+# anonymized text and labels may be committed (see README, "Privacy").
+data/private/
+data/pdf/raw/
+*.pdf
+!data/pdf/anonymized/*.pdf
+
+# Model outputs on real (even anonymized) documents are reviewed before any commit.
+results/*.local.json
+
+# Notebook and Python leftovers.
+.ipynb_checkpoints/
+__pycache__/

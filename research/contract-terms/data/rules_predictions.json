@@ -1,0 +1,1129 @@
+{
+  "meta" : {
+    "generatedAt" : "2026-11-30T16:49:24.775013700Z",
+    "corpusSha256" : "74b2246db0d2a1f33e09af9459a2ef4a555c6f22bc3e90e259099761ae34d5f2",
+    "extractorSourceSha256" : "d30d9c765a3fec6f7d2c56d6d1a59e962785d88d28a679748acc1f670a5af3b4",
+    "note" : "Rule-based ContractTermsExtractor, unchanged; values as the extractor returns them."
+  },
+  "cases" : [ {
+    "id" : "dev-01-classic",
+    "split" : "dev",
+    "elapsedMicros" : 7373,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente rinnov",
+      "sentence" : "Il presente contratto ha durata di dodici mesi e si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da comunicarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "90 giorni",
+      "sentence" : "Il presente contratto ha durata di dodici mesi e si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da comunicarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per un ulteriore anno",
+      "sentence" : "Il presente contratto ha durata di dodici mesi e si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da comunicarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    } ]
+  }, {
+    "id" : "dev-02-months-notice",
+    "split" : "dev",
+    "elapsedMicros" : 3486,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova tacitamente",
+      "sentence" : "Alla scadenza il contratto si rinnova tacitamente di anno in anno, salvo disdetta inviata con un preavviso di tre mesi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "3 mesi",
+      "sentence" : "Alla scadenza il contratto si rinnova tacitamente di anno in anno, salvo disdetta inviata con un preavviso di tre mesi."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "di anno in anno",
+      "sentence" : "Alla scadenza il contratto si rinnova tacitamente di anno in anno, salvo disdetta inviata con un preavviso di tre mesi."
+    } ]
+  }, {
+    "id" : "dev-03-words-and-digits",
+    "split" : "dev",
+    "elapsedMicros" : 787,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "In mancanza di disdetta",
+      "sentence" : "In mancanza di disdetta, da inviarsi con raccomandata A/R con un preavviso di sessanta (60) giorni, il contratto si rinnoverà automaticamente per periodi di 12 mesi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "60 giorni",
+      "sentence" : "In mancanza di disdetta, da inviarsi con raccomandata A/R con un preavviso di sessanta (60) giorni, il contratto si rinnoverà automaticamente per periodi di 12 mesi."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per periodi di 12 mesi",
+      "sentence" : "In mancanza di disdetta, da inviarsi con raccomandata A/R con un preavviso di sessanta (60) giorni, il contratto si rinnoverà automaticamente per periodi di 12 mesi."
+    } ]
+  }, {
+    "id" : "dev-04-no-renewal",
+    "split" : "dev",
+    "elapsedMicros" : 708,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "escluso ogni rinnov",
+      "sentence" : "È escluso ogni rinnovo tacito."
+    } ]
+  }, {
+    "id" : "dev-05-not-renewed",
+    "split" : "dev",
+    "elapsedMicros" : 372,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "non si rinnov",
+      "sentence" : "Il presente accordo non si rinnova tacitamente: eventuali proroghe dovranno essere concordate per iscritto tra le parti."
+    } ]
+  }, {
+    "id" : "dev-06-withdrawal-only",
+    "split" : "dev",
+    "elapsedMicros" : 182,
+    "proposed" : [ ]
+  }, {
+    "id" : "dev-07-dates-dal-al",
+    "split" : "dev",
+    "elapsedMicros" : 560,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-01-01",
+      "asWritten" : "dal 1 gennaio 2026 al 31 dicembre 2026",
+      "sentence" : "Il contratto ha validità dal 1 gennaio 2026 al 31 dicembre 2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-12-31",
+      "asWritten" : "dal 1 gennaio 2026 al 31 dicembre 2026",
+      "sentence" : "Il contratto ha validità dal 1 gennaio 2026 al 31 dicembre 2026."
+    } ]
+  }, {
+    "id" : "dev-08-dates-decorrenza",
+    "split" : "dev",
+    "elapsedMicros" : 662,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "decorre dal 01/03/2026",
+      "sentence" : "Il servizio decorre dal 01/03/2026 e il contratto avrà scadenza il 28/02/2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "avrà scadenza il 28/02/2027",
+      "sentence" : "Il servizio decorre dal 01/03/2026 e il contratto avrà scadenza il 28/02/2027."
+    } ]
+  }, {
+    "id" : "dev-09-scadenza-il",
+    "split" : "dev",
+    "elapsedMicros" : 321,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-04-15",
+      "asWritten" : "entra in vigore il 15 aprile 2026",
+      "sentence" : "Il presente contratto entra in vigore il 15 aprile 2026 e scadrà il 14 aprile 2028."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2028-04-14",
+      "asWritten" : "scadrà il 14 aprile 2028",
+      "sentence" : "Il presente contratto entra in vigore il 15 aprile 2026 e scadrà il 14 aprile 2028."
+    } ]
+  }, {
+    "id" : "dev-10-ordinal-day",
+    "split" : "dev",
+    "elapsedMicros" : 294,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-07-01",
+      "asWritten" : "Con decorrenza dal 1° luglio 2026",
+      "sentence" : "Con decorrenza dal 1° luglio 2026 e fino al 30 giugno 2027, il Fornitore erogherà il servizio di manutenzione."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-06-30",
+      "asWritten" : "fino al 30 giugno 2027",
+      "sentence" : "Con decorrenza dal 1° luglio 2026 e fino al 30 giugno 2027, il Fornitore erogherà il servizio di manutenzione."
+    } ]
+  }, {
+    "id" : "dev-11-biennio",
+    "split" : "dev",
+    "elapsedMicros" : 370,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "Salvo disdetta",
+      "sentence" : "Salvo disdetta da inviarsi almeno sei mesi prima della scadenza, il contratto si intenderà rinnovato per un ulteriore biennio."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "180",
+      "asWritten" : "6 mesi",
+      "sentence" : "Salvo disdetta da inviarsi almeno sei mesi prima della scadenza, il contratto si intenderà rinnovato per un ulteriore biennio."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "24",
+      "asWritten" : "per un ulteriore biennio",
+      "sentence" : "Salvo disdetta da inviarsi almeno sei mesi prima della scadenza, il contratto si intenderà rinnovato per un ulteriore biennio."
+    } ]
+  }, {
+    "id" : "dev-12-original-vs-renewal",
+    "split" : "dev",
+    "elapsedMicros" : 362,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova tacitamente",
+      "sentence" : "Il contratto ha durata di 24 mesi dalla data di sottoscrizione e si rinnova tacitamente per ulteriori 12 mesi, salvo disdetta da comunicare almeno 60 giorni prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "60 giorni",
+      "sentence" : "Il contratto ha durata di 24 mesi dalla data di sottoscrizione e si rinnova tacitamente per ulteriori 12 mesi, salvo disdetta da comunicare almeno 60 giorni prima della scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per ulteriori 12 mesi",
+      "sentence" : "Il contratto ha durata di 24 mesi dalla data di sottoscrizione e si rinnova tacitamente per ulteriori 12 mesi, salvo disdetta da comunicare almeno 60 giorni prima della scadenza."
+    } ]
+  }, {
+    "id" : "dev-13-gg",
+    "split" : "dev",
+    "elapsedMicros" : 846,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà tacitamente",
+      "sentence" : "La disdetta dovrà pervenire alla controparte almeno 30 gg. prima della scadenza; in difetto il contratto si rinnoverà tacitamente per un anno."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "30",
+      "asWritten" : "30 giorni",
+      "sentence" : "La disdetta dovrà pervenire alla controparte almeno 30 gg. prima della scadenza; in difetto il contratto si rinnoverà tacitamente per un anno."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "rinnoverà tacitamente per un anno",
+      "sentence" : "La disdetta dovrà pervenire alla controparte almeno 30 gg. prima della scadenza; in difetto il contratto si rinnoverà tacitamente per un anno."
+    } ]
+  }, {
+    "id" : "dev-14-conflicting-notice",
+    "split" : "dev",
+    "elapsedMicros" : 782,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova tacitamente",
+      "sentence" : "Il contratto si rinnova tacitamente salvo disdetta con preavviso di 90 giorni."
+    } ]
+  }, {
+    "id" : "dev-15-unrelated-numbers",
+    "split" : "dev",
+    "elapsedMicros" : 500,
+    "proposed" : [ ]
+  }, {
+    "id" : "dev-16-uguale-periodo",
+    "split" : "dev",
+    "elapsedMicros" : 456,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "salvo disdetta",
+      "sentence" : "Alla scadenza il contratto si intenderà rinnovato per uguale periodo, salvo disdetta da inviarsi con 90 giorni di preavviso."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "90 giorni",
+      "sentence" : "Alla scadenza il contratto si intenderà rinnovato per uguale periodo, salvo disdetta da inviarsi con 90 giorni di preavviso."
+    } ]
+  }, {
+    "id" : "dev-17-automatic-renewal-noun",
+    "split" : "dev",
+    "elapsedMicros" : 494,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovo automatico",
+      "sentence" : "È previsto il rinnovo automatico del contratto per periodi successivi di un anno, salvo disdetta di una delle parti con preavviso non inferiore a 120 giorni."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "120",
+      "asWritten" : "120 giorni",
+      "sentence" : "È previsto il rinnovo automatico del contratto per periodi successivi di un anno, salvo disdetta di una delle parti con preavviso non inferiore a 120 giorni."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per periodi successivi di un anno",
+      "sentence" : "È previsto il rinnovo automatico del contratto per periodi successivi di un anno, salvo disdetta di una delle parti con preavviso non inferiore a 120 giorni."
+    } ]
+  }, {
+    "id" : "dev-18-dates-dot-format",
+    "split" : "dev",
+    "elapsedMicros" : 246,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-09-01",
+      "asWritten" : "Data di inizio: 01.09.2026",
+      "sentence" : "Data di inizio: 01.09.2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-08-31",
+      "asWritten" : "Data di scadenza: 31.08.2027",
+      "sentence" : "Data di scadenza: 31.08.2027."
+    } ]
+  }, {
+    "id" : "dev-19-invoice-period-dates",
+    "split" : "dev",
+    "elapsedMicros" : 143,
+    "proposed" : [ ]
+  }, {
+    "id" : "dev-20-full-maintenance",
+    "split" : "dev",
+    "elapsedMicros" : 1955,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente rinnov",
+      "sentence" : "Alla scadenza il contratto si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da inviarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "90 giorni",
+      "sentence" : "Alla scadenza il contratto si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da inviarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per un ulteriore anno",
+      "sentence" : "Alla scadenza il contratto si intenderà tacitamente rinnovato per un ulteriore anno, salvo disdetta da inviarsi a mezzo PEC almeno 90 giorni prima della scadenza."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-02-01",
+      "asWritten" : "a decorrere dal 1 febbraio 2026",
+      "sentence" : "Il presente contratto ha durata annuale a decorrere dal 1 febbraio 2026, con scadenza il 31 gennaio 2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-01-31",
+      "asWritten" : "con scadenza il 31 gennaio 2027",
+      "sentence" : "Il presente contratto ha durata annuale a decorrere dal 1 febbraio 2026, con scadenza il 31 gennaio 2027."
+    } ]
+  }, {
+    "id" : "dev-21-full-software",
+    "split" : "dev",
+    "elapsedMicros" : 1449,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova automaticamente",
+      "sentence" : "La licenza si rinnova automaticamente per periodi di 12 mesi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "30",
+      "asWritten" : "30 giorni",
+      "sentence" : "Il Licenziatario può disdire la licenza con preavviso scritto di trenta giorni rispetto alla scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per periodi di 12 mesi",
+      "sentence" : "La licenza si rinnova automaticamente per periodi di 12 mesi."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2025-12-10",
+      "asWritten" : "con decorrenza dal 10/12/2025",
+      "sentence" : "La licenza è concessa per un periodo di 12 mesi con decorrenza dal 10/12/2025."
+    } ]
+  }, {
+    "id" : "dev-22-full-consulting-fixed",
+    "split" : "dev",
+    "elapsedMicros" : 572,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "escluso qualsiasi rinnov",
+      "sentence" : "L'incarico ha durata dal 1 marzo 2026 al 28 febbraio 2027 e cesserà alla scadenza senza necessità di disdetta, essendo escluso qualsiasi rinnovo tacito."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "dal 1 marzo 2026 al 28 febbraio 2027",
+      "sentence" : "L'incarico ha durata dal 1 marzo 2026 al 28 febbraio 2027 e cesserà alla scadenza senza necessità di disdetta, essendo escluso qualsiasi rinnovo tacito."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "dal 1 marzo 2026 al 28 febbraio 2027",
+      "sentence" : "L'incarico ha durata dal 1 marzo 2026 al 28 febbraio 2027 e cesserà alla scadenza senza necessità di disdetta, essendo escluso qualsiasi rinnovo tacito."
+    } ]
+  }, {
+    "id" : "dev2-01",
+    "split" : "dev2",
+    "elapsedMicros" : 1777,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà tacitamente",
+      "sentence" : "Alla scadenza, esso si rinnoverà tacitamente per successivi periodi di dodici mesi, salvo che una delle Parti comunichi all'altra la propria disdetta mediante PEC o lettera raccomandata A/R con un preavviso non inferiore a tre mesi rispetto alla scadenza contrattuale."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "3 mesi",
+      "sentence" : "Alla scadenza, esso si rinnoverà tacitamente per successivi periodi di dodici mesi, salvo che una delle Parti comunichi all'altra la propria disdetta mediante PEC o lettera raccomandata A/R con un preavviso non inferiore a tre mesi rispetto alla scadenza contrattuale."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "periodi di dodici mesi",
+      "sentence" : "Alla scadenza, esso si rinnoverà tacitamente per successivi periodi di dodici mesi, salvo che una delle Parti comunichi all'altra la propria disdetta mediante PEC o lettera raccomandata A/R con un preavviso non inferiore a tre mesi rispetto alla scadenza contrattuale."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "decorre dal 1° marzo 2026",
+      "sentence" : "Il presente contratto di manutenzione degli impianti decorre dal 1° marzo 2026 e termina il 28 febbraio 2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "termina il 28 febbraio 2027",
+      "sentence" : "Il presente contratto di manutenzione degli impianti decorre dal 1° marzo 2026 e termina il 28 febbraio 2027."
+    } ]
+  }, {
+    "id" : "dev2-02",
+    "split" : "dev2",
+    "elapsedMicros" : 809,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "automaticamente rinnov",
+      "sentence" : "La fornitura dei servizi cloud si intenderà automaticamente rinnovata, di biennio in biennio, in assenza di disdetta formalmente comunicata da una delle Parti almeno sessanta giorni prima della scadenza del periodo contrattuale in corso."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "60 giorni",
+      "sentence" : "La fornitura dei servizi cloud si intenderà automaticamente rinnovata, di biennio in biennio, in assenza di disdetta formalmente comunicata da una delle Parti almeno sessanta giorni prima della scadenza del periodo contrattuale in corso."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "24",
+      "asWritten" : "di biennio in biennio",
+      "sentence" : "La fornitura dei servizi cloud si intenderà automaticamente rinnovata, di biennio in biennio, in assenza di disdetta formalmente comunicata da una delle Parti almeno sessanta giorni prima della scadenza del periodo contrattuale in corso."
+    } ]
+  }, {
+    "id" : "dev2-03",
+    "split" : "dev2",
+    "elapsedMicros" : 1823,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente rinnov",
+      "sentence" : "Alla scadenza esso sarà tacitamente rinnovato per un periodo pari a quello iniziale, salvo disdetta di una delle Parti da comunicarsi, a mezzo PEC o raccomandata con avviso di ricevimento, almeno trenta giorni prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "30",
+      "asWritten" : "30 giorni",
+      "sentence" : "Alla scadenza esso sarà tacitamente rinnovato per un periodo pari a quello iniziale, salvo disdetta di una delle Parti da comunicarsi, a mezzo PEC o raccomandata con avviso di ricevimento, almeno trenta giorni prima della scadenza."
+    } ]
+  }, {
+    "id" : "dev2-04",
+    "split" : "dev2",
+    "elapsedMicros" : 706,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "In mancanza di disdetta",
+      "sentence" : "In mancanza di disdetta inviata tramite raccomandata A/R con almeno centoventi giorni di preavviso rispetto alla scadenza, il rapporto si rinnoverà automaticamente per ulteriori annualità."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "120",
+      "asWritten" : "120 giorni",
+      "sentence" : "In mancanza di disdetta inviata tramite raccomandata A/R con almeno centoventi giorni di preavviso rispetto alla scadenza, il rapporto si rinnoverà automaticamente per ulteriori annualità."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "ulteriori annualità",
+      "sentence" : "In mancanza di disdetta inviata tramite raccomandata A/R con almeno centoventi giorni di preavviso rispetto alla scadenza, il rapporto si rinnoverà automaticamente per ulteriori annualità."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-04-01",
+      "asWritten" : "ha inizio il 01/04/2026",
+      "sentence" : "Il contratto di assistenza tecnica ha inizio il 01/04/2026 e scadenza il 31/03/2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-03-31",
+      "asWritten" : "scadenza il 31/03/2027",
+      "sentence" : "Il contratto di assistenza tecnica ha inizio il 01/04/2026 e scadenza il 31/03/2027."
+    } ]
+  }, {
+    "id" : "dev2-05",
+    "split" : "dev2",
+    "elapsedMicros" : 652,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente prorog",
+      "sentence" : "Alla naturale scadenza il presente accordo di fornitura si intenderà tacitamente prorogato per ulteriori periodi semestrali, salvo disdetta comunicata per iscritto."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "6",
+      "asWritten" : "periodi semestrali",
+      "sentence" : "Alla naturale scadenza il presente accordo di fornitura si intenderà tacitamente prorogato per ulteriori periodi semestrali, salvo disdetta comunicata per iscritto."
+    } ]
+  }, {
+    "id" : "dev2-06",
+    "split" : "dev2",
+    "elapsedMicros" : 501,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovato tacitamente",
+      "sentence" : "Il servizio di hosting dedicato sarà rinnovato tacitamente alla scadenza per successivi periodi annuali, salvo disdetta comunicata secondo le modalità previste nelle condizioni generali."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "periodi annuali",
+      "sentence" : "Il servizio di hosting dedicato sarà rinnovato tacitamente alla scadenza per successivi periodi annuali, salvo disdetta comunicata secondo le modalità previste nelle condizioni generali."
+    } ]
+  }, {
+    "id" : "dev2-07",
+    "split" : "dev2",
+    "elapsedMicros" : 683,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà di diritto",
+      "sentence" : "Il rapporto si rinnoverà di diritto per uguale periodo qualora nessuna delle Parti faccia pervenire all'altra, entro il termine di novanta giorni antecedenti la scadenza, formale comunicazione di disdetta."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "90 giorni",
+      "sentence" : "Il rapporto si rinnoverà di diritto per uguale periodo qualora nessuna delle Parti faccia pervenire all'altra, entro il termine di novanta giorni antecedenti la scadenza, formale comunicazione di disdetta."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-07-01",
+      "asWritten" : "dal 1° luglio 2026 al 30 giugno 2028",
+      "sentence" : "La durata del contratto di consulenza continuativa è stabilita dal 1° luglio 2026 al 30 giugno 2028."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2028-06-30",
+      "asWritten" : "dal 1° luglio 2026 al 30 giugno 2028",
+      "sentence" : "La durata del contratto di consulenza continuativa è stabilita dal 1° luglio 2026 al 30 giugno 2028."
+    } ]
+  }, {
+    "id" : "dev2-08",
+    "split" : "dev2",
+    "elapsedMicros" : 572,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovo tacito",
+      "sentence" : "Le Parti convengono che il servizio di noleggio delle apparecchiature informatiche, giunto alla propria scadenza, proseguirà mediante rinnovo tacito di tre mesi in tre mesi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "30",
+      "asWritten" : "1 mese",
+      "sentence" : "La disdetta dovrà essere comunicata almeno un mese prima del termine del trimestre contrattuale interessato."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "3",
+      "asWritten" : "di tre mesi in tre mesi",
+      "sentence" : "Le Parti convengono che il servizio di noleggio delle apparecchiature informatiche, giunto alla propria scadenza, proseguirà mediante rinnovo tacito di tre mesi in tre mesi."
+    } ]
+  }, {
+    "id" : "dev2-09",
+    "split" : "dev2",
+    "elapsedMicros" : 616,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova automaticamente",
+      "sentence" : "Il presente accordo quadro per la manutenzione delle attrezzature si rinnova automaticamente di anno in anno, fatta salva la facoltà di ciascuna Parte di impedirne il rinnovo mediante disdetta da inviare all'altra almeno quarantacinque giorni prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "45",
+      "asWritten" : "45 giorni",
+      "sentence" : "Il presente accordo quadro per la manutenzione delle attrezzature si rinnova automaticamente di anno in anno, fatta salva la facoltà di ciascuna Parte di impedirne il rinnovo mediante disdetta da inviare all'altra almeno quarantacinque giorni prima della scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "di anno in anno",
+      "sentence" : "Il presente accordo quadro per la manutenzione delle attrezzature si rinnova automaticamente di anno in anno, fatta salva la facoltà di ciascuna Parte di impedirne il rinnovo mediante disdetta da inviare all'altra almeno quarantacinque giorni prima della scadenza."
+    } ]
+  }, {
+    "id" : "dev2-10",
+    "split" : "dev2",
+    "elapsedMicros" : 1925,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "salvo disdetta",
+      "sentence" : "Alla scadenza, salvo disdetta, si rinnoverà tacitamente per periodi successivi di due anni ciascuno."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "180",
+      "asWritten" : "6 mesi",
+      "sentence" : "La Parte che intenda evitare il rinnovo dovrà far pervenire all'altra apposita comunicazione scritta almeno sei mesi prima della scadenza del periodo in corso."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "24",
+      "asWritten" : "per periodi successivi di due anni",
+      "sentence" : "Alla scadenza, salvo disdetta, si rinnoverà tacitamente per periodi successivi di due anni ciascuno."
+    } ]
+  }, {
+    "id" : "dev2-11",
+    "split" : "dev2",
+    "elapsedMicros" : 813,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "automaticamente prorog",
+      "sentence" : "Decorso tale periodo, il rapporto sarà automaticamente prorogato per una durata uguale a quella originariamente convenuta, salvo che una delle Parti manifesti la volontà di non proseguire mediante comunicazione scritta di disdetta da recapitarsi anteriormente alla scadenza."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "decorre dal giorno 1.3.2026",
+      "sentence" : "La collaborazione per i servizi di assistenza applicativa decorre dal giorno 1.3.2026 e avrà termine il 28.2.2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "avrà termine il 28.2.2027",
+      "sentence" : "La collaborazione per i servizi di assistenza applicativa decorre dal giorno 1.3.2026 e avrà termine il 28.2.2027."
+    } ]
+  }, {
+    "id" : "dev2-12",
+    "split" : "dev2",
+    "elapsedMicros" : 598,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnova tacitamente",
+      "sentence" : "Alla scadenza il servizio si rinnova tacitamente per successivi periodi di un mese, salvo disdetta da comunicarsi mediante posta elettronica certificata con almeno quindici giorni di preavviso."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "15",
+      "asWritten" : "15 giorni",
+      "sentence" : "Alla scadenza il servizio si rinnova tacitamente per successivi periodi di un mese, salvo disdetta da comunicarsi mediante posta elettronica certificata con almeno quindici giorni di preavviso."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "1",
+      "asWritten" : "periodi di un mese",
+      "sentence" : "Alla scadenza il servizio si rinnova tacitamente per successivi periodi di un mese, salvo disdetta da comunicarsi mediante posta elettronica certificata con almeno quindici giorni di preavviso."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-09-15",
+      "asWritten" : "decorre dal 15/09/2026",
+      "sentence" : "Il presente contratto di assistenza telefonica decorre dal 15/09/2026 e scade il 14/10/2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-10-14",
+      "asWritten" : "scade il 14/10/2026",
+      "sentence" : "Il presente contratto di assistenza telefonica decorre dal 15/09/2026 e scade il 14/10/2026."
+    } ]
+  }, {
+    "id" : "dev2-13",
+    "split" : "dev2",
+    "elapsedMicros" : 4534,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "escluso ogni meccanismo di rinnov",
+      "sentence" : "È espressamente escluso ogni meccanismo di rinnovo tacito o proroga automatica."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-01-01",
+      "asWritten" : "ha inizio il 01/01/2026",
+      "sentence" : "Il contratto ha inizio il 01/01/2026 e termina inderogabilmente il 31/12/2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-12-31",
+      "asWritten" : "termina inderogabilmente il 31/12/2026",
+      "sentence" : "Il contratto ha inizio il 01/01/2026 e termina inderogabilmente il 31/12/2026."
+    } ]
+  }, {
+    "id" : "dev2-14",
+    "split" : "dev2",
+    "elapsedMicros" : 344,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "escludono espressamente il rinnov",
+      "sentence" : "Le Parti escludono espressamente il rinnovo tacito."
+    } ]
+  }, {
+    "id" : "dev2-15",
+    "split" : "dev2",
+    "elapsedMicros" : 472,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "non sarà soggetto a prorog",
+      "sentence" : "Le Parti convengono che il contratto non sarà soggetto a proroga automatica né a rinnovo tacito."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-02-10",
+      "asWritten" : "decorre dal 10 febbraio 2026",
+      "sentence" : "L'incarico professionale per la predisposizione del piano di continuità operativa decorre dal 10 febbraio 2026 e termina il 9 maggio 2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-05-09",
+      "asWritten" : "termina il 9 maggio 2026",
+      "sentence" : "L'incarico professionale per la predisposizione del piano di continuità operativa decorre dal 10 febbraio 2026 e termina il 9 maggio 2026."
+    } ]
+  }, {
+    "id" : "dev2-16",
+    "split" : "dev2",
+    "elapsedMicros" : 380,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "Non è previsto alcun rinnov",
+      "sentence" : "Non è previsto alcun rinnovo automatico, né le prestazioni potranno essere prorogate tacitamente."
+    } ]
+  }, {
+    "id" : "dev2-17",
+    "split" : "dev2",
+    "elapsedMicros" : 1071,
+    "proposed" : [ ]
+  }, {
+    "id" : "dev2-18",
+    "split" : "dev2",
+    "elapsedMicros" : 422,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-10-01",
+      "asWritten" : "avrà inizio il 01/10/2026",
+      "sentence" : "Il presente accordo per l'erogazione di servizi di formazione aziendale avrà inizio il 01/10/2026 e terminerà il 30/09/2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-09-30",
+      "asWritten" : "terminerà il 30/09/2027",
+      "sentence" : "Il presente accordo per l'erogazione di servizi di formazione aziendale avrà inizio il 01/10/2026 e terminerà il 30/09/2027."
+    } ]
+  }, {
+    "id" : "dev2-19",
+    "split" : "dev2",
+    "elapsedMicros" : 605,
+    "proposed" : [ ]
+  }, {
+    "id" : "dev2-20",
+    "split" : "dev2",
+    "elapsedMicros" : 970,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-06-01",
+      "asWritten" : "decorre dal 1° giugno 2026",
+      "sentence" : "Il presente contratto decorre dal 1° giugno 2026 e ha durata di diciotto mesi."
+    } ]
+  }, {
+    "id" : "ho-01",
+    "split" : "holdout",
+    "elapsedMicros" : 290,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente prorog",
+      "sentence" : "Il contratto si intende tacitamente prorogato di dodici mesi in dodici mesi qualora nessuna delle parti comunichi disdetta almeno due mesi prima della scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "2 mesi",
+      "sentence" : "Il contratto si intende tacitamente prorogato di dodici mesi in dodici mesi qualora nessuna delle parti comunichi disdetta almeno due mesi prima della scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "di dodici mesi in dodici mesi",
+      "sentence" : "Il contratto si intende tacitamente prorogato di dodici mesi in dodici mesi qualora nessuna delle parti comunichi disdetta almeno due mesi prima della scadenza."
+    } ]
+  }, {
+    "id" : "ho-02",
+    "split" : "holdout",
+    "elapsedMicros" : 150,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "rinnovo del presente contratto non è automatico",
+      "sentence" : "Il rinnovo del presente contratto non è automatico e dovrà essere formalizzato con apposito atto scritto."
+    } ]
+  }, {
+    "id" : "ho-03",
+    "split" : "holdout",
+    "elapsedMicros" : 116,
+    "proposed" : [ {
+      "field" : "END_DATE",
+      "value" : "2029-09-30",
+      "asWritten" : "sino al 30 settembre 2029",
+      "sentence" : "Il presente contratto avrà efficacia dal 1 ottobre 2026 sino al 30 settembre 2029."
+    } ]
+  }, {
+    "id" : "ho-04",
+    "split" : "holdout",
+    "elapsedMicros" : 196,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "Salvo disdetta",
+      "sentence" : "Salvo disdetta da inviarsi con lettera raccomandata entro 90 giorni dalla scadenza, il contratto si rinnoverà per un altro anno."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per un altro anno",
+      "sentence" : "Salvo disdetta da inviarsi con lettera raccomandata entro 90 giorni dalla scadenza, il contratto si rinnoverà per un altro anno."
+    } ]
+  }, {
+    "id" : "ho-05",
+    "split" : "holdout",
+    "elapsedMicros" : 143,
+    "proposed" : [ ]
+  }, {
+    "id" : "ho-06",
+    "split" : "holdout",
+    "elapsedMicros" : 316,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovi tacitamente",
+      "sentence" : "Le parti convengono che il contratto si rinnovi tacitamente per periodi di un anno, salvo disdetta da comunicarsi con un preavviso di almeno 45 giorni."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "45",
+      "asWritten" : "45 giorni",
+      "sentence" : "Le parti convengono che il contratto si rinnovi tacitamente per periodi di un anno, salvo disdetta da comunicarsi con un preavviso di almeno 45 giorni."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per periodi di un anno",
+      "sentence" : "Le parti convengono che il contratto si rinnovi tacitamente per periodi di un anno, salvo disdetta da comunicarsi con un preavviso di almeno 45 giorni."
+    } ]
+  }, {
+    "id" : "ho-07",
+    "split" : "holdout",
+    "elapsedMicros" : 462,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "in assenza di disdetta",
+      "sentence" : "Alla scadenza, in assenza di disdetta comunicata con preavviso di 60 giorni, il contratto si intenderà rinnovato per un ulteriore anno."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "60 giorni",
+      "sentence" : "Alla scadenza, in assenza di disdetta comunicata con preavviso di 60 giorni, il contratto si intenderà rinnovato per un ulteriore anno."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per un ulteriore anno",
+      "sentence" : "Alla scadenza, in assenza di disdetta comunicata con preavviso di 60 giorni, il contratto si intenderà rinnovato per un ulteriore anno."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-12-31",
+      "asWritten" : "scade il 31/12/2026",
+      "sentence" : "Il contratto scade il 31/12/2026."
+    } ]
+  }, {
+    "id" : "ho-08",
+    "split" : "holdout",
+    "elapsedMicros" : 204,
+    "proposed" : [ ]
+  }, {
+    "id" : "ho-09",
+    "split" : "holdout",
+    "elapsedMicros" : 285,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "Non è previsto alcun rinnov",
+      "sentence" : "Non è previsto alcun rinnovo tacito."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2027-01-01",
+      "asWritten" : "a partire dal 1 gennaio 2027",
+      "sentence" : "La durata del servizio è di 36 mesi a partire dal 1 gennaio 2027."
+    } ]
+  }, {
+    "id" : "ho-10",
+    "split" : "holdout",
+    "elapsedMicros" : 326,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà automaticamente",
+      "sentence" : "Il contratto si rinnoverà automaticamente di anno in anno, salvo disdetta da inviarsi con PEC almeno 120 giorni prima della data di scadenza."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "120",
+      "asWritten" : "120 giorni",
+      "sentence" : "Il contratto si rinnoverà automaticamente di anno in anno, salvo disdetta da inviarsi con PEC almeno 120 giorni prima della data di scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "di anno in anno",
+      "sentence" : "Il contratto si rinnoverà automaticamente di anno in anno, salvo disdetta da inviarsi con PEC almeno 120 giorni prima della data di scadenza."
+    } ]
+  }, {
+    "id" : "h3-01",
+    "split" : "holdout3",
+    "elapsedMicros" : 671,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "decorre dal 1° marzo 2026",
+      "sentence" : "Il presente accordo di manutenzione degli impianti decorre dal 1° marzo 2026 e termina il 28 febbraio 2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "termina il 28 febbraio 2027",
+      "sentence" : "Il presente accordo di manutenzione degli impianti decorre dal 1° marzo 2026 e termina il 28 febbraio 2027."
+    } ]
+  }, {
+    "id" : "h3-02",
+    "split" : "holdout3",
+    "elapsedMicros" : 526,
+    "proposed" : [ ]
+  }, {
+    "id" : "h3-03",
+    "split" : "holdout3",
+    "elapsedMicros" : 1293,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà tacitamente",
+      "sentence" : "In mancanza di tempestiva manifestazione contraria, il servizio di assistenza sistemistica resterà operativo anche dopo il termine originario e il contratto si rinnoverà tacitamente per un periodo di durata identica a quello inizialmente convenuto."
+    } ]
+  }, {
+    "id" : "h3-04",
+    "split" : "holdout3",
+    "elapsedMicros" : 920,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "prorogata automaticamente",
+      "sentence" : "Ove nessuna delle parti provveda a denunciarne la cessazione con almeno quarantacinque giorni di anticipo, la convenzione sarà prorogata automaticamente di sei mesi in sei mesi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "45",
+      "asWritten" : "45 giorni",
+      "sentence" : "Ove nessuna delle parti provveda a denunciarne la cessazione con almeno quarantacinque giorni di anticipo, la convenzione sarà prorogata automaticamente di sei mesi in sei mesi."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "6",
+      "asWritten" : "di sei mesi in sei mesi",
+      "sentence" : "Ove nessuna delle parti provveda a denunciarne la cessazione con almeno quarantacinque giorni di anticipo, la convenzione sarà prorogata automaticamente di sei mesi in sei mesi."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-03-01",
+      "asWritten" : "ha inizio il giorno 1.3.2026",
+      "sentence" : "La convenzione per la fornitura continuativa di materiali di consumo ha inizio il giorno 1.3.2026 e scade il 28.2.2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-02-28",
+      "asWritten" : "scade il 28.2.2027",
+      "sentence" : "La convenzione per la fornitura continuativa di materiali di consumo ha inizio il giorno 1.3.2026 e scade il 28.2.2027."
+    } ]
+  }, {
+    "id" : "h3-05",
+    "split" : "holdout3",
+    "elapsedMicros" : 682,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "non modifica il regime di rinnov",
+      "sentence" : "La facoltà di recesso anticipato non modifica il regime di rinnovo alla naturale scadenza."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "periodi annuali",
+      "sentence" : "L'abbonamento alla piattaforma cloud è soggetto a rinnovazione tacita per ulteriori periodi annuali."
+    } ]
+  }, {
+    "id" : "h3-06",
+    "split" : "holdout3",
+    "elapsedMicros" : 920,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovato tacitamente",
+      "sentence" : "Al termine, salvo formale opposizione di una delle parti, esso si intenderà rinnovato tacitamente per ulteriori periodi biennali."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "120",
+      "asWritten" : "4 mesi",
+      "sentence" : "La parte interessata a impedire il rinnovo dovrà notificare apposita dichiarazione mediante PEC almeno quattro mesi prima della scadenza contrattuale, a pena di inefficacia della comunicazione tardiva."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "24",
+      "asWritten" : "periodi biennali",
+      "sentence" : "Al termine, salvo formale opposizione di una delle parti, esso si intenderà rinnovato tacitamente per ulteriori periodi biennali."
+    } ]
+  }, {
+    "id" : "h3-07",
+    "split" : "holdout3",
+    "elapsedMicros" : 482,
+    "proposed" : [ {
+      "field" : "NOTICE_DAYS",
+      "value" : "30",
+      "asWritten" : "30 giorni",
+      "sentence" : "Il servizio di pulizia e sanificazione dei locali si considera tacitamente riconfermato di trimestre in trimestre, qualora non intervenga disdetta scritta da una delle parti almeno trenta giorni prima del termine del trimestre contrattuale."
+    } ]
+  }, {
+    "id" : "h3-08",
+    "split" : "holdout3",
+    "elapsedMicros" : 546,
+    "proposed" : [ ]
+  }, {
+    "id" : "h3-09",
+    "split" : "holdout3",
+    "elapsedMicros" : 640,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnoverà tacitamente",
+      "sentence" : "In assenza di comunicazione contraria, il rapporto si rinnoverà tacitamente per successivi periodi mensili."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "15",
+      "asWritten" : "15 giorni",
+      "sentence" : "Chi non desideri la prosecuzione dovrà far conoscere all'altra parte la propria disdetta con un anticipo di almeno quindici giorni rispetto alla scadenza applicabile."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "1",
+      "asWritten" : "periodi mensili",
+      "sentence" : "In assenza di comunicazione contraria, il rapporto si rinnoverà tacitamente per successivi periodi mensili."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-11-01",
+      "asWritten" : "avrà inizio il 01/11/2026",
+      "sentence" : "Il noleggio delle attrezzature informatiche avrà inizio il 01/11/2026 e terminerà il 31/10/2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-10-31",
+      "asWritten" : "terminerà il 31/10/2027",
+      "sentence" : "Il noleggio delle attrezzature informatiche avrà inizio il 01/11/2026 e terminerà il 31/10/2027."
+    } ]
+  }, {
+    "id" : "h3-10",
+    "split" : "holdout3",
+    "elapsedMicros" : 1316,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "tacitamente rinnov",
+      "sentence" : "Trascorso il termine indicato nell'articolo precedente, in difetto di rituale disdetta, il rapporto si considererà tacitamente rinnovato per successive annualità di dodici mesi ciascuna, alle medesime condizioni normative, salvo quanto previsto in materia di revisione dei corrispettivi."
+    }, {
+      "field" : "NOTICE_DAYS",
+      "value" : "90",
+      "asWritten" : "3 mesi",
+      "sentence" : "La dichiarazione diretta a impedire il rinnovo dovrà essere trasmessa mediante posta elettronica certificata, con preavviso non inferiore a tre mesi rispetto alla scadenza originaria o successivamente maturata."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "successive annualità",
+      "sentence" : "Trascorso il termine indicato nell'articolo precedente, in difetto di rituale disdetta, il rapporto si considererà tacitamente rinnovato per successive annualità di dodici mesi ciascuna, alle medesime condizioni normative, salvo quanto previsto in materia di revisione dei corrispettivi."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-01-01",
+      "asWritten" : "entra in vigore il 1° gennaio 2026",
+      "sentence" : "Il presente contratto entra in vigore il 1° gennaio 2026 e conserva efficacia fino al 31 dicembre 2026."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2026-12-31",
+      "asWritten" : "fino al 31 dicembre 2026",
+      "sentence" : "Il presente contratto entra in vigore il 1° gennaio 2026 e conserva efficacia fino al 31 dicembre 2026."
+    } ]
+  }, {
+    "id" : "h3-11",
+    "split" : "holdout3",
+    "elapsedMicros" : 540,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovo tacito",
+      "sentence" : "Il contratto relativo all'utilizzo dei servizi di elaborazione documentale, giunto alla propria scadenza, continuerà a produrre effetti in forza di rinnovo tacito per un arco temporale pari a quello originariamente pattuito, salvo preventiva disdetta di una delle parti."
+    } ]
+  }, {
+    "id" : "h3-12",
+    "split" : "holdout3",
+    "elapsedMicros" : 519,
+    "proposed" : [ {
+      "field" : "NOTICE_DAYS",
+      "value" : "60",
+      "asWritten" : "2 mesi",
+      "sentence" : "Tale effetto non si produrrà qualora almeno uno dei contraenti faccia pervenire dichiarazione di disdetta due mesi prima della scadenza di riferimento."
+    }, {
+      "field" : "RENEWAL_MONTHS",
+      "value" : "12",
+      "asWritten" : "per periodi successivi di un anno",
+      "sentence" : "Benché stipulato inizialmente per due anni, il presente accordo quadro di approvvigionamento non si esaurirà al primo termine previsto, risultando convenuta tra le parti la sua automatica rinnovazione per periodi successivi di un anno ciascuno."
+    } ]
+  }, {
+    "id" : "h3-13",
+    "split" : "holdout3",
+    "elapsedMicros" : 353,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "true",
+      "asWritten" : "rinnovo tacito",
+      "sentence" : "Non è previsto alcun meccanismo di rinnovo tacito."
+    } ]
+  }, {
+    "id" : "h3-14",
+    "split" : "holdout3",
+    "elapsedMicros" : 1093,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-02-01",
+      "asWritten" : "a partire dal 01.02.2026",
+      "sentence" : "L'incarico ha efficacia a partire dal 01.02.2026 e si conclude inderogabilmente il 31.07.2026."
+    } ]
+  }, {
+    "id" : "h3-15",
+    "split" : "holdout3",
+    "elapsedMicros" : 415,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "non opera alcuna prorog",
+      "sentence" : "Alla data di esaurimento della durata convenuta per il servizio di hosting dedicato non opera alcuna proroga automatica, né il contratto potrà considerarsi rinnovato per effetto del mancato invio di una disdetta."
+    } ]
+  }, {
+    "id" : "h3-16",
+    "split" : "holdout3",
+    "elapsedMicros" : 433,
+    "proposed" : [ ]
+  }, {
+    "id" : "h3-17",
+    "split" : "holdout3",
+    "elapsedMicros" : 537,
+    "proposed" : [ {
+      "field" : "AUTO_RENEW",
+      "value" : "false",
+      "asWritten" : "escluso il rinnov",
+      "sentence" : "È pertanto escluso il rinnovo tacito, anche nell'ipotesi in cui il bene non venga tempestivamente riconsegnato."
+    }, {
+      "field" : "START_DATE",
+      "value" : "2026-09-01",
+      "asWritten" : "con decorrenza dal 1° settembre 2026",
+      "sentence" : "Il contratto di noleggio del macchinario industriale si intende concluso per un periodo determinato, con decorrenza dal 1° settembre 2026 e termine finale al 31 agosto 2027."
+    } ]
+  }, {
+    "id" : "h3-18",
+    "split" : "holdout3",
+    "elapsedMicros" : 326,
+    "proposed" : [ ]
+  }, {
+    "id" : "h3-19",
+    "split" : "holdout3",
+    "elapsedMicros" : 782,
+    "proposed" : [ ]
+  }, {
+    "id" : "h3-20",
+    "split" : "holdout3",
+    "elapsedMicros" : 437,
+    "proposed" : [ {
+      "field" : "START_DATE",
+      "value" : "2026-11-10",
+      "asWritten" : "entra in vigore il 10 novembre 2026",
+      "sentence" : "Il contratto entra in vigore il 10 novembre 2026 e termina il 9 novembre 2027."
+    }, {
+      "field" : "END_DATE",
+      "value" : "2027-11-09",
+      "asWritten" : "termina il 9 novembre 2027",
+      "sentence" : "Il contratto entra in vigore il 10 novembre 2026 e termina il 9 novembre 2027."
+    } ]
+  } ]
+}
