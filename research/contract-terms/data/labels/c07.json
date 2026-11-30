@@ -14,13 +14,13 @@
       "note": "Rinnovo tacito esplicito, art. 2."
     },
     "NOTICE_DAYS": {
-      "status": "found",
-      "value": 90,
-      "unit": "giorni",
-      "quote": "salvo disdetta di una delle Parti, da inviarsi mediante lettera raccomandata A/R entro 90 giorni dalla scadenza",
-      "page": 1,
-      "note": "Letteralmente 'entro 90 giorni dalla scadenza'; nell'uso commerciale significa almeno 90 giorni prima. Il preavviso di 30 giorni a pag. 1 riguarda gli aumenti di prezzo, non la disdetta.",
-      "notice_kind": "disdetta"
+      "status": "ambiguous",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "'disdetta ... entro 90 giorni dalla scadenza': alla lettera può voler dire anche dopo la scadenza. Ambiguo, come il caso ho-04 del corpus del backend (decisione di Donato, 30/11).",
+      "notice_kind": null
     },
     "RENEWAL_MONTHS": {
       "status": "found",
