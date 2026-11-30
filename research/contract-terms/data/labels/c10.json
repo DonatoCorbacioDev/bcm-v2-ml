@@ -1,0 +1,93 @@
+{
+  "id": "c10",
+  "sector": "software",
+  "pages": 1,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "• Attivazione ed erogazione dei servizi acquistati per l’intera durata del contratto;"
+    },
+    {
+      "page": 1,
+      "text": "La decorrenza e la durata del presente Contratto è quella indicata nella prima pagina del presente Contratto, nella sezione “Validità del Contratto” ."
+    },
+    {
+      "page": 1,
+      "text": "Decorso tale primo periodo, si rinnoverà tacitamente per successivi periodi di trentasei mesi ciascuno, in assenza di disdetta di una delle parti da inviarsi all’altra a mezzo racc."
+    },
+    {
+      "page": 1,
+      "text": "AR o PEC con un preavviso scritto entro il 30 giugno dell’anno solare al cui termine il presente Contratto scade."
+    },
+    {
+      "page": 1,
+      "text": "Le disdette comunicate fuori termine non avranno validità."
+    },
+    {
+      "page": 1,
+      "text": "La possibilità per il Cliente di sottoscrivere uno dei predetti contratti verrà meno ove il presente Contratto sia cessato per cause diverse dal mancato rinnovo dello stesso alla sua scadenza, salvi in ogni caso diversi accorsi scritti tra le parti."
+    },
+    {
+      "page": 1,
+      "text": ", in occasione di ciascun rinnovo, i corrispettivi dovuti, dandone comunicazione scritta al Cliente con preavviso di 200 giorni prima di ciascuna scadenza contrattuale."
+    },
+    {
+      "page": 1,
+      "text": "In assenza di alcuna disdetta comunicata dal Cliente, da effettuarsi secondo le modalità ed i termini di cui al precedente paragrafo 3."
+    },
+    {
+      "page": 1,
+      "text": "Resta inteso che, a partire dal primo rinnovo contrattuale e per ogni successivo rinnovo contrattuale, il Cliente autorizza sin d’ora il Fornitore a fatturare interamente il canone annuo in via antici pata entro il mese di gennaio di ciascun anno."
+    },
+    {
+      "page": 1,
+      "text": "In tal caso la sospensione verrà comunicata al Cliente con un preavviso di tre giorni lavorativi;"
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

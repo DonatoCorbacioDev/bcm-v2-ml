@@ -1,0 +1,113 @@
+{
+  "id": "c03",
+  "sector": "telecomunicazioni",
+  "pages": 11,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "98 -quaterdecies (“Informazioni contrattuali”), 98 -septiesdecies, comma 1 (“Durata massima dei contratti e diritto di recesso”), e 98 -noviesdecies (“Offerte a pacchetti”), del Codice delle Comunicazi oni Elettroniche e di rinunciare espressamente alla loro applicazione."
+    },
+    {
+      "page": 1,
+      "text": "In particolare, il Cliente accetta di pattuire un impegno iniziale della durata determinata dalle Parti e accetta di derogare agli obblighi informativi ai sensi dell’Allegato B alla Delibera 307/23/CONS."
+    },
+    {
+      "page": 1,
+      "text": "1 Salvo sia diversamente indicato nella Proposta di Contratto, la durata minima del Contratto è di 12 (dodici) mesi decorrenti dalla data di attivazione dello stesso."
+    },
+    {
+      "page": 1,
+      "text": "Alla scadenza naturale, il Contratto si rinnoverà tacitamente di anno in anno, salvo disdetta da inviarsi a mezzo PEC, all’indirizzo servizio."
+    },
+    {
+      "page": 1,
+      "text": "it almeno 30 (trenta) giorni prima della scadenza del Contratto."
+    },
+    {
+      "page": 1,
+      "text": "2 Nel caso di offerte che prevedano, oltre al servizio, l’acquisto di apparati terminali, [FORNITORE] può stabilire periodi di rateizzazione più lunghi rispetto alla durata del Contratto."
+    },
+    {
+      "page": 1,
+      "text": "In tale fattispecie, in caso di disdetta o recesso, [FORNITORE] concorderà con i l Cliente le modalità di pagamento delle rate residue."
+    },
+    {
+      "page": 1,
+      "text": "3 Resta in ogni caso salva la possibilità dei Clienti di recedere in ogni momento, con preavviso di 30 (trenta) giorni."
+    },
+    {
+      "page": 1,
+      "text": "Il Cliente dichiara di conoscere la disciplina applicabile in caso di recesso anticipato, di cui ai seguenti commi."
+    },
+    {
+      "page": 1,
+      "text": "Con il ricevimento del la comunicazione di recesso, inviata nei termini e secondo le modalità sopra descritte, le Parti sono sciolte dalle rispettive obbligazioni contrattuali, fatte salve quelle derivanti dall’esecuzione, anche parziale, ivi compreso l’obbligo di restituzione, di eventuali beni e/o apparati consegnati al Cliente."
+    },
+    {
+      "page": 1,
+      "text": "5 Dopo il primo impegno contrattuale, in caso di recesso, si applica quanto previsto dall’articolo 5 comma 5 Allegato B Delibera 307/23/CONS."
+    },
+    {
+      "page": 2,
+      "text": "7 Resta fermo il diritto del Cliente di esercitare in ogni tempo il recesso senza penali ove sussista l’oggettiva impossibilità di attivare in concreto e/o per cause di forza maggiore il Servizio oggetto del Contratto."
+    },
+    {
+      "page": 3,
+      "text": "11 In caso di recesso, allo scadere della procedura di disattivazione il Servizio gestito da [FORNITORE] cesserà senza possibilità di ripristino."
+    },
+    {
+      "page": 5,
+      "text": "7 Ove richiesto, [FORNITORE] provvederà a svolgere l’attività di gestione individuata nel Contratto e nella Scheda Servizio ed a curare il rinnovo del dominio ed il suo mantenimento."
+    },
+    {
+      "page": 5,
+      "text": "8 Salvo diverso accordo, il Cliente avrà l’onere di controllare la scadenza della registrazione del nome a dominio e di chiedere a [FORNITORE], nei"
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

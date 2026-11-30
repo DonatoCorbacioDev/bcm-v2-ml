@@ -39,8 +39,9 @@ mvn test -Dtest=ContractTermsPredictionsExport -Dcontract.terms.export=<path>/re
 Real contracts will be needed to measure what matters. They are handled as a client's would be:
 
 - **Originals never enter Git.** They stay in `data/private/` or `data/pdf/raw/` (ignored by `.gitignore`), on the owner's machine.
-- **Only anonymized text and labels are committed:** companies, people, VAT numbers, tax codes, IBANs, addresses, emails and phone numbers are replaced by consistent placeholders (`[FORNITORE_1]`, `[IBAN_1]`, ...). Dates, durations and notice periods stay as they are: they are what is measured.
-- **Before a commit,** anonymized files are read once more by a person, and a scan for VAT numbers, IBANs, emails and company names must come back empty.
+- **Full texts never enter Git either, even anonymized:** they are third parties' documents and the repository is public. `scripts/build_dataset.py` fetches, extracts and anonymizes them into `data/private/`.
+- **Only labels are committed** (`data/labels/<id>.json`): per field the value, its unit, a short anonymized quote and its page. Companies, people (owners, signatories, staff), VAT numbers, tax codes, IBANs, addresses, emails, phones and web sites become consistent placeholders (`[FORNITORE]`, `[PERSONA_1]`, `[IBAN_1]`, ...); dates, durations and notice periods stay as written. No source URL or company name is committed: they live in the private manifest.
+- **The privacy test** (`tests/test_ct_labels_and_privacy.py`) fails if any committed data file still holds something shaped like an identifier; on the owner's machine it also looks for every real name in `data/private/names.json`. A person reads the labels once more before a commit.
 - Models run **locally** (Ollama): no contract text is sent to an external model provider.
 
 ## Running

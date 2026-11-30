@@ -1,0 +1,113 @@
+{
+  "id": "c02",
+  "sector": "telecomunicazioni",
+  "pages": 28,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 5,
+      "text": "DURATA DEL CONTRATTO – RECESSO E DISDETTA 3."
+    },
+    {
+      "page": 5,
+      "text": "1 Il Contratto per l’erogazione del Servizio si intende della durata di 24 (ventiquattro) mesi con decorrenza dalla data di attivazione del Servizio stesso."
+    },
+    {
+      "page": 5,
+      "text": "Alla scadenza del suddetto termine il Contratto si intenderà tacitamente rinnovato a tempo indeterminato, fa tta salva la facoltà del Cliente di recedere dal Contratto in conformità con l’art."
+    },
+    {
+      "page": 5,
+      "text": "3 In caso di recesso da parte di [FORNITORE], il Cliente sarà tenuto al pagamento del corrispettivo dovuto per tutto il periodo di fru izione del Servizio."
+    },
+    {
+      "page": 5,
+      "text": "Il recesso avrà efficacia decorsi 30 (trenta) giorni dalla ricezione della comunicazione."
+    },
+    {
+      "page": 5,
+      "text": "tali costi non sono dovuti nel caso di recesso comunicato dopo il primo vincolo contrattuale di 24 mesi."
+    },
+    {
+      "page": 5,
+      "text": "In caso di recesso sono sempre dovuti i costi per l’erogazione del servizio durante il periodo di preavviso e gli eventuali costi da recuperare per le rate residue eventualmente previste."
+    },
+    {
+      "page": 5,
+      "text": "Il Cliente potrà inoltre inviare disdetta online da AR, recandosi presso i nostri punti vendita oppure chiamando l’assistenza clienti al numero [TELEFONO_1]."
+    },
+    {
+      "page": 5,
+      "text": "In caso di disdetta sono sempre dovuti i costi per l’erogazione del servizio durante il periodo di preavviso e gli eventuali costi da recuperare per le rate residue dell’apparecchiatura terminale eventualmente acquistata e/o del contributo di attivazione eventualmente rateizzato."
+    },
+    {
+      "page": 7,
+      "text": "Le promozioni con Prova Gratuita o Formula Soddisfatti o Rimborsati si intendono sempre applicabili per singolo Cliente e per singolo indirizzo di installazione (la promozione non potrà essere applicata in cas o di recesso/disdetta presso uno specifico indirizzo, per nuovi contratti presso lo stesso indirizzo, anche per Clienti diversi)."
+    },
+    {
+      "page": 7,
+      "text": "Entro la scadenza del termine di tali periodi di prova il Cliente potrà decidere se mantenere gli elementi in prova oppure disdirli senza alcun costo."
+    },
+    {
+      "page": 7,
+      "text": "Per effettuare la disdetta il Cliente dovrà utilizzare l’apposita funzione disponibile sulla propria Area Cliente sul sito www."
+    },
+    {
+      "page": 7,
+      "text": "it, ovvero mediante l’eventuale diversa modalità che [FORNITORE] comunicherà con congruo preavviso."
+    },
+    {
+      "page": 7,
+      "text": "In caso di Formula Soddisfatti o Rimborsati, la disdetta avrà deco rrenza a partire dal primo evento verificatosi tra i seguenti:"
+    },
+    {
+      "page": 7,
+      "text": "(i) data di scadenza del periodo promozionale, oppure (ii) data di decorrenza del ciclo di fatturazione successivo al momento in cui è stata comun icata la disdetta."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

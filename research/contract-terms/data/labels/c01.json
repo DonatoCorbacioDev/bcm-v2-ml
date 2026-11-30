@@ -1,0 +1,113 @@
+{
+  "id": "c01",
+  "sector": "telecomunicazioni",
+  "pages": 29,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "In tutti i suddetti casi, Il Cliente potrà esercitare il diritto di recesso o passare ad altro operatore senza penalità entro 60 giorni dal ricevi- mento della medesima comunicazione, speciﬁ cando come causale del recesso “Modiﬁ ca delle condizioni contrattuali”."
+    },
+    {
+      "page": 3,
+      "text": "Il diritto di recesso, può essere esercitato gratuitamente:"
+    },
+    {
+      "page": 3,
+      "text": "it • inviando una rac comandata A/R al Servizio Clienti [FORNITORE] c/ o Casella Postale 190 – 10015 Ivrea (TO) In caso di recesso anticipato da un’offerta promozionale [FORNITORE] potrà richiedere al Cliente la restituzione totale o parziale degli sconti beneﬁ ciati."
+    },
+    {
+      "page": 3,
+      "text": "Secondo quanto previsto dalla disciplina vigente tali importi saranno in ogni caso commisurati al valore del contrat- to nonchè equi e proporzionali alla durata residua dell’eventuale promozione."
+    },
+    {
+      "page": 3,
+      "text": "Decorsi trenta giorni senza che il Cliente abbia richiesto il recesso, il contratto proseguirà alle nuove condizioni."
+    },
+    {
+      "page": 3,
+      "text": "Il recesso sarà efﬁ cace dalla data di ricevimento da parte di [FORNITORE] della comunicazione di recesso."
+    },
+    {
+      "page": 3,
+      "text": "2 Numero Telefonico [FORNITORE] attribuirà al Cliente uno o più numeri telefonici e, per esigenze tecniche e/ o di servizio, potrà sostituire il numero telefonico assegnato, comunicando al Cliente il nuovo numero con un preavviso scritto di almeno 90 (novanta) giorni, salvo casi di forza mag- giore."
+    },
+    {
+      "page": 3,
+      "text": "Su richiesta del Cliente tale Servizio potrà essere prorogato per un ulteriore periodo di 2 (due) mesi dietro il pagamento di un corrispettivo previsto da [FORNITORE] al momento della richiesta della proroga."
+    },
+    {
+      "page": 3,
+      "text": "[FORNITORE] potrà sospendere in ogni momento il Servizio, in tutto o in parte, anche senza preavviso, ove costretta, in caso di guasti alla Rete e agli apparati di erogazione del Servizio di [FORNITORE] o di altri operatori, nonché nel caso di modiﬁ che e/ o manutenzioni straordinarie non programmate."
+    },
+    {
+      "page": 3,
+      "text": "Al superamento delle soglie di trafﬁ co dati inclusi, il Cliente potrà sottoscrivere altri pacchetti di trafﬁ co che daranno ulteriore trafﬁ co dati ﬁ no al successivo rinnovo dell’opzione."
+    },
+    {
+      "page": 3,
+      "text": "(i) sospendere i Servizi (ii) di applicare le condizioni economiche del piano tariffario [FORNITORE] Anytime o di altro piano tariffario, con diritto del Cliente, in caso di cambio piano di esercitare il diritto di recesso di cui all’Art."
+    },
+    {
+      "page": 4,
+      "text": ", previa difﬁ da ad adempiere da comunicare al Cliente con un preavviso di 15 giorni a mezzo di lettera raccomandata."
+    },
+    {
+      "page": 4,
+      "text": "4 Determinazione del canone Il canone delle sue offerte mobile e ﬁ ssa aumenterà di un importo predeﬁ nito dopo 12 e 24 mesi dalla data dib attivazione o di rinnovo, ove espressamente indicato nel materiale di comunicazione commerciale."
+    },
+    {
+      "page": 4,
+      "text": ", [FORNITORE] al ﬁ ne di limitare il più possibile il rischio di insolvenza del Cliente, potrà applicare una cadenza di fatturazione di durata inferiore a quella prevista ogni mese e comunque superiore a 10 (dieci) giorni."
+    },
+    {
+      "page": 4,
+      "text": "• il numero di fattura • la data di emissione, il periodo di riferimento e la data di scadenza;"
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

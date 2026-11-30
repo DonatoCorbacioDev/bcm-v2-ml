@@ -1,0 +1,101 @@
+{
+  "id": "c07",
+  "sector": "noleggio stampanti",
+  "pages": 4,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "Ai sensi del presente Contratto, concluso tra Fornitore e Cl iente mediante scambio di corrispondenza secondo l'uso del comm ercio, e ai termini e alle condizioni ivi contenuti, il Cliente può (i) noleggiare i Prodo tti da [FORNITORE] per la Durata indicata;"
+    },
+    {
+      "page": 1,
+      "text": "Il Contratto avrà la Durata indicata nel Frontespizio (il “ Frontespizio”) e si rinnoverà tacitamente per periodi di dodici mesi ciascu no, salvo disdetta di una delle Parti, da inviarsi mediante lettera raccomandata A/R entro 90 giorni dalla scadenza."
+    },
+    {
+      "page": 1,
+      "text": "Le variazioni relative ai tempi e alle modalità di fatturazione non costituiscono causa di risoluzione del Contratto o di recesso."
+    },
+    {
+      "page": 1,
+      "text": "Nel caso in cui i Corrispettivi comprendano toner/inchiostro , è facoltà di [FORNITORE] aumentare i predetti Corrispettivi qualora il consumo di toner/inchiostro da parte del Cliente superi lo standard indicato nei listini ufficiali come durata nominale."
+    },
+    {
+      "page": 2,
+      "text": "I Prodotti possono essere consegnati da [FORNITORE] in anticipo rispetto alla data o tempistica indicati, purché avverta il Cliente con ragionevole preavviso."
+    },
+    {
+      "page": 3,
+      "text": "Tale licenza scade alla cessazione o alla scadenza del diritto del Cliente d i utilizzare e possedere i relativi Prodotti, a seconda di qual e evento si verifica per primo."
+    },
+    {
+      "page": 3,
+      "text": "§ 11 Risoluzione del contratto, recesso e clausola penale 1."
+    },
+    {
+      "page": 4,
+      "text": "9 e di una penale corrispondente al valore di tutti Corrispettivi a scader e per l’intera durata del Contratto, anche qualora sia stato ri nnovato."
+    },
+    {
+      "page": 4,
+      "text": "In caso di recesso unilaterale dal Contratto da parte del Cl iente, quest’ultimo sarà tenuto alla restituzione dei Prodotti (qualora siano forniti a noleggio) e, in ogni caso, al pagamento di t utti i Corrispettivi maturati e non pagati maggiorati degli eventuali interessi indicati all ’art."
+    },
+    {
+      "page": 4,
+      "text": "9 e di una penale corrispondente al valore di tutti Corrispettivi a scadere per l’intera durata del Contratto, anche qualora sia stato rinnovato."
+    },
+    {
+      "page": 4,
+      "text": "In caso di risoluzione del Contratto o di recesso ai sensi d ell’art."
+    },
+    {
+      "page": 4,
+      "text": "Il Cliente prende atto ed acc etta che dopo la risoluzione, i l recesso o cessazione per qualsiasi causa del Contratto, salvo che sia stato acquistato separatamente, non potrà più utilizzare il software."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

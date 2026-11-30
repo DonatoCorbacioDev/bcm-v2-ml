@@ -1,0 +1,65 @@
+{
+  "id": "c14",
+  "sector": "manutenzione impianti acqua",
+  "pages": 1,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "Il presente Contratto ha la durata di un anno che decorre dal giorno della sottoscrizione."
+    },
+    {
+      "page": 1,
+      "text": "Nell’ipotesi in cui sia [FORNITORE], sia il Cliente non eserciteranno il proprio diritto di recesso di cui al punto 8."
+    },
+    {
+      "page": 1,
+      "text": "che prec ede, il Contratto si intenderà tacitamente rinnovato per un periodo di un anno e così via per quelli successivi."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

@@ -1,0 +1,113 @@
+{
+  "id": "c09",
+  "sector": "software",
+  "pages": 10,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "1 Il Cliente prende atto che la Licenziante e, in ogni caso, [FORNITORE] potranno effettuare, nel corso della durata del Contratto e senza nessun preavviso, verifiche sulla valida attivazione della Licenza e dei Servizi ."
+    },
+    {
+      "page": 2,
+      "text": "3 Qualora il Software non sia stato validamente attivato, non sia originale, sia contraffatto o il Cliente non disponga di una regolare licenza, la Licenziante potrà, senza alcun preavviso, inibire l’uso del Software e interrompere l’erogazione dei Servizi."
+    },
+    {
+      "page": 2,
+      "text": "Il Software è concesso in Lice nza nei limiti, alle condizioni e per la durata prevista dal Contratto."
+    },
+    {
+      "page": 4,
+      "text": "3, qualora, nel corso della durata del Contratto, dovessero verificarsi circostanze imprevedibili tali da rendere maggiormente onerosa l’esecuzione delle prestazioni da parte della Licenziante, la stessa avrà il diritto di richiedere al Cliente un equo compenso una tantum ovvero una modifica del Canone, con le modalità previste dall’art."
+    },
+    {
+      "page": 4,
+      "text": "Il Canone annuo dovuto in relazione ai Servizi ed al rinnovo della Licenza sarà calcolato pro quota nel caso di fruizione del servizio solamente per frazioni dell’ anno."
+    },
+    {
+      "page": 5,
+      "text": "2 I Servizi decorrono dalla data di sottoscrizione del relativo Ordine o comunque della richiesta formula ta dal Cliente e accettata dal la Licenziante e avranno la durata prevista dal successivo art."
+    },
+    {
+      "page": 5,
+      "text": "4 Nel caso in cui il Cliente, successivamente al mancato rinnovo dei Servizi, intendesse usufruire nuovamente d ei servizi di aggiornamento, assistenza o manutenzione, dovrà stipulare con la Licenziante un nuovo contratto a condizioni da concordarsi di volta in volta."
+    },
+    {
+      "page": 5,
+      "text": "Pertanto, in caso di mancata tempestiva disdetta, la Licenza del Software e dei relativi Aggiornamenti e Sviluppi e la fornitura dei Servizi si rinnoveranno automaticamente per successivi periodi di un anno ."
+    },
+    {
+      "page": 5,
+      "text": "Al contrario, i n caso di disdetta, la Licenza del Software e dei relativi Aggiornamenti e Sviluppi e l’obbligo della Licenziante di fornire i Servizi cesseranno definitivamente di essere efficaci ."
+    },
+    {
+      "page": 5,
+      "text": "(i) in qualsiasi momento, con un preavviso scritto al Cliente di 6 mesi;"
+    },
+    {
+      "page": 7,
+      "text": "3 In mancanza di esercizio della facoltà di recesso da parte del Cliente, nei termini e nei modi sopra indic ati, le modifiche al Contratto si intenderanno da quest’ultimo definitivamente conosciute e accettate e diverranno definitivamente efficaci e vincolanti ."
+    },
+    {
+      "page": 7,
+      "text": "Pertanto, [FORNITORE] potrebbe decidere , a suo insindacabile giudizio, nel corso della durata del presente Contratto, di ritirare dal mercato i Software e/o i relativi Servizi (eventualmente sostituendoli con nuove solu zioni tecnologiche)."
+    },
+    {
+      "page": 7,
+      "text": "a mezzo email) al Cliente, con un preavviso di almeno sei mesi, che [FORNITORE] intende ritirare dal mercato uno o più Software e/o Servizi (ciascuno di essi il “Prodotto Obsoleto ”);"
+    },
+    {
+      "page": 8,
+      "text": "Il Cliente prende, inoltre, atto del fatto che, laddove la Licenziante fosse un distributore ufficiale [FORNITORE], il rapporto tra la Licenziante e [FORNITORE] avente ad oggetto il diritto della Licenziante di distribuire i Software potrebbe cessare nel corso della durata del presente Contratto e che, in tal caso:"
+    },
+    {
+      "page": 10,
+      "text": "2 Nel corso della durata del Contratto, dovessero v erificarsi circostanze imprevedibili tali da rendere maggiormente onerosa l’esecuzione delle prestazioni da parte della Licenziante, la stessa avrà il diritto di richiedere al Cliente un equo compenso una tantum con le modalità previste dall’art."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

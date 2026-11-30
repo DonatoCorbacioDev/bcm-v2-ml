@@ -1,0 +1,113 @@
+{
+  "id": "c05",
+  "sector": "telecomunicazioni",
+  "pages": 19,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "Ciascuna parte potrà recedere in qualsiasi momento dal contratto dandone comunicazione per iscritto e con preavviso di almeno 30 (trenta) giorni, fatte salve le prestazioni eseguite ed i crediti maturati in data anteriore al recesso."
+    },
+    {
+      "page": 2,
+      "text": "Al Cliente verrà addebitato un ulteriore costo di disdetta così come indicato al successivo punto 4."
+    },
+    {
+      "page": 2,
+      "text": "40/2007 - come gli accordi che non consentono all’utente finale alcun peso negoziale in merito ai servizi e alle tariffe), non prevede il diritto di recesso ai sensi del c."
+    },
+    {
+      "page": 2,
+      "text": "i termini di durata e recesso verranno disciplinati nell’apposita Offerta Commerciale."
+    },
+    {
+      "page": 2,
+      "text": "3 di cui il presente punto ne costituisce una tra le possibili specificazioni, la durata del Contratto avente ad oggetto i servizi Fibra dedicata oppure i servizi Wireless dedicato punto-punto, potrà essere di 12, 24 o 36 mesi, termine che decorre dalla data di attivazione del Servizio;"
+    },
+    {
+      "page": 2,
+      "text": "alla scadenza il Contratto si rinnoverà tacitamente per ugual periodo di cui all’Offerta sottoscritta , salvo disdetta da inviarsi con un preavviso di almeno 120 giorni mediante lettera raccomandata a/r o PEC [EMAIL_2]."
+    },
+    {
+      "page": 2,
+      "text": "Il Cliente avrà diritto di recedere in qualunque momento mediante comunicazione scritta, da inviarsi con raccomandata a/r o PEC [EMAIL_2], con preavviso di almeno 120 giorni ."
+    },
+    {
+      "page": 2,
+      "text": "3, a [FORNITORE] è riconosciuta la facoltà di recedere dal Contratto in ogni momento e senza alcuna penalità, con preavviso di 120 giorni, mediante comunicazione scritta da inviare al Cliente a mezzo fax o raccomandata a/r o PEC."
+    },
+    {
+      "page": 3,
+      "text": "Le modifiche, salvo quelle palesemente migliorative, si intendono accettate dal Cliente e divengono efficaci se, decorsi 30 (trenta) giorni dalla ricezione della comunicazione suddetta, questi non comunichi il proprio recesso per iscritto a [FORNITORE] a mezzo raccomandata a/r o PEC [EMAIL_2]."
+    },
+    {
+      "page": 3,
+      "text": "4, tale eventuale recesso è senza costi o penalità a carico del Cliente."
+    },
+    {
+      "page": 4,
+      "text": "Per i servizi di connettività Internet [FORNITORE] potrà inviare al Cliente mediante e-mail il documento denominato Scheda di Attivazione che contiene i parametri della linea e la data improrogabile di decorrenza del servizio oggetto del Contratto."
+    },
+    {
+      "page": 8,
+      "text": "Ove richiesto, [FORNITORE] provvederà a svolgere l’attività di gestione individuata nel Contratto e nella Scheda Servizio ed a curare il rinnovo del dominio ed il suo mantenimento."
+    },
+    {
+      "page": 8,
+      "text": "Salvo diverso accordo, il Cliente avrà l’onere di controllare la scadenza della registrazione del nome a dominio e di chiedere a [FORNITORE], nei tempi previsti, eventuale disdetta."
+    },
+    {
+      "page": 8,
+      "text": "In caso contrario, [FORNITORE] ITALIA provvederà ad effettuare il rinnovo del dominio nel rispetto delle regole e procedure stabilite dalle autorità competenti."
+    },
+    {
+      "page": 8,
+      "text": "Qualora il Cliente non rinnovi annualmente il servizio di fornitura della casella di posta, [FORNITORE] ITALIA disattiverà la casella medesima."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

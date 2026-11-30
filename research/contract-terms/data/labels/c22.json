@@ -1,0 +1,109 @@
+{
+  "id": "c22",
+  "sector": "manutenzione ascensori (modello)",
+  "pages": 10,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "2 – Decorrenza, rinnovazione tacita, durata, recesso 2."
+    },
+    {
+      "page": 3,
+      "text": "1 □ Il presente contratto ha durata di ……."
+    },
+    {
+      "page": 3,
+      "text": "1 Il presente contratto si intende tacitamente rinnovato per un uguale periodo salvo di sdetta di una delle parti da comunicarsi, almeno …."
+    },
+    {
+      "page": 3,
+      "text": "giorni pr ima della data di scadenza, a mezzo raccomandata RR."
+    },
+    {
+      "page": 3,
+      "text": "1 □ Il presente contratto ha durata di anni ……."
+    },
+    {
+      "page": 3,
+      "text": "Nel caso di durata pluriennale il canone sarà soggetto a rivalutazione secondo l’indice ………."
+    },
+    {
+      "page": 3,
+      "text": "tuttavia si consiglia una durata minima triennale, anche per far sì che la Ditta sia responsabilizzata dovendo far fronte alle verifiche biennali dell’impianto previste dal D."
+    },
+    {
+      "page": 3,
+      "text": "propone una durata triennale e un periodo di trenta giorni, antecedente la scadenza, per inoltrare la disdetta."
+    },
+    {
+      "page": 3,
+      "text": "ANACI propone una durata pari a 12/18 mesi a garanzia del committente;"
+    },
+    {
+      "page": 3,
+      "text": "in caso di recesso la misura della penale dovrebbe essere fissata al 30% dei canoni residui."
+    },
+    {
+      "page": 3,
+      "text": "AMMINISTRATORI PROFESSIONISTI è a favore di un te rmine di disdetta 90/180gg (considerato congruo considerate le attività già predisposte anticipatamente dalla ditta) 2 Il termine di disdetta dovrebbe essere commisurato alla durata contrattuale;"
+    },
+    {
+      "page": 3,
+      "text": "3 In caso di scelta di questa seconda opzione, priva del tacito rinnovo, la durata potrebbe essere pari ad un anno."
+    },
+    {
+      "page": 7,
+      "text": "2 Il servizio di manutenzione continua ad essere espletat o, per tutta la durata della sospensione dell’impianto, alle condizioni previste dal presente contratto."
+    },
+    {
+      "page": 9,
+      "text": "2 – Decorrenza, rinnovazione tacita, durata, recesso Art."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "c13",
+  "sector": "manutenzione",
+  "pages": 4,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "DURATA DEL CONTRATTO Il contratto ha la durata di 1 anno a decorrere dal la data di sottoscrizione dello stesso;"
+    },
+    {
+      "page": 3,
+      "text": "trattasi di contratto a carattere continuativo che si intende tacitamente r innovato di anno in anno per un’identica durata se non verrà disdetto da una delle due parti tramite lette ra raccomandata/PEC da inviarsi almeno 3 mesi prima della scadenza."
+    },
+    {
+      "page": 3,
+      "text": "In caso di tacito rinnovo, il canone potrà variare annualmente in funzione dell’i ndice ISTAT (aggiornamento del 100% dell’indice di rivalutazione) a partire dal primo giorno dopo la scadenza dell’ anno contrattuale."
+    },
+    {
+      "page": 3,
+      "text": "Il Manutentore si riserva la facoltà di apportare u lteriori variazioni al canone, in aggiunta dell’agg iornamento ISTAT e comunque successivamente alla prima scadenz a contrattuale prevista, comunicandola al Committente mezzo informativa scritta entro quattro mesi dalla data di scadenza del contratto e sue successive proroghe."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

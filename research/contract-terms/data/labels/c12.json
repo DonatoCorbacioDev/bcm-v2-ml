@@ -1,0 +1,113 @@
+{
+  "id": "c12",
+  "sector": "manutenzione caldaie",
+  "pages": 12,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "sistemi ibridi rivenienti da fonti rinnovabili ed energie alterna tive;"
+    },
+    {
+      "page": 2,
+      "text": "sistemi di produzione di energia da fonti rinnovabili co-trigenerazione e/o qualsiasi sistema di pr oduzione “congiunta” di energia elettrica, termica e frigorifera e vapore;"
+    },
+    {
+      "page": 3,
+      "text": "7 Durata – Decorrenza contrattuale – Variazione Condizioni Economiche 7."
+    },
+    {
+      "page": 3,
+      "text": "1 Il Contratto ha durata di 12 (dodici) mesi a decorrere dalla data di decorrenza del Servizio comunicata nell’accettazione della Proposta di Contratto inviata e/o consegnata al Cliente da parte di [FORNITORE] ."
+    },
+    {
+      "page": 3,
+      "text": "Successivamente, la durata si intende tacitamente prorogata per periodi successivi annuali salvo (i) disdetta inviata da una delle parti all’altra mediante raccomanda a/r e/o PEC e con un preavviso di 60 (sessanta) giorni rispetto alla scadenza iniziale e/o prorogata ;"
+    },
+    {
+      "page": 3,
+      "text": "2 [FORNITORE] inoltre, in occasione dei taciti rinnovi, avrà la facoltà di variare le condizioni economiche applicabili al Servizio per l’anno successivo comunicandole al C liente entro il termi ne di 9 0 (novanta) giorni antecedenti la scadenza del Contratto, mediante comunicazione scritta."
+    },
+    {
+      "page": 3,
+      "text": "Qualora il Cliente non dia disdetta nei termini e con le modalità previste al punto 7 ."
+    },
+    {
+      "page": 3,
+      "text": "1, il presente Contratto si intenderà tacitamente rinnovato alle condizioni economiche indicate n ella suddetta comunicazione che si intenderanno inserite automaticamente nel presente Contratto."
+    },
+    {
+      "page": 3,
+      "text": "Lo stesso rimarrà invariato per la durata del contratto;"
+    },
+    {
+      "page": 3,
+      "text": "in caso di rinnovo potrà subire variazioni come previsto al precedente art."
+    },
+    {
+      "page": 3,
+      "text": "10, il presente Contratto continuerà a produrre effetti fino alla sua naturale scadenza e il Cliente decadrà automaticamente dal beneficio del termine ai sensi dell’art."
+    },
+    {
+      "page": 3,
+      "text": "Resta inteso che, al verificarsi di tale circostanza, il Contratto cesserà alla sua naturale scadenza senza possibilità di taciti rinnovi."
+    },
+    {
+      "page": 3,
+      "text": "Resta inteso che, al verificarsi di tale circostanza, il Contratto alla sua naturale scadenza, si rinnoverà tacitamente, ai sensi di quanto regolamentato dall’art."
+    },
+    {
+      "page": 3,
+      "text": "Non è possibile effettuare la manutenzione dopo la scadenza del contratto ."
+    },
+    {
+      "page": 4,
+      "text": "9 il servizio potrà essere sospeso a discrezione di [FORNITORE] a decorrere dalle ore 24 del 15° giorno successivo alla scadenza indicata nel documento."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

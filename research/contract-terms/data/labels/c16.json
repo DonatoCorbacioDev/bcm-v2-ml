@@ -1,0 +1,113 @@
+{
+  "id": "c16",
+  "sector": "sicurezza e allarmi",
+  "pages": 11,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "tale restituzione va effettuata entro e non oltre quindici giorni dal giorno in cui avviene la cessazione del Servizio o dei Servizi correlati da parte del Fornitore ovv ero dalla data di efficacia del recesso validamente comunicato dal Cliente ai sensi del successivo Art."
+    },
+    {
+      "page": 4,
+      "text": "Resta, inoltre, sempre salva la facoltà di recesso del Cliente prevista al successivo Art."
+    },
+    {
+      "page": 5,
+      "text": "- Il Cliente, con la sottoscrizione del Contratto e per tutta la durata dello stesso, autorizza, avendo a propria volta ottenuto, se necessario, il consenso da parte dei propri clienti, fornitori, consulenti, dipendenti, il Fornitore a:"
+    },
+    {
+      "page": 5,
+      "text": "6 – DECORRENZA, DURATA CONTRATTUALE, RECESSO."
+    },
+    {
+      "page": 5,
+      "text": "- Il Contratto avrà durata annuale, a partire dalla conclusione del medesimo ai sensi del precedente Art."
+    },
+    {
+      "page": 5,
+      "text": "Decorso tale termine, il Contratto sarà tacitamente rinnovato, salvo disdetta da inviarsi da una delle Parti all’altra a mezzo raccomandata a."
+    },
+    {
+      "page": 5,
+      "text": "almeno 60 (sessanta) giorni prima del termine di scadenza annuale."
+    },
+    {
+      "page": 5,
+      "text": "In ipotesi di disdetta comunicata da parte del Cliente ai sensi del presente Articolo, il Fornitore concorderà con il Cliente, anche sotto il profilo economico, la fase di cessazione dei Servizi, mettendogli a disposizione, ove richiesto, le competenze professionali che"
+    },
+    {
+      "page": 6,
+      "text": "- In mancanza di disdetta ai sensi del precedente Art."
+    },
+    {
+      "page": 6,
+      "text": "2, il Contratto si rinnoverà tacitamente per periodi successivi di dodici mesi e così di seguito di dodici mesi in dodici mesi."
+    },
+    {
+      "page": 6,
+      "text": "Gli eventuali nuovi listini verranno comunicati dal Fornitore al Cliente almeno 3 (tre) mesi prima dal giorno in cui avranno effetto le variazioni e comunque almeno 30 (trenta) giorni prima della scadenza corrente del Contratto."
+    },
+    {
+      "page": 6,
+      "text": "Resta in ogni caso salva la generale facoltà di recesso di cui al precedente Art."
+    },
+    {
+      "page": 6,
+      "text": "In tale circostanza il Fornitore ha diritto al rimborso delle spese sostenute ed al corrispett ivo per i Servizi e Prodotti forniti fino al momento del recesso."
+    },
+    {
+      "page": 6,
+      "text": "- Le Parti convengono espressamente che il diritto di recesso di cui all’Art."
+    },
+    {
+      "page": 6,
+      "text": "- Le Parti pattuiscono che, in caso di proroga del Contratto ai sensi del precedente Art."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

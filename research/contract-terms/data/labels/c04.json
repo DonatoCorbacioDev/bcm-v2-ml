@@ -1,0 +1,113 @@
+{
+  "id": "c04",
+  "sector": "telecomunicazioni",
+  "pages": 11,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 4,
+      "text": "Durata, Termini di fatturazione e Condizioni di pagamento - Sezione 3:"
+    },
+    {
+      "page": 4,
+      "text": "“secondo livello” sul web (Registrazione), nel rinnovarne tale diritto a cadenza periodica annuale (Rinnovo), nel mantenerne le funzionalità comprese quelle relativ e al DNS (Mantenimento) ed eventualmente gestirne i l trasferimento da altro Operatore va favore di [FORNITORE] (Trasferimento)."
+    },
+    {
+      "page": 5,
+      "text": "La durata del Contratto è quella riportata nella Sezione 2 delle presenti Condizioni Generali di Contratto per i singoli Servizi e decorre dal giorno di sottoscrizione dello stesso."
+    },
+    {
+      "page": 5,
+      "text": "Il Contratto si intende tacitamente rinnovato per e guale periodo, qualora non pervenga disdetta scritt a, a mezzo fax e/o raccomandata a."
+    },
+    {
+      "page": 5,
+      "text": ", indirizzata d al Cliente ad [FORNITORE] o viceversa, entro i 60 (sessanta) giorni precedenti la prima scadenza del Contratto o dei successivi rinnovi."
+    },
+    {
+      "page": 5,
+      "text": "In tal caso il recesso avrà efficacia dal momento in cui [FORNITORE] abbia ad empiuto a tutte le attività amministrative necessarie alla lavorazione della relativa richiest a e comunque non oltre 30 giorni dal ricevimento de lla comunicazione del Cliente contenente la volontà di recedere."
+    },
+    {
+      "page": 5,
+      "text": "In tutti gli altri casi, il Cliente (Business) c he intenda recedere anticipatamente rispetto all’originario o rinnovato termine di durata del contratt o, sarà obbligato a comunicarlo nelle forme previste a l successivo art."
+    },
+    {
+      "page": 5,
+      "text": "1 ed al pagamento di una somma pari all’insieme degli importi periodici che risul tino dovuti sino alla data di naturale o rinnovata scadenza del contratto;"
+    },
+    {
+      "page": 5,
+      "text": "in tale ultimo ca so, alternativamente, è fatta salva la facoltà dell e parti di stabilire diverse condizioni che discipl inino il recesso contrattuale anticipato mediante atto scritto allegato alle presenti Condizioni Generali di contratto."
+    },
+    {
+      "page": 6,
+      "text": "da 1803 a 1812 del codice Civile, per tutta la durata del Contratto."
+    },
+    {
+      "page": 6,
+      "text": "Alla scadenza o risoluzione del Contratto, il Cliente, pena il ri sarcimento danni di cui al precedente art."
+    },
+    {
+      "page": 6,
+      "text": "In caso di mancata fatturazione alle scadenze previ ste o in caso di traffico non fatturato in preceden za, [FORNITORE] provvederà alternativamente ad inviare una fattura separata o esporre gli addebiti nella fattura successiva in modo distinto nel rispetto dell’art."
+    },
+    {
+      "page": 7,
+      "text": "[FORNITORE] si impegna a fornire al Cliente i Servizi per tutta la durata del Contratto, salvo si verific hino:"
+    },
+    {
+      "page": 7,
+      "text": "In ogni caso la [FORNITORE] si riserva la facoltà di s ospendere preventivamente il Servizio, decorsi inutilmente 5 giorni dalla suddetta data di scadenza."
+    },
+    {
+      "page": 7,
+      "text": "In tali casi, tuttavi a, [FORNITORE] si attiverà per ridurre al minimo gli ev entuali disagi del Cliente, eventualmente fornendo le necessarie informazioni e/o, se possibile, congruo preavviso."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

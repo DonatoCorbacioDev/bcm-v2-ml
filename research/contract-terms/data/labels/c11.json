@@ -1,0 +1,113 @@
+{
+  "id": "c11",
+  "sector": "software",
+  "pages": 9,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "Il Cliente prende atto e accetta espressamente che i corrispettivi siano soggetti, in caso di rinnovo del Contratto, ad aggiornamento annuale nella misura del 100% della variazione dell'indice ISTAT dei prezzi della produzione dei servizi, calcolato come media degli ultimi dodici mesi."
+    },
+    {
+      "page": 4,
+      "text": "Il diritto alla garanzia sulle riparazioni effettuate ha una validità di 6 mesi a decorrere dalla data di restituzione del Prodotto al Cliente, nei limiti di scadenza della garanzia originaria."
+    },
+    {
+      "page": 5,
+      "text": "L’Utente Finale accetta che il rapporto contrattuale intercorrente tra [FORNITORE] e il Rivenditore ed avente ad oggetto la commercializzazione dei Servizi Cloud potrebbe cessare nel corso della durata del presente Contratto e che, in tal caso:"
+    },
+    {
+      "page": 5,
+      "text": "Il rapporto contrattuale si rinnoverà automaticamente alla scadenza per periodi successivi di un anno, salvo che una delle parti comunichi all'altra parte la propria disdetta per iscritto mediante raccomandata A/R o comunicazione PEC, almeno due mesi prima del termine via via in scadenza."
+    },
+    {
+      "page": 5,
+      "text": "Nel caso in cui il Cliente, successivamente al mancato rinnovo del servizio intendesse usufruire nuovamente di detto servizio, dovrà stipulare con la Licenziante un nuovo contratto a condizioni da concordarsi di volta in volta."
+    },
+    {
+      "page": 5,
+      "text": "Il corrispettivo è pattuito con la modalità di canone periodico annuo da versarsi in via anticipata per i 12 mesi di durata di validità dell’assistenza, mediante Rid debitamente compilato in occasione della sottoscrizione del contratto."
+    },
+    {
+      "page": 6,
+      "text": "DURATA, RECESSO, SOSPENSIONE E RISOLUZIONE 34."
+    },
+    {
+      "page": 6,
+      "text": "(i) in qualsiasi momento, con un preavviso scritto al Cliente di 2 mesi;"
+    },
+    {
+      "page": 6,
+      "text": "Alla scadenza del Contratto o in caso di suo scioglimento, per qualsiasi ragione intervenuto, la Licenziante cesserà di fornire tutti i servizi prestati in esecuzione del Contratto, compresi quelli di assistenza e manutenzione."
+    },
+    {
+      "page": 6,
+      "text": "Pertanto, [FORNITORE] potrebbe decidere, a suo insindacabile giudizio, nel corso della durata del presente Contratto, di ritirare dal mercato i Servizi Cloud e/o i propri Software (eventualmente sostituendoli con nuove soluzioni tecnologiche)."
+    },
+    {
+      "page": 6,
+      "text": "- [FORNITORE] comunicherà per iscritto (anche a mezzo e-mail) al Cliente, con un preavviso di almeno due mesi, che intende ritirare dal mercato uno o più Servizi Cloud e/o i Software (ciascuno di essi il “Prodotto Obsoleto”);"
+    },
+    {
+      "page": 6,
+      "text": "- laddove il Prodotto Obsoleto non fosse sostituito da alcun Nuovo Prodotto, il Contratto cesserà di produrre effetti alla sua naturale scadenza in via automatica;"
+    },
+    {
+      "page": 7,
+      "text": "In mancanza di esercizio della facoltà di recesso da parte del Cliente, nei termini e nei modi sopra indicati, le modifiche al Contratto si intenderanno da quest’ultimo definitivamente conosciute e accettate e diverranno definitivamente efficaci e vincolanti."
+    },
+    {
+      "page": 7,
+      "text": "I dati verranno trattati per tutta la durata del rapporto contrattuale e, successivamente alla sua cessazione, ove necessario per l’espletamento degli adempimenti di legge, per i tempi previsti dalla normativa fiscale e civilistica o per la tutela dei diritti in sede giudiziale."
+    },
+    {
+      "page": 9,
+      "text": "Durata del trattamento Durata collegata alla natura e finalità del trattamento, ovvero esclusivamente il tempo necessario all’esecuzione del contratto ed alla soddisfazione delle richieste del Cliente e dell’interessato."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

@@ -1,0 +1,113 @@
+{
+  "id": "c08",
+  "sector": "hosting",
+  "pages": 42,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 7,
+      "text": "Il Cliente prende atto e accetta che tale documentazione sarà conservata da [FORNITORE] per finalità di prova contrattuale e tutela legale per l’intera durata del contratto e per un periodo successivo di 10 anni dalla cessazione dello stesso, in co nformità all’Art."
+    },
+    {
+      "page": 7,
+      "text": "Il Servizio inizia con il perfezionamento del Contratto e ha durata di un anno solare, oppure una durata pari a quella indicata nel Modulo d’ordine se questo presenta un diverso termine."
+    },
+    {
+      "page": 7,
+      "text": "Resta inteso che la durata del Servizio e il relativo ciclo di fatturazione decorrono dalla data di invio delle Credenziali di Accesso da parte di [FORNITORE] , indipendentemente dall’effettivo primo utilizzo da parte del Cliente."
+    },
+    {
+      "page": 7,
+      "text": "Il Servizio viene erogato fino alla scadenza del Contratto."
+    },
+    {
+      "page": 7,
+      "text": "A mero titolo di cortesia [FORNITORE] invierà alla Email di Contatto indicata dal Cliente in sede di attivazione del Servizio (che dovrà essere tenuta aggiornata a cura del Cliente), un preavviso di scadenza, senza con ciò assumere alcuna obbligazione al riguardo."
+    },
+    {
+      "page": 7,
+      "text": "Il Cliente rimane comunque obbligato a verificare eventuali scadenze dei Servizi."
+    },
+    {
+      "page": 7,
+      "text": "Il Servizio si rinnova con la frequenza indicata nel Modulo d’ordine."
+    },
+    {
+      "page": 7,
+      "text": "Al rinnovo si applicano il “Listino Prezzi” e le Condizioni Contrattuali (CGS + Schede Tecniche) vigenti in quel _______________________________________________________________________________________ [FORNITORE] - Condizioni Generali di Servizio + Contratto trattamento dati – pag."
+    },
+    {
+      "page": 8,
+      "text": "Costituisce specifico onere del Cliente attivarsi in tempo per il rinnovo al fine di garantire la continuità del servizio."
+    },
+    {
+      "page": 8,
+      "text": "Modalità di Rinnovo e Termini di Disdetta."
+    },
+    {
+      "page": 8,
+      "text": "Il rinnovo del Servizio avviene con le seguenti modalità, differenziate in base al metodo di pagamento e alla tipologia di servizio:"
+    },
+    {
+      "page": 8,
+      "text": "a) Rinnovo Automatico (Esclusivamente con Addebito Diretto/SEPA):"
+    },
+    {
+      "page": 8,
+      "text": "qualora il Cliente abbia attivato la domiciliazione bancaria (SEPA SDD), il Servizio si intende a rinnovo automatico (tacito rinnovo)."
+    },
+    {
+      "page": 8,
+      "text": "Alla scadenza, il sistema provvederà all'addebito automatico e al rinnovo per un periodo uguale a quello iniziale."
+    },
+    {
+      "page": 8,
+      "text": "Il Cliente ha facoltà di impedire il rinnovo inviando disdetta (o disattivando il rinnovo automatico da Area Clienti) entro i seguenti termini tassativi, necessari per la revoca tecnica del flusso bancario:"
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

@@ -1,0 +1,113 @@
+{
+  "id": "c18",
+  "sector": "energia",
+  "pages": 4,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "2 Durata, rinnovo, disdetta e recesso del contratto 2."
+    },
+    {
+      "page": 1,
+      "text": "1 Il contratto ha una durata di dodici mesi, tacitamente rinnovabile, dalla data di decorrenza dell’avvio della somministrazione che avverrà:"
+    },
+    {
+      "page": 1,
+      "text": "2 Il contratto si rinnova tacitamente di anno in anno, salvo disdetta inviata da ciascuna delle parti all’altra mediante raccomandata con almeno 30 giorni di preavviso rispetto alla data di scadenza del contratto, con gli effetti previsti dalle presenti Condizioni Generali."
+    },
+    {
+      "page": 1,
+      "text": "Il termine di preavviso decorre dalla data di ricevimento da parte del Fornitore della comunicazione di recesso."
+    },
+    {
+      "page": 1,
+      "text": "Il recesso si considera efficace a tutti gli effetti solo ed esclusivamente con l’apposizione dei sigilli al contatore da parte del personale autorizzato dal Distributore."
+    },
+    {
+      "page": 1,
+      "text": "A tal fine, nel caso di contatori non accessibili, il Cliente finale dovrà consentire al Distributore, entro la data di scade nza del termine di preavviso, la lettura del contatore per rilevare l’ultimo consumo, nonché la chiusura/rimozione del contatore."
+    },
+    {
+      "page": 1,
+      "text": "Nel caso in cui le descritte attività di lettura/chiusura/rimozione del contatore non venissero consentite o comunque non eseguite per fatto imputabile al Cliente stesso, il recesso non potrà considerarsi efficace."
+    },
+    {
+      "page": 1,
+      "text": "Il Fornitore garantirà la fornitura fino alla data di efficacia del recesso, a partire dal quale avrà decorrenza la nuova fornitura."
+    },
+    {
+      "page": 1,
+      "text": "Il Cliente è tenuto al pagamento degli importi dovuti ai sensi del presente Cont ratto in virtù della fornitura prestata fino alla data di efficacia del recesso."
+    },
+    {
+      "page": 1,
+      "text": "4 Per le forniture di energia elettrica in media tensione il termine di preavviso per il recesso del Cliente è pari a 9 mesi;"
+    },
+    {
+      "page": 1,
+      "text": "in caso di mancato rispetto di detto termine da parte del Cliente, il Fornitore si riserva la facoltà di addebitare al Cliente un importo pari a 0,010 €/kWh applicato sul consumo medio mensile per il periodo di mancato rispetto del termine di preavviso."
+    },
+    {
+      "page": 1,
+      "text": "5 Con riferimento alle forniture di energia elettrica i n media tensione, il cliente potrà esercitare il diritto di recesso esclusivamente mediante comunicazione da inoltrare al Fornitore attraverso posta elettronica certificata al seguente indirizzo:"
+    },
+    {
+      "page": 1,
+      "text": "6 Il Fornitore, in ogni caso, mediante raccomandata a/r, può esercitare in qualsiasi momento la facoltà di recedere unilateralmente dal contratto, dando un preavviso di sei mesi."
+    },
+    {
+      "page": 1,
+      "text": "Il termine di preavviso decorre a part ire dal primo giorno del primo mese successivo a quello di ricevimento da parte del Cliente della comunicazione di recesso."
+    },
+    {
+      "page": 1,
+      "text": "1 Al ricevimento della bolletta/fattura, il Cliente dovrà effettuare il pagamento del corrispettivo ivi esposto entro la data di scadenza e con le modalità indicate nella bolletta stessa."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

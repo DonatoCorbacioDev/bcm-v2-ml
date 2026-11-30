@@ -1,0 +1,113 @@
+{
+  "id": "c19",
+  "sector": "energia",
+  "pages": 8,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "è la deliberazione dell’ARERA che all’Allegato A, come modificato con Delibera 783/2017/R/com del 23/11/2017 e Delibera 196/2019/R/com del 21/05/2019, stabilisce modalità e tempistiche relative alla disciplina del recesso dai contratti di fornitura."
+    },
+    {
+      "page": 2,
+      "text": "5 Durata contrattuale e diritto di recesso 5."
+    },
+    {
+      "page": 2,
+      "text": "il venditore entrante munito di apposita procura rilasciata dal Cliente dovrà esercitare il recesso per conto del medesimo Cliente mediante invio della richiesta di switching al SII."
+    },
+    {
+      "page": 2,
+      "text": "2 Se il Cliente recede non per transitare ad altro venditore, bensì per cessare semplicemente la fornitura, il termine di preavviso è di 1 (un) mese a decorrere dalla data di ricevimento della comunicazione di recesso da parte del Fornitore."
+    },
+    {
+      "page": 2,
+      "text": "In tale ipotesi la comunicazione di recesso dovrà essere inoltrata dal Cliente all’indirizzo del Fornitore mediante raccomanda con ricevuta di ritorno."
+    },
+    {
+      "page": 2,
+      "text": "3 Nel contratto in cui vi sia un punto alimentato in media tensione e/o nel caso in cui sia ricompreso almeno un punto alimentato in tensione diversa dalla bassa è previsto il recesso anticipato con un preavviso di 12 (dodici) mesi decorrente dalla data di ricevimento della comunicazione di recesso da parte del Fornitore da esercitarsi:"
+    },
+    {
+      "page": 2,
+      "text": "i) attraverso il venditore entrante con le modalità previste dall’Allegato A alla delibera 302/2016/R/com, Titolo I recante “Disposizioni generali”, ii) oppure direttamente da parte del Cliente, con invio della comunicazione di recesso, a mezzo raccomandata A/R o PEC, al Fornitore."
+    },
+    {
+      "page": 2,
+      "text": "4 È facoltà del Fornitore recedere in qualsiasi momento dai contratti, o anche da uno solo di essi, con un termine di preavviso di 6 (sei) mesi decorrente dal ricevimento della comunicazione di recesso da parte del Cliente, che dovrà essere inoltrata mediante raccomandata con ricevuta di ritorno."
+    },
+    {
+      "page": 3,
+      "text": "conseguentemente non verrà data esecuzione al contratto di vendita e gli effetti del recesso del contratto con il precedente venditore verranno meno."
+    },
+    {
+      "page": 3,
+      "text": "Dell’accettazione o rifiuto della voltura viene data comunicazione al Cliente nel rispetto delle tempistiche previste dalla regolazione e dell’eventuale termine di preavviso per l’esercizio del diritto di ripensamento."
+    },
+    {
+      "page": 4,
+      "text": "A tal fine il Cliente conferisce sin d’ora, con la sottoscrizione del presente contratto e per tutta la sua durata, mandato senza rappresentanza ex art."
+    },
+    {
+      "page": 5,
+      "text": "1 Il Cliente è tenuto a pagare i corrispettivi fatturati entro il termine di scadenza indicato in bolletta, il quale non potrà essere inferiore a 20 (venti) giorni dalla data di emissione della stessa."
+    },
+    {
+      "page": 5,
+      "text": "Nel caso in cui il reclamo sia respinto, il Cliente sarà tenuto a pagare l’importo già richiesto, oltre agli interessi di mora a decorrere dalla scadenza della bolletta e ad eventuali ulteriori spese (comprese quelle di verifica), comunicati al Cliente nella bolletta successiva o con apposito avviso."
+    },
+    {
+      "page": 5,
+      "text": "Le somme oggetto di rateizzazione sono maggiorate del Tasso di riferimento fissato dalla Banca Centrale Europea, disponibile presso il sito [SITO_3] , calcolato dal giorno di scadenza del termine fissato per il pagamento della fattura."
+    },
+    {
+      "page": 5,
+      "text": "La suddetta fideiussione resterà in vigore per tutta la durata del Contratto e per i successivi 3 (tre) mesi dalla scadenza dello stesso."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}

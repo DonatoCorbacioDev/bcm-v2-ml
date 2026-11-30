@@ -1,0 +1,61 @@
+{
+  "id": "c21",
+  "sector": "noleggio stampanti (PA)",
+  "pages": 3,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "END_DATE": {
+      "status": "todo",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "- mantenere i prezzi fissati per la durata del contratto;"
+    },
+    {
+      "page": 3,
+      "text": "4 Il presente contratto decorre dal giorno 01/01/2025 fino al 31/12/2026 e non potrà essere rinnovato tacitamente, con diritto di recesso qualora non vengano rispettati gli impegni da parte della ditta affidataria."
+    }
+  ],
+  "annotator": "",
+  "reviewed": false
+}
