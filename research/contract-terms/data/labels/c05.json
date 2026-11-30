@@ -1,49 +1,50 @@
 {
   "id": "c05",
   "sector": "telecomunicazioni",
+  "split": "dev",
   "pages": 19,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
+      "status": "ambiguous",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Di base a tempo indeterminato; solo i servizi dedicati (12, 24 o 36 mesi) si rinnovano tacitamente."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 120,
+      "unit": "giorni",
+      "quote": "salvo disdetta da inviarsi con un preavviso di almeno 120 giorni",
+      "page": 2,
+      "note": "Vale per i servizi che si rinnovano; anche il recesso è di 120 giorni.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "ambiguous",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "'Per ugual periodo': 12, 24 o 36 mesi secondo l'offerta."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "Qualora il Cliente non rinnovi annualmente il servizio di fornitura della casella di posta, [FORNITORE] ITALIA disattiverà la casella medesima."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

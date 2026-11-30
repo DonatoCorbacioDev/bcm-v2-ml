@@ -1,49 +1,50 @@
 {
   "id": "c13",
   "sector": "manutenzione",
+  "split": "blind",
   "pages": 4,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "si intende tacitamente r innovato di anno in anno",
+      "page": 3,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 3,
+      "unit": "mesi",
+      "quote": "almeno 3 mesi prima della scadenza",
+      "page": 3,
+      "note": "In mesi, da non convertire in 90 giorni.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "di anno in anno per un’identica durata",
+      "page": 3,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Durata 1 anno dalla sottoscrizione, nessuna data scritta."
     }
   },
   "candidates": [
@@ -64,6 +65,6 @@
       "text": "Il Manutentore si riserva la facoltà di apportare u lteriori variazioni al canone, in aggiunta dell’agg iornamento ISTAT e comunque successivamente alla prima scadenz a contrattuale prevista, comunicandola al Committente mezzo informativa scritta entro quattro mesi dalla data di scadenza del contratto e sue successive proroghe."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

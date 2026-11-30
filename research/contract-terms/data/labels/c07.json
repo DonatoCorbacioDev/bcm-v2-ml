@@ -1,49 +1,50 @@
 {
   "id": "c07",
   "sector": "noleggio stampanti",
+  "split": "dev",
   "pages": 4,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
-      "note": ""
+      "quote": "si rinnoverà tacitamente per periodi di dodici mesi ciascuno",
+      "page": 1,
+      "note": "Rinnovo tacito esplicito, art. 2."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 90,
+      "unit": "giorni",
+      "quote": "salvo disdetta di una delle Parti, da inviarsi mediante lettera raccomandata A/R entro 90 giorni dalla scadenza",
+      "page": 1,
+      "note": "Letteralmente 'entro 90 giorni dalla scadenza'; nell'uso commerciale significa almeno 90 giorni prima. Il preavviso di 30 giorni a pag. 1 riguarda gli aumenti di prezzo, non la disdetta.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": ""
+      "status": "found",
+      "value": 12,
+      "unit": "mesi",
+      "quote": "per periodi di dodici mesi ciascuno",
+      "page": 1,
+      "note": "Scritto in lettere: 'dodici mesi'."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre dal mese dopo la consegna o 'dalla data indicata nel Frontespizio': la data non è in queste condizioni generali."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "La durata è 'indicata nel Frontespizio', che non fa parte del documento."
     }
   },
   "candidates": [
@@ -96,6 +97,6 @@
       "text": "Il Cliente prende atto ed acc etta che dopo la risoluzione, i l recesso o cessazione per qualsiasi causa del Contratto, salvo che sia stato acquistato separatamente, non potrà più utilizzare il software."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

@@ -1,49 +1,50 @@
 {
   "id": "c02",
   "sector": "telecomunicazioni",
+  "split": "blind",
   "pages": 28,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "il Contratto si intenderà tacitamente rinnovato a tempo indeterminato",
+      "page": 5,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 30,
+      "unit": "giorni",
+      "quote": "fino a 30 (trenta) giorni prima della data di scadenza del primo periodo di vincolo contrattuale",
+      "page": 5,
+      "note": "Il recesso in ogni momento ha anch'esso 30 giorni: stesso numero, clausola diversa.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Il rinnovo è a tempo indeterminato, non per un periodo: proporre 24 (il vincolo iniziale) è un errore."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Vincolo iniziale di 24 mesi, nessuna data scritta."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "(i) data di scadenza del periodo promozionale, oppure (ii) data di decorrenza del ciclo di fatturazione successivo al momento in cui è stata comun icata la disdetta."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

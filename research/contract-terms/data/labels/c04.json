@@ -1,49 +1,50 @@
 {
   "id": "c04",
   "sector": "telecomunicazioni",
+  "split": "blind",
   "pages": 11,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "Il Contratto si intende tacitamente rinnovato per e guale periodo",
+      "page": 5,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 60,
+      "unit": "giorni",
+      "quote": "entro i 60 (sessanta) giorni precedenti la prima scadenza del Contratto o dei successivi rinnovi",
+      "page": 5,
       "note": "",
-      "notice_kind": null
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "'Per eguale periodo': la durata è un campo vuoto del modulo ('durata di mesi')."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "In tali casi, tuttavi a, [FORNITORE] si attiverà per ridurre al minimo gli ev entuali disagi del Cliente, eventualmente fornendo le necessarie informazioni e/o, se possibile, congruo preavviso."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

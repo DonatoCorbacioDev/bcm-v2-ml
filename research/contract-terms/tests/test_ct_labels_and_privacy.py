@@ -32,6 +32,7 @@ class TestDraftsAndCandidates:
 class TestProblems:
     def test_a_complete_label_with_quotes_on_their_pages_has_none(self) -> None:
         label = draft("x01", "assistenza", PAGES)
+        label["split"] = "dev"
         label["fields"] = {
             "AUTO_RENEW": found(True, None, "si rinnova tacitamente di anno in anno", 2),
             "NOTICE_DAYS": found(90, "giorni", "almeno 90 giorni prima della scadenza", 2, notice_kind="disdetta"),
@@ -42,7 +43,7 @@ class TestProblems:
         assert problems(label, PAGES) == []
 
     def test_a_quote_must_be_on_the_page_it_names(self) -> None:
-        label = {"fields": {"NOTICE_DAYS": found(90, "giorni", "almeno 90 giorni prima della scadenza", 1, notice_kind="disdetta")}}
+        label = {"split": "blind", "fields": {"NOTICE_DAYS": found(90, "giorni", "almeno 90 giorni prima della scadenza", 1, notice_kind="disdetta")}}
         assert problems(label, PAGES) == ["NOTICE_DAYS: la frase non è a pagina 1"]
 
     def test_says_what_is_missing_or_unknown(self) -> None:
@@ -56,6 +57,7 @@ class TestProblems:
         assert "NOTICE_DAYS: unità sconosciuta 'settimane'" in issues
         assert "NOTICE_DAYS: trovato ma senza valore" in issues
         assert "END_DATE: stato sconosciuto 'maybe'" in issues
+        assert "split da scegliere (dev o blind), non None" in issues
 
 
 def committed_files() -> list[Path]:
@@ -81,3 +83,13 @@ def test_nothing_committed_is_shaped_like_a_personal_or_company_identifier() -> 
         if findings:
             leaks[str(path.relative_to(HERE))] = findings[:5]
     assert leaks == {}
+
+
+def test_every_reviewed_label_is_usable_and_blind_tests_are_kept() -> None:
+    """A label marked reviewed has no problems left, and about a third or more of them are blind tests."""
+    labels = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((HERE / "data" / "labels").glob("*.json"))]
+    reviewed = [label for label in labels if label.get("reviewed")]
+    assert all(problems(label) == [] for label in reviewed), [l["id"] for l in reviewed if problems(l)]
+    if reviewed:
+        blind = sum(1 for label in reviewed if label["split"] == "blind")
+        assert blind * 3 >= len(reviewed)

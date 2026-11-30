@@ -1,49 +1,50 @@
 {
   "id": "c22",
   "sector": "manutenzione ascensori (modello)",
+  "split": "dev",
   "pages": 10,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
+      "status": "ambiguous",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Modello con due opzioni da barrare: con rinnovo tacito o senza."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "Il numero di giorni è uno spazio vuoto ('almeno …. giorni'). Le cifre 30 e 90/180 sono proposte di associazioni nelle note.",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "'Per un uguale periodo' di una durata lasciata in bianco."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Modello non compilato."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Modello non compilato."
     }
   },
   "candidates": [
@@ -104,6 +105,6 @@
       "text": "2 – Decorrenza, rinnovazione tacita, durata, recesso Art."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

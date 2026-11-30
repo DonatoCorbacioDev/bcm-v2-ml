@@ -1,49 +1,50 @@
 {
   "id": "c12",
   "sector": "manutenzione caldaie",
+  "split": "dev",
   "pages": 12,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "la durata si intende tacitamente prorogata per periodi successivi annuali",
+      "page": 3,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 60,
+      "unit": "giorni",
+      "quote": "con un preavviso di 60 (sessanta) giorni rispetto alla scadenza iniziale e/o prorogata",
+      "page": 3,
+      "note": "I 90 giorni sono il termine del Fornitore per comunicare i nuovi prezzi.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "per periodi successivi annuali",
+      "page": 3,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Durata 12 mesi dalla decorrenza comunicata a parte."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "9 il servizio potrà essere sospeso a discrezione di [FORNITORE] a decorrere dalle ore 24 del 15° giorno successivo alla scadenza indicata nel documento."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

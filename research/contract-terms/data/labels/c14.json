@@ -1,49 +1,50 @@
 {
   "id": "c14",
   "sector": "manutenzione impianti acqua",
+  "split": "dev",
   "pages": 1,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "il Contratto si intenderà tacitamente rinnovato per un periodo di un anno",
+      "page": 1,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 30,
+      "unit": "giorni",
+      "quote": "almeno 30 giorni prima della data di termine",
+      "page": 1,
+      "note": "Il testo dice 'recedere', ma è a fine periodo e impedisce il rinnovo: in sostanza è una disdetta. I 14 giorni sono il ripensamento.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "per un periodo di un anno",
+      "page": 1,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Un anno dalla sottoscrizione, nessuna data scritta."
     }
   },
   "candidates": [
@@ -60,6 +61,6 @@
       "text": "che prec ede, il Contratto si intenderà tacitamente rinnovato per un periodo di un anno e così via per quelli successivi."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

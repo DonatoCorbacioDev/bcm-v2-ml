@@ -1,49 +1,50 @@
 {
   "id": "c08",
   "sector": "hosting",
+  "split": "blind",
   "pages": 42,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
+      "status": "conflicting",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rinnovo automatico solo con addebito SEPA; con carta o bonifico il rinnovo è manuale."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "conflicting",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "21 giorni per i server dedicati, 15 per gli altri servizi (pag. 8).",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "'Con la frequenza indicata nel Modulo d'ordine'."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "Il Cliente ha facoltà di impedire il rinnovo inviando disdetta (o disattivando il rinnovo automatico da Area Clienti) entro i seguenti termini tassativi, necessari per la revoca tecnica del flusso bancario:"
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

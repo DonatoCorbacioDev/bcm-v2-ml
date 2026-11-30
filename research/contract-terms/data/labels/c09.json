@@ -1,49 +1,50 @@
 {
   "id": "c09",
   "sector": "software",
+  "split": "blind",
   "pages": 10,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "si rinnoverà automaticamente alla scadenza per periodi successivi di un anno",
+      "page": 5,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
-      "note": "",
-      "notice_kind": null
+      "status": "found",
+      "value": 6,
+      "unit": "mesi",
+      "quote": "almeno 6 (sei) mesi prima del termine via via in scadenza",
+      "page": 5,
+      "note": "In mesi, da non convertire. I 6 mesi di preavviso del recesso del licenziante sono un'altra clausola.",
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "per periodi successivi di un anno",
+      "page": 5,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "'Fino al 31 dicembre dell'anno di sottoscrizione': relativa, l'anno non è scritto."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "2 Nel corso della durata del Contratto, dovessero v erificarsi circostanze imprevedibili tali da rendere maggiormente onerosa l’esecuzione delle prestazioni da parte della Licenziante, la stessa avrà il diritto di richiedere al Cliente un equo compenso una tantum con le modalità previste dall’art."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

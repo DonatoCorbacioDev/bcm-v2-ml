@@ -1,48 +1,49 @@
 {
   "id": "c21",
   "sector": "noleggio stampanti (PA)",
+  "split": "blind",
   "pages": 3,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": false,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "non potrà essere rinnovato tacitamente",
+      "page": 3,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "Nessun rinnovo, quindi nessuna disdetta.",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Nessun rinnovo."
     },
     "START_DATE": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": "2025-01-01",
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "decorre dal giorno 01/01/2025",
+      "page": 3,
       "note": ""
     },
     "END_DATE": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": "2026-12-31",
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "fino al 31/12/2026",
+      "page": 3,
       "note": ""
     }
   },
@@ -56,6 +57,6 @@
       "text": "4 Il presente contratto decorre dal giorno 01/01/2025 fino al 31/12/2026 e non potrà essere rinnovato tacitamente, con diritto di recesso qualora non vengano rispettati gli impegni da parte della ditta affidataria."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

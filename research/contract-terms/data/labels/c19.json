@@ -1,49 +1,50 @@
 {
   "id": "c19",
   "sector": "energia",
+  "split": "dev",
   "pages": 8,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": false,
       "unit": null,
-      "quote": "",
-      "page": null,
-      "note": ""
+      "quote": "è a tempo indeterminato",
+      "page": 2,
+      "note": "Nessun rinnovo: il contratto non scade. 'Si rinnovano tacitamente' a pag. 7 riguarda le condizioni economiche."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "Nessuna disdetta (non c'è scadenza). Esiste solo il recesso: 1 mese o 12 mesi secondo il tipo di fornitura.",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Tempo indeterminato."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Tempo indeterminato."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "La suddetta fideiussione resterà in vigore per tutta la durata del Contratto e per i successivi 3 (tre) mesi dalla scadenza dello stesso."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

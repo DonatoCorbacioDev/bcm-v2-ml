@@ -14,6 +14,10 @@ One JSON file per document in data/labels/, written by a person reading the
 `notice_kind` tells which notice it is: the one to stop a tacit renewal
 ("disdetta") or the one to leave the contract early ("recesso"). Mixing them up
 is one of the critical mistakes the research watches for.
+
+`split` keeps development and blind tests apart, fixed before any model is
+tried: prompts and rules are tuned on "dev" only; "blind" is measured once per
+version, at the end.
 """
 
 from __future__ import annotations
@@ -25,6 +29,7 @@ from .fields import Field
 STATUSES = ("todo", "found", "absent", "ambiguous", "conflicting")
 UNITS = ("giorni", "mesi", "anni", None)
 NOTICE_KINDS = ("disdetta", "recesso", None)
+SPLITS = ("dev", "blind")
 
 _KEYWORDS = re.compile(r"tacit|rinnov|disdett|preavviso|recess|durata|scadenz|proroga", re.I)
 _SENTENCE = re.compile(r"[^.;:!?]+[.;:!?]?")
@@ -59,6 +64,7 @@ def draft(doc_id: str, sector: str, pages: list[str]) -> dict:
     return {
         "id": doc_id,
         "sector": sector,
+        "split": None,
         "pages": len(pages),
         "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
         "fields": fields,
@@ -75,6 +81,8 @@ def problems(label: dict, pages: list[str] | None = None) -> list[str]:
     its page: a label is held to the same provenance rule as a model.
     """
     issues: list[str] = []
+    if label.get("split") not in SPLITS:
+        issues.append(f"split da scegliere (dev o blind), non {label.get('split')!r}")
     for name, entry in label.get("fields", {}).items():
         status = entry.get("status")
         if status not in STATUSES:

@@ -1,49 +1,50 @@
 {
   "id": "c10",
   "sector": "software",
+  "split": "dev",
   "pages": 1,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "si rinnoverà tacitamente per successivi periodi di trentasei mesi ciascuno",
+      "page": 1,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "ambiguous",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "Termine a data fissa: 'entro il 30 giugno dell'anno solare' di scadenza, non un numero di giorni. I 200 giorni sono il preavviso del Fornitore per cambiare i prezzi.",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 36,
+      "unit": "mesi",
+      "quote": "per successivi periodi di trentasei mesi ciascuno",
+      "page": 1,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     }
   },
   "candidates": [
@@ -88,6 +89,6 @@
       "text": "In tal caso la sospensione verrà comunicata al Cliente con un preavviso di tre giorni lavorativi;"
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

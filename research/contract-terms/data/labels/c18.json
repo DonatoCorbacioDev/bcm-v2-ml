@@ -1,49 +1,50 @@
 {
   "id": "c18",
   "sector": "energia",
+  "split": "blind",
   "pages": 4,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
-      "value": null,
+      "status": "found",
+      "value": true,
       "unit": null,
-      "quote": "",
-      "page": null,
+      "quote": "Il contratto si rinnova tacitamente di anno in anno",
+      "page": 1,
       "note": ""
     },
     "NOTICE_DAYS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 30,
+      "unit": "giorni",
+      "quote": "con almeno 30 giorni di preavviso rispetto alla data di scadenza del contratto",
+      "page": 1,
       "note": "",
-      "notice_kind": null
+      "notice_kind": "disdetta"
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
-      "value": null,
-      "unit": null,
-      "quote": "",
-      "page": null,
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "di anno in anno",
+      "page": 1,
       "note": ""
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "1 Al ricevimento della bolletta/fattura, il Cliente dovrà effettuare il pagamento del corrispettivo ivi esposto entro la data di scadenza e con le modalità indicate nella bolletta stessa."
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }

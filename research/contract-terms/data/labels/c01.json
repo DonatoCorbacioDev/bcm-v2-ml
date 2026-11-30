@@ -1,49 +1,50 @@
 {
   "id": "c01",
   "sector": "telecomunicazioni",
+  "split": "dev",
   "pages": 29,
   "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
   "fields": {
     "AUTO_RENEW": {
-      "status": "todo",
+      "status": "conflicting",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Raccolta di condizioni per molti servizi: alcuni con rinnovo tacito, altri 'con espressa esclusione del rinnovo tacito' (pag. 18)."
     },
     "NOTICE_DAYS": {
-      "status": "todo",
+      "status": "conflicting",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": "",
+      "note": "Preavvisi diversi per servizio e per parte: 30 giorni il Cliente, 60 il Fornitore (pag. 5), 30 giorni altrove.",
       "notice_kind": null
     },
     "RENEWAL_MONTHS": {
-      "status": "todo",
+      "status": "conflicting",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "A tempo indeterminato (pag. 5), 12 mesi (pag. 24), 12 o 24 mesi (pag. 20) a seconda del servizio."
     },
     "START_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Decorre da un evento (firma, attivazione), nessuna data scritta."
     },
     "END_DATE": {
-      "status": "todo",
+      "status": "absent",
       "value": null,
       "unit": null,
       "quote": "",
       "page": null,
-      "note": ""
+      "note": "Rimanda al frontespizio / modulo d'ordine, che non fa parte di queste condizioni generali."
     }
   },
   "candidates": [
@@ -108,6 +109,6 @@
       "text": "• il numero di fattura • la data di emissione, il periodo di riferimento e la data di scadenza;"
     }
   ],
-  "annotator": "",
-  "reviewed": false
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
 }
