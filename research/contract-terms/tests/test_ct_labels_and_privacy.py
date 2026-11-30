@@ -64,7 +64,7 @@ def committed_files() -> list[Path]:
     """Every data, label and result file of this research that Git may take (data/private is never committed)."""
     files = [p for p in (HERE / "data").rglob("*.json") if "private" not in p.parts]
     files += list((HERE / "results").glob("*.json")) + list((HERE / "notebooks").glob("*.ipynb"))
-    return files
+    return [p for p in files if not p.name.endswith(".local.json")]  # *.local.json is ignored by Git
 
 
 def test_nothing_committed_is_shaped_like_a_personal_or_company_identifier() -> None:
