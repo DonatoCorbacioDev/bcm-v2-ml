@@ -35,6 +35,12 @@ def from_rules(export: RulesExport) -> tuple[dict[str, dict[Field, str | None]],
     return predictions, timings
 
 
+def rules_sentences(export: RulesExport) -> dict[str, dict[Field, str]]:
+    """The sentence each rule value came from, per document: the guards read it."""
+    return {doc: {f: p.sentence for f, p in prediction.proposals.items() if p.sentence}
+            for doc, prediction in export.predictions.items()}
+
+
 def hybrid(rules: dict[Field, str | None], model: dict[Field, str | None]) -> dict[Field, str | None]:
     """Rules first: where they propose a value it stands; the model fills only what they left empty."""
     return {f: rules.get(f) if rules.get(f) is not None else model.get(f) for f in Field}

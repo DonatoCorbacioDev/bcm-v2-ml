@@ -34,6 +34,35 @@ cd bcm-v2-backend
 mvn test -Dtest=ContractTermsPredictionsExport -Dcontract.terms.export=<path>/research/contract-terms/data/rules_predictions.json
 ```
 
+## Models on real contracts (step 2)
+
+19 public general terms, anonymized, labelled by hand (`data/labels`), split once
+before any model was tried: 11 development contracts, 8 blind tests.
+
+The system measured, frozen before the blind tests were run (`pipeline/system.py`):
+
+1. the backend rules and a local model (`qwen3:4b` through Ollama, temperature 0)
+   each read the contract; the model gets only the passages about duration,
+   renewal and notice (`pipeline/passages.py`);
+2. a model answer must quote the contract word for word, and its number must be
+   in the quote (`pipeline/verify.py`);
+3. a notice taken from a clause about prices, changes or early withdrawal is
+   dropped, and a field the contract states with different values is left
+   empty (`pipeline/conflicts.py`);
+4. **agreement**: a value is proposed only where the rules and the model give
+   the same one. Everything else is left for the user to fill in.
+
+`llama3.2:3b` was tried and dropped on the development split (it found 3 values out of 22).
+
+**Decision rule, fixed before the blind run** (critical errors are wrong values
+on auto-renewal, notice, renewal period or end date):
+
+| Agreement system on the 8 blind contracts | In BCM |
+|---|---|
+| 0-1 critical errors and precision >= 0.9 | a suggestion: value and highlighted clause, confirmed by the user |
+| 2-3 critical errors | only "clauses to check": the renewal clause highlighted in the PDF, no values |
+| worse | not in BCM; the research stays documented |
+
 ## Privacy
 
 Real contracts will be needed to measure what matters. They are handled as a client's would be:

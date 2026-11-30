@@ -120,3 +120,39 @@ class TestRulesAndHybrid:
         mixed = hybrid(rules["x01"], model)
         assert mixed[Field.NOTICE_DAYS] == "90 giorni" and mixed[Field.AUTO_RENEW] == "true"
         assert timings == {"x01": 0.4}
+
+
+class TestGuardsAndAgreement:
+    def test_a_notice_from_a_price_or_withdrawal_clause_is_not_a_renewal_notice(self) -> None:
+        from pipeline.conflicts import wrong_clause
+
+        assert wrong_clause(Field.NOTICE_DAYS, "comunicandole con preavviso di 200 giorni le variazioni dei prezzi")
+        assert wrong_clause(Field.NOTICE_DAYS, "recedere in ogni momento con preavviso di 30 giorni")
+        assert not wrong_clause(Field.NOTICE_DAYS, "salvo disdetta almeno 90 giorni prima della scadenza")
+
+    def test_different_values_for_the_same_field_are_a_conflict_and_written_numbers_are_whole_words(self) -> None:
+        from pipeline.conflicts import conflicting_fields
+
+        several = ["Servizio A: si rinnova per periodi di 12 mesi, salvo disdetta 30 giorni prima. "
+                   "Servizio B: si rinnova per periodi di 24 mesi, salvo disdetta 60 giorni prima."]
+        assert set(conflicting_fields(several)) == {Field.NOTICE_DAYS, Field.RENEWAL_MONTHS}
+        one = ["Si rinnoverà tacitamente per successivi periodi di trentasei mesi ciascuno."]
+        assert conflicting_fields(one) == {}
+
+    def test_agreement_keeps_only_what_rules_and_model_both_say(self) -> None:
+        from pipeline.system import combine
+
+        rules = {Field.NOTICE_DAYS: "90 giorni", Field.AUTO_RENEW: "true", Field.RENEWAL_MONTHS: None}
+        model = {Field.NOTICE_DAYS: "3 mesi", Field.AUTO_RENEW: "false", Field.RENEWAL_MONTHS: "12 mesi"}
+        strict = combine(rules, model)
+        assert strict[Field.NOTICE_DAYS] == "90 giorni" and strict[Field.AUTO_RENEW] is None
+        assert strict[Field.RENEWAL_MONTHS] is None
+        assert combine(rules, model, "agreement_or_single")[Field.RENEWAL_MONTHS] == "12 mesi"
+
+    def test_a_short_quote_is_judged_with_the_words_before_it(self) -> None:
+        from pipeline.conflicts import wrong_clause
+
+        pages = ["Il Fornitore potrà variare i corrispettivi dandone comunicazione con preavviso di 200 giorni "
+                 "prima di ciascuna scadenza contrattuale."]
+        assert wrong_clause(Field.NOTICE_DAYS, "preavviso di 200 giorni prima di ciascuna scadenza", pages)
+        assert not wrong_clause(Field.NOTICE_DAYS, "preavviso di 200 giorni prima di ciascuna scadenza")

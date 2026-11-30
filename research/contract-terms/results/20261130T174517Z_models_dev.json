@@ -1,0 +1,446 @@
+{
+  "name": "models_dev",
+  "createdAt": "20261130T174517Z",
+  "config": {
+    "split": "dev",
+    "models": [
+      "qwen3:4b",
+      "llama3.2:3b"
+    ],
+    "temperature": 0,
+    "passages": "select_passages(limit=6, window=700)",
+    "system": "pipeline/system.py"
+  },
+  "results": {
+    "rules": {
+      "cases": 11,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 0.7,
+          "recall": 0.875,
+          "right": 7,
+          "wrong_or_invented": 3,
+          "missed": 0,
+          "right_abstentions": 1,
+          "critical_errors": 3
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 0.143,
+          "right": 1,
+          "wrong_or_invented": 0,
+          "missed": 6,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 0.857,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 0.824,
+          "recall": 0.636,
+          "right": 14,
+          "wrong_or_invented": 3,
+          "missed": 7,
+          "right_abstentions": 31,
+          "critical_errors": 3
+        }
+      ],
+      "latency": {
+        "mean_ms": 66.24381818181818,
+        "p50_ms": 31.839,
+        "p95_ms": 449.523,
+        "max_ms": 449.523
+      },
+      "critical_mistakes": [
+        {
+          "case": "c05",
+          "field": "AUTO_RENEW",
+          "got": "false",
+          "expected": null
+        },
+        {
+          "case": "c19",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": "false"
+        },
+        {
+          "case": "c22",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": null
+        }
+      ]
+    },
+    "qwen3:4b": {
+      "cases": 11,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 0.75,
+          "recall": 0.75,
+          "right": 6,
+          "wrong_or_invented": 2,
+          "missed": 2,
+          "right_abstentions": 1,
+          "critical_errors": 2
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 0.857,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 0.875,
+          "recall": 1.0,
+          "right": 7,
+          "wrong_or_invented": 1,
+          "missed": 0,
+          "right_abstentions": 3,
+          "critical_errors": 1
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 0.864,
+          "recall": 0.864,
+          "right": 19,
+          "wrong_or_invented": 3,
+          "missed": 3,
+          "right_abstentions": 30,
+          "critical_errors": 3
+        }
+      ],
+      "latency": {
+        "mean_ms": 6836.348981816793,
+        "p50_ms": 6693.445900004008,
+        "p95_ms": 9558.805299995583,
+        "max_ms": 9558.805299995583
+      },
+      "critical_mistakes": [
+        {
+          "case": "c01",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": null
+        },
+        {
+          "case": "c05",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": null
+        },
+        {
+          "case": "c05",
+          "field": "RENEWAL_MONTHS",
+          "got": "12 mesi",
+          "expected": null
+        }
+      ]
+    },
+    "agreement": {
+      "cases": 11,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 1.0,
+          "recall": 0.75,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 2,
+          "right_abstentions": 3,
+          "critical_errors": 0
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 0.143,
+          "right": 1,
+          "wrong_or_invented": 0,
+          "missed": 6,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 0.857,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 1.0,
+          "recall": 0.591,
+          "right": 13,
+          "wrong_or_invented": 0,
+          "missed": 9,
+          "right_abstentions": 33,
+          "critical_errors": 0
+        }
+      ],
+      "latency": {
+        "mean_ms": 6836.348981816793,
+        "p50_ms": 6693.445900004008,
+        "p95_ms": 9558.805299995583,
+        "max_ms": 9558.805299995583
+      },
+      "critical_mistakes": []
+    },
+    "agreement_or_single": {
+      "cases": 11,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 0.7,
+          "recall": 0.875,
+          "right": 7,
+          "wrong_or_invented": 3,
+          "missed": 0,
+          "right_abstentions": 1,
+          "critical_errors": 3
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 1.0,
+          "recall": 0.857,
+          "right": 6,
+          "wrong_or_invented": 0,
+          "missed": 1,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 0.875,
+          "recall": 1.0,
+          "right": 7,
+          "wrong_or_invented": 1,
+          "missed": 0,
+          "right_abstentions": 3,
+          "critical_errors": 1
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 0.833,
+          "recall": 0.909,
+          "right": 20,
+          "wrong_or_invented": 4,
+          "missed": 1,
+          "right_abstentions": 30,
+          "critical_errors": 4
+        }
+      ],
+      "latency": {
+        "mean_ms": 6836.348981816793,
+        "p50_ms": 6693.445900004008,
+        "p95_ms": 9558.805299995583,
+        "max_ms": 9558.805299995583
+      },
+      "critical_mistakes": [
+        {
+          "case": "c01",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": null
+        },
+        {
+          "case": "c05",
+          "field": "RENEWAL_MONTHS",
+          "got": "12 mesi",
+          "expected": null
+        },
+        {
+          "case": "c19",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": "false"
+        },
+        {
+          "case": "c22",
+          "field": "AUTO_RENEW",
+          "got": "true",
+          "expected": null
+        }
+      ]
+    },
+    "llama3.2:3b": {
+      "cases": 11,
+      "table": [
+        {
+          "field": "AUTO_RENEW",
+          "precision": 1.0,
+          "recall": 0.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 8,
+          "right_abstentions": 3,
+          "critical_errors": 0
+        },
+        {
+          "field": "NOTICE_DAYS",
+          "precision": 0.75,
+          "recall": 0.429,
+          "right": 3,
+          "wrong_or_invented": 1,
+          "missed": 4,
+          "right_abstentions": 3,
+          "critical_errors": 1
+        },
+        {
+          "field": "RENEWAL_MONTHS",
+          "precision": 1.0,
+          "recall": 0.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 7,
+          "right_abstentions": 4,
+          "critical_errors": 0
+        },
+        {
+          "field": "START_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "END_DATE",
+          "precision": 1.0,
+          "recall": 1.0,
+          "right": 0,
+          "wrong_or_invented": 0,
+          "missed": 0,
+          "right_abstentions": 11,
+          "critical_errors": 0
+        },
+        {
+          "field": "ALL",
+          "precision": 0.75,
+          "recall": 0.136,
+          "right": 3,
+          "wrong_or_invented": 1,
+          "missed": 19,
+          "right_abstentions": 32,
+          "critical_errors": 1
+        }
+      ],
+      "latency": {
+        "mean_ms": 5471.556763636975,
+        "p50_ms": 5135.091900003317,
+        "p95_ms": 8681.998799998837,
+        "max_ms": 8681.998799998837
+      },
+      "critical_mistakes": [
+        {
+          "case": "c10",
+          "field": "NOTICE_DAYS",
+          "got": "30 giorni",
+          "expected": null
+        }
+      ]
+    }
+  }
+}
