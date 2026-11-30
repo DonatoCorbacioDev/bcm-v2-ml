@@ -76,7 +76,10 @@ def anonymize() -> None:
         anonymizer = Anonymizer({**names.get("_all", {}), **names.get(path.stem, {})})
         pages = [anonymizer.anonymize(page).text for page in json.loads(path.read_text(encoding="utf-8"))]
         (out / path.name).write_text(json.dumps(pages, ensure_ascii=False), encoding="utf-8")
-        findings = collections.Counter(kind for page in pages for kind, _ in pii_findings(page, all_names))
+        # Another document's short names ("ista") are common syllables here: only its long ones are looked for.
+        own = set(names.get(path.stem, {})) | set(names.get("_all", {}))
+        checked = [n for n in all_names if n in own or len(n) >= 5]
+        findings = collections.Counter(kind for page in pages for kind, _ in pii_findings(page, checked))
         leftovers += sum(findings.values())
         print(f"{path.stem}: sostituiti {dict(anonymizer.replaced)} | rimasti {dict(findings) or 'nessuno'}")
     print("RIMASTI IN TOTALE:", leftovers, "(deve essere 0 prima di usare i dati)")

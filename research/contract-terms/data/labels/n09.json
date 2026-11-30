@@ -1,0 +1,114 @@
+{
+  "id": "n09",
+  "sector": "software abbonamento",
+  "split": "blind2",
+  "pages": 10,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": false,
+      "unit": null,
+      "quote": "viene concluso per una durata indeterminata",
+      "page": 2,
+      "note": "Tempo indeterminato: non c'è rinnovo."
+    },
+    "NOTICE_DAYS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Esiste solo il recesso con preavviso di 60 giorni (tempo indeterminato).",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Tempo indeterminato."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Tempo indeterminato."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "Per la Durata del Contratto, al Cliente vengono concessi i diritti di accesso e d’uso dei Servizi, come convenuto nel Modulo d’Ordine, con le seguenti opzioni:"
+    },
+    {
+      "page": 2,
+      "text": "Il presente Contratto entra in vigore alla Data di efficacia e viene concluso per una durata indeterminata (“ Durata”), salvo quanto altriment i indicato nel Modulo d’Ordine."
+    },
+    {
+      "page": 2,
+      "text": "Ogni Parte può recedere dal presente Contratto con preavviso scritto non inferiore a sessanta (60) giorni fino alla fine del mese solare, salvo quanto diversamente indicato nel Modulo d’Ordine."
+    },
+    {
+      "page": 2,
+      "text": "Il Cliente può estrarre i Dati del Cliente per la Durata del Contratto e per i sessanta (60) giorni successi (“ Periodo di estrazione”), salvo quanto diversamente indicato nella Descrizione dei Servizi."
+    },
+    {
+      "page": 2,
+      "text": "Il Fornitore dei Servizi cancellerà i Dati del Cliente o almeno bloccherà detti dati alla scadenza del Periodo di estrazione, fa tto salvo il diritto del Fornitore dei Servizi di utilizzare i Dati del Cliente in forma anonima come previsto nella sezione 3."
+    },
+    {
+      "page": 2,
+      "text": "Salvo quanto diversamente indicato nella Descrizione dei Servizi, il Fornitore dei Servizi comunicherà al Cliente la Modifica con preavviso di almeno quattro (4 ) settimane (“Comunicazione della modifica”)."
+    },
+    {
+      "page": 3,
+      "text": "Contratto di abbonamento Software e Servizi V1/2022 diritto di opporsi alla modifica con preavviso di due ( 2) settimane prima dell’entrata in vigore prevista della modifica ( “Data di efficacia della Modifica ”)."
+    },
+    {
+      "page": 3,
+      "text": "Il Fornitore dei Servizi informerà esplicitamente il Cliente del diritto di risoluzione del Fornitore dei Servizi, del preavviso per l’obiezione del Cliente, della Data di efficacia della Modifica e delle conseguenze della mancata opposizione alla Comunicazione della Modifica."
+    },
+    {
+      "page": 3,
+      "text": "Qualsiasi ordine dei Servizi professionali rimarrà efficace per una durata specificata nel Modulo d’Ordine o nell'Ordine di lavoro in questione o – se non viene specificata detta durata – fino al completamento dei Servizi professionali in questione."
+    },
+    {
+      "page": 7,
+      "text": "La durata del trattamento corrisponde alla durata del Contratto, salvo diversamente specificato nella Descrizione dei Servizi ."
+    },
+    {
+      "page": 7,
+      "text": "Il Fornitore dei Servizi ha diritto di modificare le misure tecniche ed organizzative nel corso della durata del presente DPA, a condizione che esse siano comunque conformi ai requisiti di legge."
+    },
+    {
+      "page": 8,
+      "text": "In caso di opposizione da parte del Cliente, il Fornitore dei Servizi ha il diritto di risolvere il Contratto e il presente DPA con preavviso di cinque (5) giorni lavorativi e conformemente alle ulteriori condizio ni previste nel Contratto."
+    },
+    {
+      "page": 8,
+      "text": "Durata, Risoluzione, Cancellazione e Restituzione dei Dati Personali del Cliente 10."
+    },
+    {
+      "page": 8,
+      "text": "Il presente DPA ha effetto dalla Data di Entrata in Vigore del Contratto e, a partire dalla sua Data di Entrata in Vigore, si intenderà concluso per la durata del Contratto e sarà inteso ed interpretato unitamente al Contratto come un documento unico."
+    },
+    {
+      "page": 8,
+      "text": "2 del presente DPA, il Cliente ha il diritto di accedere ai locali commercial i del Fornitore dei Servizi nei quali sono trattati i Dati Personali del Cliente durante il consueto orario di lavoro (dal lunedì a l venerdì, dalle ore 10 alle ore 14 secondo il fuso orario locale), a seguito di tempestivo preavviso conformemente alla sezione 11."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

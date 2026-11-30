@@ -57,7 +57,7 @@ class TestProblems:
         assert "NOTICE_DAYS: unità sconosciuta 'settimane'" in issues
         assert "NOTICE_DAYS: trovato ma senza valore" in issues
         assert "END_DATE: stato sconosciuto 'maybe'" in issues
-        assert "split da scegliere (dev o blind), non None" in issues
+        assert "split da scegliere (dev, blind, blind2), non None" in issues
 
 
 def committed_files() -> list[Path]:
@@ -91,5 +91,5 @@ def test_every_reviewed_label_is_usable_and_blind_tests_are_kept() -> None:
     reviewed = [label for label in labels if label.get("reviewed")]
     assert all(problems(label) == [] for label in reviewed), [l["id"] for l in reviewed if problems(l)]
     if reviewed:
-        blind = sum(1 for label in reviewed if label["split"] == "blind")
+        blind = sum(1 for label in reviewed if label["split"].startswith("blind"))
         assert blind * 3 >= len(reviewed)

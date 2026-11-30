@@ -1,0 +1,94 @@
+{
+  "id": "n16",
+  "sector": "servizio idrico",
+  "split": "blind2",
+  "pages": 16,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": false,
+      "unit": null,
+      "quote": "avrà termine alla scadenza determinata di pieno diritto, senza necessità di disdetta",
+      "page": 2,
+      "note": "La proroga di massimo tre mesi serve solo a trovare un nuovo appaltatore: non è un rinnovo."
+    },
+    "NOTICE_DAYS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Nessun rinnovo, quindi nessuna disdetta.",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Nessun rinnovo."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "18 mesi dalla stipula, nessuna data."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "18 mesi dalla stipula, nessuna data."
+    }
+  },
+  "candidates": [
+    {
+      "page": 2,
+      "text": "2 - Durata La durata del contratto è stabilita in mesi 18 con efficacia a decorrere dalla data di stipula."
+    },
+    {
+      "page": 2,
+      "text": "Il Contratto avrà termine alla scadenza determinata di pieno diritto, senza necessità di disdetta, preavviso, salvo il completamento da parte dell’Appaltatore di tutte le prestazioni e obbligazioni da rendere."
+    },
+    {
+      "page": 2,
+      "text": "Si precisa che l’accordo quadro potrà avere una durata inferiore rispetto a quella prevista nel presente articolo, nelle seguenti ipotesi, indicate a titolo non esaustivo, e comunque non riconducibili e/o dipendenti dalla volontà del Committente:"
+    },
+    {
+      "page": 2,
+      "text": "50/2016, la durata dell’accordo potrà essere prorogata per il tempo strettamente necessario (massimo tre mesi) alla conclusione delle procedure per l'individuazione di un nuovo contraente agli stessi prezzi, patti e condizioni o più favorevoli per il Committente."
+    },
+    {
+      "page": 4,
+      "text": "il personale, i consumi, le manutenzioni, i trasporti, consegna e scarico, ed ogni altra attività indicata e descritta nei documenti di gara ad esclusione dell’IVA di legge e rimarranno fis si ed invariabili per tutta la durata contrattuale."
+    },
+    {
+      "page": 7,
+      "text": "L ’Appaltatore si obbliga, altresì, a continuare ad applicare i suindicati contratti collettivi anch e dopo la loro scadenza e fino alla loro sostituzione."
+    },
+    {
+      "page": 15,
+      "text": "26 - Facoltà di Recesso Il Committente può recedere dal contratto secondo quanto previsto nell’art."
+    },
+    {
+      "page": 15,
+      "text": "50/2016 , dando comunicazione scritta con un preavviso non inferiore a 30 (trenta) giorni, anche se sono iniziate le prestazioni."
+    },
+    {
+      "page": 15,
+      "text": "Il recesso non ha effetto per i servizi già effettuati."
+    },
+    {
+      "page": 16,
+      "text": "L’informativa di [FORNITORE] è presente al seguente indirizzo [SITO_2] La durata del trattamento è strettamente connessa all’oggetto contrattuale;"
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

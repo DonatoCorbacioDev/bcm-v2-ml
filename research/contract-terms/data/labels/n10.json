@@ -1,0 +1,114 @@
+{
+  "id": "n10",
+  "sector": "software licenza",
+  "split": "blind2",
+  "pages": 20,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": true,
+      "unit": null,
+      "quote": "si rinnova tacitamente per la stessa durata",
+      "page": 3,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "found",
+      "value": 90,
+      "unit": "giorni",
+      "quote": "almeno novanta (90) giorni di calendario prima della data di scadenza",
+      "page": 3,
+      "note": "Stesso termine per licenze in abbonamento e servizi delle licenze perpetue. I 30 giorni sono per aumentare le tariffe.",
+      "notice_kind": "disdetta"
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "'Per la stessa durata' del periodo iniziale, indicato nel modulo d'ordine."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Rimanda alle condizioni particolari / modulo d'ordine, non in queste condizioni generali."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "1 Data di efficacia e durata del Contratto 3."
+    },
+    {
+      "page": 1,
+      "text": "2 Data di efficacia e durata della Licenza – Rinnovo 3."
+    },
+    {
+      "page": 2,
+      "text": "significa una concessione della Licenza per la durata del diritto d'autore previsto dal Codice degli Stati Uniti per i programmi informatici."
+    },
+    {
+      "page": 2,
+      "text": "significa una concessione limitata della Licenza per una durata temporale stabilita nei Termini e Condizioni Specifici."
+    },
+    {
+      "page": 3,
+      "text": "1 Data di efficacia e durata del Contratto Il Contratto ha inizio al momento dell’esecuzione completa del Modulo d’Ordine da parte di entrambe le Parti, salvo che la data di efficacia sia disciplinata diversamente dalla legge, come ad esempio nei contratti del settore pubblico."
+    },
+    {
+      "page": 3,
+      "text": "Il Contratto rimane in vigore fino alla scadenza della Licenza, salvo risoluzione anticipata per legge o come previsto nel Contratto."
+    },
+    {
+      "page": 3,
+      "text": "2 Data di efficacia e durata della Licenza – Rinnovo A."
+    },
+    {
+      "page": 3,
+      "text": "una licenza rinnovabile di 3 anni) oppure per un periodo permanente secondo la Licenza Perpetua, ove consentito dalla legge applicabile."
+    },
+    {
+      "page": 3,
+      "text": "Regole specifiche per le Licenze in Abbonamento La Licenza in Abbonamento resta in vigore fino alla fine del Periodo Iniziale o del periodo di rinnovo della Licenza in Abbonamento (“Periodo di Rinnovo”), salvo disdetta come descritto nella Sezione 3."
+    },
+    {
+      "page": 3,
+      "text": "Alla fine del Periodo Iniziale e alla fine di ogni Periodo di Rinnovo, la Licenza in Abbonamento si rinnova tacitamente per la stessa durata."
+    },
+    {
+      "page": 3,
+      "text": "Il rinnovo della Licenza rinnova automaticamente anche i Servizi Software Associati."
+    },
+    {
+      "page": 3,
+      "text": "Regole specifiche per le Licenze Perpetue Fatto salvo il rinnovo della manutenzione, le Licenze Perpetue restano in vigore per tutta la durata del diritto d'autore del Software secondo la legge applicabile, salvo cessazione per legge o come stabilito nel Contratto."
+    },
+    {
+      "page": 3,
+      "text": "3 Scadenza della licenza e del contratto Per la Licenza in Abbonamento, la durata dei Servizi Software Associati è inseparabile dalla durata della Licenza stabilita nel Modulo d'Ordine."
+    },
+    {
+      "page": 3,
+      "text": "Pertanto, si rinnovano automaticamente con la Licenza e terminano contestualmente, secondo le disposizioni dell’Articolo 3."
+    },
+    {
+      "page": 3,
+      "text": "Per la Licenza Perpetua, i Servizi Software Associati sono forniti per la durata concordata tra le Parti nel Modulo d’Ordine e si rinnovano tacitamente salvo disdetta tramite raccomandata con ricevuta di ritorno inviata almeno novanta (90) giorni di calendario prima della data di scadenza."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

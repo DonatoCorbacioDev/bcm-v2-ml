@@ -1,0 +1,86 @@
+{
+  "id": "n02",
+  "sector": "contabilizzazione calore",
+  "split": "blind2",
+  "pages": 3,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": true,
+      "unit": null,
+      "quote": "si intende automaticamente prorogato per la medesima durata del contratto iniziale",
+      "page": 2,
+      "note": "Vale per i servizi di conteggio e ripartizione costi."
+    },
+    "NOTICE_DAYS": {
+      "status": "found",
+      "value": 6,
+      "unit": "mesi",
+      "quote": "almeno sei (6) mesi prima della scadenza",
+      "page": 2,
+      "note": "In mesi, da non convertire.",
+      "notice_kind": "disdetta"
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "'Per la medesima durata del contratto iniziale': la durata non è in queste condizioni."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Rimanda alle condizioni particolari / modulo d'ordine, non in queste condizioni generali."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "6 Sul prezzo del servizio erogato o sui canoni di noleggio, è facoltà di [FORNITORE] applicare, a decorrere dal secondo anno di durata del contratto, un adeguamento annuale corrispondente alla variazione dell’indice positivo dei prezzi al consumo per le famiglie di operai ed impiegati rilevato dall’ISTAT."
+    },
+    {
+      "page": 2,
+      "text": "8 Il contratto afferente i servizi di conteggio, elaborazione dati e ripartizione costi / energia si intende automaticamente prorogato per la medesima durata del contratto iniziale qualora, almeno sei (6) mesi prima della scadenza, non sia stata inviata comunicazione scritta con cui la parte dichiara che non intende avvalersi della proroga."
+    },
+    {
+      "page": 3,
+      "text": "2 Il diritto di recesso si ritiene tempestivamente esercitato se ed in quanto la comunicazione scritta di recesso viene trasmessa ad [FORNITORE] Italia srl via L e p e t i t , 4 0 I -2 0 0 2 0 La in a t e ( M I ) con posta raccomandata o anche con altro mezzo (per es."
+    },
+    {
+      "page": 3,
+      "text": "3 Ai fini del corretta comunicazione di recesso potrete utilizzare, compilandolo, uno dei moduli pubblicati in internet dalle associazioni di consumatori (per es."
+    },
+    {
+      "page": 3,
+      "text": "4 A seguito della corretta e tempestiva comunicazione di recesso e fermo restando quanto stabilito agli articoli 12."
+    },
+    {
+      "page": 3,
+      "text": "In genere [FORNITORE] provvede al rimborso attraverso bonifico bancario nel termine di 14 (quattordici) giorni dalla ricezione della comunicazione di recesso ovvero, al più tardi, 14 (quattordici) giorni dalla riconsegna dei beni."
+    },
+    {
+      "page": 3,
+      "text": "6 Siete tenuti a riconsegnare a [FORNITORE] i beni che in base al contratto sono in vostro possesso nel termine massimo di 14 (quattordici) giorni dalla data di spedizione della vostra comunicazione di recesso."
+    },
+    {
+      "page": 3,
+      "text": "Se tra il giorno di perfezionamento del contratto e la vostra comunicazione di recesso [FORNITORE] ha eseguito su vostra espressa richiesta alcuni o parte dei servizi previsti dal contratto, [FORNITORE] avrà diritto ad un adeguato compenso che potrà compensare con le eventuali somme che vi fossero dovute."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

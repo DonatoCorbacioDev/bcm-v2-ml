@@ -1,0 +1,114 @@
+{
+  "id": "n06",
+  "sector": "noleggio carrelli",
+  "split": "blind2",
+  "pages": 8,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "ambiguous",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Proroga automatica solo se le condizioni particolari prevedono periodi aggiuntivi."
+    },
+    "NOTICE_DAYS": {
+      "status": "found",
+      "value": 6,
+      "unit": "mesi",
+      "quote": "almeno 6 (sei) mesi prima del termine di durata contrattuale in corso",
+      "page": 1,
+      "note": "Vale quando ci sono periodi di rilocazione. Il recesso di 5 giorni lavorativi riguarda solo il noleggio breve.",
+      "notice_kind": "disdetta"
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Rimanda alle condizioni particolari / modulo d'ordine, non in queste condizioni generali."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Rimanda alle condizioni particolari / modulo d'ordine, non in queste condizioni generali."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "La durata del Contratto è pari a quella indicata nelle Condizioni Particolari fatto salvo, per la locazione a breve termine (“Noleggio STR”), quanto previsto agli artt."
+    },
+    {
+      "page": 1,
+      "text": "Tale durata è stabilita in un numero intero di mesi e decorre dal giorno di effettiva consegna dei Mezzi."
+    },
+    {
+      "page": 1,
+      "text": "60 mesi + 24 mesi + 12 mesi), il Contratto verrà automaticamente prorogato per periodo di rilocazione successivo a quello in corso, fatto salvo l’invio di una disdetta scritta da recapitarsi al [FORNITORE] almeno 6 (sei) mesi prima del termine di durata contrattuale in corso."
+    },
+    {
+      "page": 1,
+      "text": "La disciplina del recesso per il Cliente è distinta a seconda dei piani di rental e, in particolare, a seconda che si tratti di una locazione a breve termine (“Noleggio STR”) o di una locazione a lungo termine (“Noleggio LTR”)."
+    },
+    {
+      "page": 1,
+      "text": "Per quanto attiene il Noleggio LTR, al Cliente non è riconosciuto alcun diritto di recesso anticipato."
+    },
+    {
+      "page": 1,
+      "text": "Di conseguenza, l’eventuale disdetta inviata ai sensi dell’art."
+    },
+    {
+      "page": 1,
+      "text": "4 (“Decorrenza e durata”) che precede sarà volta unicamente ad impedire il rinnovo del contratto per il periodo di rilocazione successivo a quello in corso, essendo espressamente escluso qualunque diritto di recesso anticipato:"
+    },
+    {
+      "page": 1,
+      "text": "- durante i periodi di rilocazione maturati a seguito del mancato invi o della disdetta rispetto al periodo iniziale;"
+    },
+    {
+      "page": 1,
+      "text": "e - durante i periodi di rilocazione maturati a seguito di un invio non tempestivo della disdetta."
+    },
+    {
+      "page": 1,
+      "text": "Per quanto attiene il Noleggio STR, al Cliente è riconosciuto il diritto di recedere liberamente dal Contratto, senza il pagamento di alcun onere, mediante invio di una comunicazione scritta a [FORNITORE] con preavviso minimo di cinque giorni lavorativi."
+    },
+    {
+      "page": 1,
+      "text": "Fermo quanto sopra, [FORNITORE] avrà diritto di recedere dal Contratto senza alcun preavviso al verificarsi di una delle seguenti condizioni:"
+    },
+    {
+      "page": 1,
+      "text": "Tale diritto di recesso potrà essere esercitato da [FORNITORE] anche nell’ipotesi in cui i Mezzi siano stati ordinati ma non ancora consegnati al Cliente."
+    },
+    {
+      "page": 1,
+      "text": "Nel caso in cui [FORNITORE] si avvalga del diritto di recesso cui all’art."
+    },
+    {
+      "page": 1,
+      "text": "4 che precede - punti (i), (ii) e (iii) – ovvero nel caso di recesso anticipato del Cliente ai sensi dell’art."
+    },
+    {
+      "page": 2,
+      "text": "Il Canone determinato nel Contratto sarà soggetto annualmente, alla scadenza di ciascun anno contrattuale, senza necessità di richiesta da parte d i [FORNITORE], ad adeguamento con applicazione del 30% dell'incremento dell’indice ISTAT dei prezzi al consumo per le famiglie di operai e impiegati."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

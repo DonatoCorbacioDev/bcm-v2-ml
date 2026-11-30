@@ -1,0 +1,82 @@
+{
+  "id": "n07",
+  "sector": "noleggio macchinari",
+  "split": "blind2",
+  "pages": 4,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "conflicting",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Pag. 1: 'si rinnova automaticamente' se il bene non è restituito, ma anche 'Non trova applicazione un rinnovo tacito'."
+    },
+    "NOTICE_DAYS": {
+      "status": "ambiguous",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Tre giorni, una settimana o un mese, secondo come è calcolato il periodo di base.",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "'Di una durata corrispondente al periodo di base', che non è scritto qui."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Rimanda alle condizioni particolari / modulo d'ordine, non in queste condizioni generali."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "La disdetta è tempestiva se per- viene al locatore, nel caso in cui il periodo di base sia calcolato in gi- orni, tre giorni, nel caso in cui il periodo di base sia calcolato in set- timane, una settimana e nel caso in cui il periodo di base sia cal- colato in mesi, un mese prima della scadenza del periodo di base."
+    },
+    {
+      "page": 1,
+      "text": "3 La disdetta deve essere data per iscritto, senza specificarne i motivi."
+    },
+    {
+      "page": 1,
+      "text": "6 Qualora il locatario continui a utilizzare l’oggetto della locazione dopo la risoluzione del contratto medi ante disdetta, il rapporto di locazione non è da intendersi rinnovato."
+    },
+    {
+      "page": 1,
+      "text": "Non trova applicazione un rinnovo tacito del rapporto di locazione."
+    },
+    {
+      "page": 1,
+      "text": "8 Il locatario si fa carico di eventuali diritti, importi e altri tributi che siano stati riscossi per la durata del contratto sulla base della locazione, del possesso o dell’uso."
+    },
+    {
+      "page": 2,
+      "text": "Il locatore comunicherà tempestivamente al locatario, nei limiti delle sue possibilità, l’inizio, la fine e la durata prevista delle cir- costanze di cui sopra."
+    },
+    {
+      "page": 3,
+      "text": "La conferma di assicura- zione necessaria deve contenere tutti i dati richiesti relativi al tipo, alla portata e alla durata dell’assicurazione."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

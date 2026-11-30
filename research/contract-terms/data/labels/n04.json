@@ -1,0 +1,86 @@
+{
+  "id": "n04",
+  "sector": "software",
+  "split": "blind2",
+  "pages": 6,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": true,
+      "unit": null,
+      "quote": "è previsto il rinnovo tacito",
+      "page": 3,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "ambiguous",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "'Entro 15 gg dalla data di scadenza': stessa formula ambigua di c07 e del caso ho-04 del corpus.",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "found",
+      "value": 1,
+      "unit": "anni",
+      "quote": "per l’anno successivo",
+      "page": 3,
+      "note": "'Confermato alle stesse condizioni per l'anno successivo'."
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Annuale dalla data di attivazione."
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "In mancanza di recesso nei tempi e modi indicati, le modifiche si intenderanno a tutti gli effetti conosciute e accettate."
+    },
+    {
+      "page": 3,
+      "text": "9 - DURATA DEL CONTRATTO La licenza è annuale dalla data di attivazione e, salvo disdetta, è previsto il rinnovo tacito."
+    },
+    {
+      "page": 3,
+      "text": "206/2005 e delle necessarie comunicazioni, detto contratto si intende confermato alle stesse condizioni per l’anno successivo salvo disdetta da inoltrare alla casella di posta help."
+    },
+    {
+      "page": 3,
+      "text": "it compilando apposito modulo denominato “Modulo disdetta rinnovo”, entro 15 gg dalla data di scadenza del contratto."
+    },
+    {
+      "page": 3,
+      "text": "In caso di mancato rinnovo, l’accesso ai dati inseriti nel programma non sarà più consentito."
+    },
+    {
+      "page": 3,
+      "text": "Il Cliente è abilitato a scaricare tutti i dati in qualsiasi momento precedente alla scadenza."
+    },
+    {
+      "page": 4,
+      "text": "12 - CESSAZIONE DEL CONTRATTO Alla cessazione del Contratto, sia in caso di normale scadenza che per risoluzione anticipata, il Fornitore provvederà a disattivare il Servizio fornito."
+    },
+    {
+      "page": 5,
+      "text": "In nessun caso eventuali inadempimenti da parte del Cliente o comportamenti in contrasto con quanto previsto dal Contratto potranno essere considerati quali deroghe al medesimo o tacita accettazione degli stessi anche se non contestati dal Fornitore."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

@@ -1,0 +1,106 @@
+{
+  "id": "n13",
+  "sector": "software studi legali",
+  "split": "blind2",
+  "pages": 4,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "found",
+      "value": true,
+      "unit": null,
+      "quote": "si rinnoverà automaticamente con scadenza periodica per un periodo di dodici (12) mesi",
+      "page": 1,
+      "note": ""
+    },
+    "NOTICE_DAYS": {
+      "status": "found",
+      "value": 90,
+      "unit": "giorni",
+      "quote": "almeno 90 giorni prima della scadenza",
+      "page": 1,
+      "note": "Anche i 90 giorni per variare i prezzi o le condizioni hanno lo stesso numero, ma sono altre clausole.",
+      "notice_kind": "disdetta"
+    },
+    "RENEWAL_MONTHS": {
+      "status": "found",
+      "value": 12,
+      "unit": "mesi",
+      "quote": "per un periodo di dodici (12) mesi",
+      "page": 1,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Durata minima 12 mesi, nessuna data."
+    }
+  },
+  "candidates": [
+    {
+      "page": 1,
+      "text": "(iv) domande, estensioni e rinnovi relativi a uno qualsiasi di tali diritti;"
+    },
+    {
+      "page": 1,
+      "text": "esclusivamente per i Programmi, modiﬁche, interventi e/o manutenzioni effettuati da WKI, in tal caso la sospensione verrà comunicata al Cliente con un preavviso di 1 giorno lavorativo, salvo casi eccezionali di urgenza;"
+    },
+    {
+      "page": 1,
+      "text": "In tal caso la sospensione verrà comunicata al Cliente con un preavviso di 3 giorni lavorativi;"
+    },
+    {
+      "page": 1,
+      "text": "1 Il Cliente dovrà corrispondere al Fornitore, alle rispettive date di scadenza, i compensi dovuti per i Servizi Software e i Servizi Professionali indicati nelle rispettive Proposte d’Ordine, a seconda dei casi."
+    },
+    {
+      "page": 1,
+      "text": "I compensi saranno fatturati dal Fornitore alle scadenze stabilite nella Proposta d’Ordine o nella SDL, a seconda dei casi."
+    },
+    {
+      "page": 1,
+      "text": "Il Cliente riconosce che l’istituto di credito assume l’incarico di pagare le fatture che il Fornitore invierà al Cliente prima della scadenza dell’obbligazione, garantendo altresì che il proprio conto corrente avrà disponibilità sufﬁciente a soddisfare il credito del Fornitore."
+    },
+    {
+      "page": 1,
+      "text": "6 Impregiudicato il disposto di cui al precedente paragrafo, il Fornitore si riserva la facoltà di variare, in qualsiasi momento, il corrispettivo sopra speciﬁcato in misura superiore a quella prevista al precedente paragrafo, previa comunicazione scritta al Cliente con preavviso di 90 giorni."
+    },
+    {
+      "page": 1,
+      "text": "Il Contratto avrà inizio alla Data di Efﬁcacia e continuerà ﬁno alla risoluzione o alla scadenza di tutti i servizi prestati in base ai suoi termini."
+    },
+    {
+      "page": 1,
+      "text": "La durata minima dell’abbonamento ai Servizi Software è di dodici (12) mesi, salvo ove diversamente previsto dalla Proposta d’Ordine (“Periodo Iniziale”)."
+    },
+    {
+      "page": 1,
+      "text": "Al termine del Periodo Iniziale, la durata dell’abbonamento ai Servizi Software si rinnoverà automaticamente con scadenza periodica per un periodo di dodici (12) mesi (ciascuno un “Periodo di Rinnovo”), in assenza di disdetta di una delle parti, da inviarsi all’altra, almeno 90 giorni prima della scadenza."
+    },
+    {
+      "page": 1,
+      "text": "Alla scadenza deﬁnitiva del Contratto, per qualunque motivo o causa:"
+    },
+    {
+      "page": 1,
+      "text": "Il Fornitore si riserva il diritto di modiﬁcare unilateralmente il contenuto del Contratto mediante apposita comunicazione scritta al Cliente con effetto dal primo rinnovo del Contratto successivo a detta comunicazione, ovvero con un preavviso di 90 giorni."
+    },
+    {
+      "page": 4,
+      "text": "2 (Prezzo, Spese e Condizioni di pagamento), 3 (Servizi Software), 5 (Obblighi del Fornitore e Limitazione di Garanzia), 6 (Obblighi e garanzie del Cliente), 7 (Dati del Cliente e Risarcimento) 10 (Diritti di Proprietà Intellettuale) 11 (Limitazione di responsabilità), 12 (Durata e Risoluzione), ,13."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}

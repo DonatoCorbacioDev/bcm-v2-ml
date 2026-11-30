@@ -29,7 +29,7 @@ from .fields import Field
 STATUSES = ("todo", "found", "absent", "ambiguous", "conflicting")
 UNITS = ("giorni", "mesi", "anni", None)
 NOTICE_KINDS = ("disdetta", "recesso", None)
-SPLITS = ("dev", "blind")
+SPLITS = ("dev", "blind", "blind2")  # blind2: new contracts, after the first blind set was seen
 
 _KEYWORDS = re.compile(r"tacit|rinnov|disdett|preavviso|recess|durata|scadenz|proroga", re.I)
 _SENTENCE = re.compile(r"[^.;:!?]+[.;:!?]?")
@@ -82,7 +82,7 @@ def problems(label: dict, pages: list[str] | None = None) -> list[str]:
     """
     issues: list[str] = []
     if label.get("split") not in SPLITS:
-        issues.append(f"split da scegliere (dev o blind), non {label.get('split')!r}")
+        issues.append(f"split da scegliere ({', '.join(SPLITS)}), non {label.get('split')!r}")
     for name, entry in label.get("fields", {}).items():
         status = entry.get("status")
         if status not in STATUSES:

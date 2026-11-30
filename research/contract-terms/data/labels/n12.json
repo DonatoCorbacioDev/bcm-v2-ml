@@ -1,0 +1,114 @@
+{
+  "id": "n12",
+  "sector": "cloud",
+  "split": "blind2",
+  "pages": 14,
+  "source": "condizioni generali pubbliche, anonimizzate (la fonte resta nel manifest privato)",
+  "fields": {
+    "AUTO_RENEW": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Il rinnovo richiede il pagamento ('sarà necessario pagare l'importo concordato per il rinnovo'): non è tacito, ma il testo non lo dice in modo esplicito."
+    },
+    "NOTICE_DAYS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Nessuna disdetta; i 15 giorni sono il recesso del fornitore.",
+      "notice_kind": null
+    },
+    "RENEWAL_MONTHS": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": ""
+    },
+    "START_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Decorre da un evento (firma, consegna, attivazione), nessuna data scritta."
+    },
+    "END_DATE": {
+      "status": "absent",
+      "value": null,
+      "unit": null,
+      "quote": "",
+      "page": null,
+      "note": "Fino alla scadenza dell'ultimo servizio, nessuna data."
+    }
+  },
+  "candidates": [
+    {
+      "page": 3,
+      "text": "2 Il Cliente può gestire il Servizio dal momento in cui è stato attivato fino alla data di scadenza prevista fatto salvo il rispetto dei termini di pagamento concordati."
+    },
+    {
+      "page": 3,
+      "text": "Una volta esaurito il periodo di competenza corrisposto sarà necessario pagare l’importo concordato per il rinnovo del servizio affinché questo non venga interrotto."
+    },
+    {
+      "page": 3,
+      "text": "La continuità del Servizio è garantita dal regolare e tempestivo pagamento del corrispettivo concordato per il rinnovo."
+    },
+    {
+      "page": 4,
+      "text": "Il Fornitore garantisce di procedere periodicamente al rinnovo dei certificati SSL."
+    },
+    {
+      "page": 5,
+      "text": "In tal caso sarà data comunicazione al Cliente a mezzo e-mail con il massimo preavviso possibile;"
+    },
+    {
+      "page": 8,
+      "text": "In tal caso sarà data comunicazione al Cliente a mezzo e-mail con il maggior preavviso possibile;"
+    },
+    {
+      "page": 8,
+      "text": "Il Contratto ha la durata fino alla scadenza dell’ultimo dei servizi Cloud CONDIZIONI DI FORNITURA SERVIZI CLOUD Pag."
+    },
+    {
+      "page": 9,
+      "text": "acquistati dal Cliente, con facoltà di recesso per ciascuna delle Parti da comunicarsi all'altra parte con le modalità previste al successivo art."
+    },
+    {
+      "page": 9,
+      "text": "2 Fatto salvo quanto previsto dagli altri documenti che costituiscono il Contratto, il Cliente prende atto e accetta che alla data di scadenza di ciascun Servizio e comunque, al termine del Contratto a qualsiasi causa dovuto, le Parti saranno automaticamente libere dalle rispettive obbligazioni;"
+    },
+    {
+      "page": 9,
+      "text": "12, il Fornitore, a sua discrezione e senza che l'esercizio di tale facoltà possa essergli contestata come inadempimento o violazione del Contratto, si riserva la facoltà di sospendere il Servizio, anche senza alcun preavviso nel caso in cui:"
+    },
+    {
+      "page": 9,
+      "text": "11Recesso CONDIZIONI DI FORNITURA SERVIZI CLOUD Pag."
+    },
+    {
+      "page": 10,
+      "text": "“Codice del Consumo”), può esercitare il diritto di recesso nelle forme e modalità previste dagli artt."
+    },
+    {
+      "page": 10,
+      "text": "In ogni caso, resta espressamente esclusa ogni altra responsabilità del Fornitore per l'esercizio del diritto di recesso e/o per il mancato utilizzo del Servizio da parte del Cliente ovvero il conseguente diritto di questi a pretendere ogni altro rimborso o indennizzo o risarcimento di qualsiasi tipo e genere."
+    },
+    {
+      "page": 11,
+      "text": "In mancanza di esercizio della facoltà di recesso da parte del Cliente, nei termini e nei modi sopra indicati, le variazioni si intenderanno da questi definitivamente conosciute e accettate."
+    },
+    {
+      "page": 12,
+      "text": "2 In nessun caso eventuali inadempimenti e/o comportamenti del Cliente difformi rispetto al Contratto potranno essere considerati quali deroghe al medesimo o tacita accettazione degli stessi, anche se non contestati dal Fornitore."
+    }
+  ],
+  "annotator": "Claude (bozza), rivista da Donato",
+  "reviewed": true
+}
