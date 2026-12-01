@@ -90,8 +90,8 @@ def _load_model():
         import joblib
         _model = joblib.load(MODEL_PATH)
         logger.info("ML risk model loaded from %s (SHA-256 %s)", MODEL_PATH, actual)
-    except Exception as exc:
-        logger.error("Failed to load ML risk model: %s", exc)
+    except Exception:
+        logger.exception("Failed to load ML risk model")
     return _model
 
 

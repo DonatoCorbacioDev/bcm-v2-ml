@@ -197,8 +197,9 @@ def test_lifespan_raises_when_production_without_database_ca(monkeypatch):
     monkeypatch.setattr(settings, "INTERNAL_API_KEY", "secret")
     monkeypatch.setattr(settings, "INTERNAL_CLAIMS_PUBLIC_KEY", "public-key")
     monkeypatch.setattr(settings, "DB_SSL_CA", "")
+    lifespan = _run_lifespan()
     with pytest.raises(RuntimeError, match="DB_SSL_CA is unset"):
-        asyncio.run(_run_lifespan())
+        asyncio.run(lifespan)
 
 
 def test_anomalies_empty():

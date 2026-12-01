@@ -171,7 +171,8 @@ def test_analyze_clauses_keeps_only_the_shown_fields_with_bounded_size():
     }]})
     clause = _analyze(raw)["clauses"][0]
     assert set(clause) == {"category", "excerpt", "riskLevel", "reasoning"}
-    assert clause["category"].startswith("Rinnovo automatico") and len(clause["category"]) == 80
+    assert clause["category"].startswith("Rinnovo automatico")
+    assert len(clause["category"]) == 80
     assert clause["riskLevel"] == "HIGH"
     assert len(clause["reasoning"]) == 1000
 
