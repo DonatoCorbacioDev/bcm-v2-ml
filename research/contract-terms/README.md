@@ -63,6 +63,29 @@ on auto-renewal, notice, renewal period or end date):
 | 2-3 critical errors | only "clauses to check": the renewal clause highlighted in the PDF, no values |
 | worse | not in BCM; the research stays documented |
 
+## BCM's own implementation (step T3)
+
+The system now runs inside BCM (bcm-v2-backend: ContractTermsGuards, ContractTermsAnalysisService,
+OllamaContractTermsModel, Spring AI). `ContractTermsPredictionsExport#exportAgreement` runs BCM's
+Java code, with the real qwen3:4b, on these documents; BCM stores a document's text without pages,
+so the pages are joined.
+
+Three runs on the 29 documents (all splits now seen), after two fixes found here: a notice list per
+service that runs into the next sentence (c08) proposes nothing, and neither does an unfilled
+template, with boxes to tick or blanks for days and months (c22):
+
+| Split | Precision | Recall | Critical errors |
+|---|---|---|---|
+| dev (11) | 0.94-1.00 (1.00 with the template guard) | 0.71-0.81 | 0 with the template guard |
+| blind (8) | 1.00 | 0.74-0.84 | 0 |
+| blind2 (10) | 1.00 | 0.17-0.33 | 0 |
+
+**The model is not deterministic** on this GPU, even at temperature 0 with a fixed seed: its
+checked answers differed on 16 of 29 documents across three runs, the agreed terms on 8. The
+differences are found / not found, not different values, so the agreement keeps them safe;
+single-run numbers above and in the notebooks are best read as ranges. The fixes were written
+looking at seen documents: a third blind set is needed before claiming the error rate again.
+
 ## Privacy
 
 Real contracts will be needed to measure what matters. They are handled as a client's would be:
