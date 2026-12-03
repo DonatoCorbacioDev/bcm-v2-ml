@@ -15,17 +15,20 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY . .
+# Only what the service runs, named one by one: the code and the trained
+# model. Nothing else of the repository can end up in the image.
+COPY app ./app
+COPY model ./model
+COPY LICENSE .
 
 # Bytecode compiled now, as root: the code stays owned by root and read-only
 # to the service (OWASP Docker Security, non-root user), which therefore
 # cannot rewrite it, and nothing is written next to it at runtime.
-RUN python -m compileall -q /app/app
-
-# A non-root user. Its HOME is /tmp, the only writable place (a tmpfs in
+# Then a non-root user. Its HOME is /tmp, the only writable place (a tmpfs in
 # docker-compose.yml, the root filesystem being read-only): matplotlib's
 # cache, Prophet's Stan output and gunicorn's control socket go there.
-RUN groupadd -r ml && useradd -r -g ml -d /tmp ml
+RUN python -m compileall -q /app/app \
+    && groupadd -r ml && useradd -r -g ml -d /tmp ml
 USER ml
 ENV HOME=/tmp \
     PYTHONDONTWRITEBYTECODE=1
