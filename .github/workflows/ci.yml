@@ -68,7 +68,11 @@ jobs:
           DB_URL: sqlite:///./test.db
           CORS_ORIGINS: http://localhost:3000
 
+      # Not on Dependabot's runs: GitHub gives them no repository secrets (so
+      # no SONAR_TOKEN, and SonarCloud answers "Not authorized"), on purpose, as
+      # they run a dependency's new code. The update is analysed once merged.
       - name: SonarCloud Scan
+        if: github.actor != 'dependabot[bot]'
         uses: SonarSource/sonarcloud-github-action@v5
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
