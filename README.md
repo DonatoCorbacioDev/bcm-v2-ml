@@ -4,15 +4,21 @@ FastAPI ML service for the BCM (Business Contracts Manager) platform. It connect
 read-only to the shared MySQL database and exposes statistical/AI endpoints used
 by the Spring Boot backend.
 
-> **Status: not used by the public demo, being redone.** The risk score is
-> trained on labels derived from the same rule-based formula it is meant to
-> improve on, and the data behind it is synthetic: not reliable enough to alert
-> a real customer. So the backend's daily high-risk notifications are off by
-> default (`ml.risk-notifications.enabled`) and the dashboard widgets that
-> used this service are hidden. The service will be rebuilt around problems
-> BCM actually has, starting from the labelled contract clauses in
-> [bcm-v2-backend](https://github.com/DonatoCorbacioDev/bcm-v2-backend#what-is-switched-off-and-why),
-> measured against a rule-based baseline on blind test sets.
+> **Status: switched off, being redone.** The risk score is trained on labels
+> derived from the same rule-based formula it is meant to improve on, and the
+> data behind it is synthetic: not reliable enough to alert a real customer.
+> So the backend's daily high-risk notifications are off by default
+> (`ml.risk-notifications.enabled`) and the dashboard widgets that used this
+> service are hidden.
+>
+> **The AI that is live in BCM came out of this repository's research.**
+> [`research/contract-terms`](./research/contract-terms/README.md) measured,
+> on blind test sets, whether a small local model can read renewal and notice
+> terms from Italian contracts without the mistakes that move a deadline. The
+> decision rule it chose (rules and model must agree, the model must quote the
+> contract) now runs in the backend with Ollama on BCM's own server: see
+> [ADR 0010](https://github.com/DonatoCorbacioDev/bcm-v2-backend/blob/main/docs/adr/0010-ai-terms-reading-rules-and-model-agree.md).
+> The FastAPI service below is not involved.
 
 For methodology, performance metrics, training data, and limitations of every
 model this service uses, see [MODEL_CARD.md](./MODEL_CARD.md).

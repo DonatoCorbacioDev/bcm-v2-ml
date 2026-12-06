@@ -2,7 +2,7 @@
 
 Can a local language model read **renewal and notice terms** from Italian contracts better than BCM's rules, without the mistakes that cost money? This folder answers that with measurements before any of it reaches the product.
 
-**Status:** research only. Nothing here is used by the BCM application, and nothing is deployed.
+**Status:** the code here is research only and is not deployed. Its result is: the decision rule measured here (rules and model must agree, the model must quote the contract) runs in BCM since 01/12/2026, rewritten in the backend ([ADR 0010](https://github.com/DonatoCorbacioDev/bcm-v2-backend/blob/main/docs/adr/0010-ai-terms-reading-rules-and-model-agree.md)).
 
 ## Layout
 
