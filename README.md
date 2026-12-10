@@ -23,6 +23,23 @@ by the Spring Boot backend.
 For methodology, performance metrics, training data, and limitations of every
 model this service uses, see [MODEL_CARD.md](./MODEL_CARD.md).
 
+## From research to production
+
+```mermaid
+flowchart LR
+    src["Public Italian contracts<br/>fetched, text extracted"] --> anon["Anonymized<br/>kept off Git"]
+    anon --> labels["Labelled by hand<br/>29 contracts: 11 dev, 8 + 10 blind"]
+    labels --> dev["Dev set<br/>rules, models, guards tuned"]
+    dev --> blind{"Blind sets<br/>0 critical errors?"}
+    blind -->|no| dev
+    blind -->|yes| adr["Decision written down<br/>ADR 0010"]
+    adr --> java["Same rule in the backend<br/>ContractTermsGuards, Java"]
+    java --> live["Live in BCM<br/>user confirms every value"]
+    live -->|a live case the guards miss| dev
+```
+
+The Python pipeline in `research/contract-terms/pipeline` and the backend's Java guards are kept equal on purpose: a change is made in both, measured here on the labelled contracts with the same model answers, and only then shipped. The last loop of this kind was the live test of December 2026: two guards fixed, identical counts before and after.
+
 ## Architecture
 
 BCM is composed of 4 repositories:
