@@ -4,7 +4,8 @@ A "found" answer survives only if:
 - its quote is really in the contract (spaces and line breaks of PDF text do
   not count); otherwise it is invented;
 - the number it proposes is in its quote, in digits or in words ("novanta");
-- a date's day, month and year are in its quote.
+- a date's day, month and year are in its quote: in digits, or written as
+  Italian contracts do ("31 gennaio 2027").
 What fails is turned into an abstention, and the reason is kept.
 
 Values are compared in one canonical form: "1 anni" equals "12 mesi"; months
@@ -25,6 +26,16 @@ _WORDS = {
     "ventiquattro": 24, "trenta": 30, "trentasei": 36, "quarantacinque": 45, "sessanta": 60, "novanta": 90,
     "centoventi": 120, "centottanta": 180, "anno": 1, "annuale": 1, "annuali": 1,
 }
+
+
+_MONTHS = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre",
+           "ottobre", "novembre", "dicembre"]
+
+
+def _date_in_words(year: str, month: str, day: str, quote: str) -> bool:
+    """The whole date written out in the quote, in this order: "1 febbraio 2026", "1° febbraio 2026"."""
+    name = _MONTHS[int(month) - 1]
+    return re.search(rf"\b0?{int(day)}\s*[°º]?\s+{name}\s+{year}\b", quote, re.I) is not None
 
 
 def squash(text: str) -> str:
@@ -86,7 +97,8 @@ def check(f: Field, answer: dict, pages: list[str]) -> Checked:
     if f in (Field.START_DATE, Field.END_DATE):
         year, month, day = value.split("-")
         digits = set(re.findall(r"\d+", quote))
-        if not {year, month, day} <= digits | {month.lstrip("0"), day.lstrip("0")}:
+        in_digits = {year, month, day} <= digits | {month.lstrip("0"), day.lstrip("0")}
+        if not in_digits and not _date_in_words(year, month, day, quote):
             return Checked(None, "value not in quote")
     return Checked(value, "ok")
 

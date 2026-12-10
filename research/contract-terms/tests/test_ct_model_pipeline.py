@@ -139,6 +139,27 @@ class TestGuardsAndAgreement:
         one = ["Si rinnoverà tacitamente per successivi periodi di trentasei mesi ciascuno."]
         assert conflicting_fields(one) == {}
 
+    def test_a_heading_with_disdetta_does_not_turn_the_renewal_length_into_a_second_notice(self) -> None:
+        from pipeline.conflicts import conflicting_fields
+
+        # As a PDF's text joins them: the heading runs into the clause (live test, 09/12/2026).
+        pages = ["3 - Rinnovo tacito e disdetta Alla scadenza il contratto si rinnova tacitamente per periodi di "
+                 "12 mesi, salvo disdetta inviata da una delle parti con un preavviso di almeno 90 giorni."]
+        assert conflicting_fields(pages) == {}
+        two = ["Salvo disdetta con preavviso di 30 giorni. Per il servizio B, disdetta con preavviso di 60 giorni."]
+        assert set(conflicting_fields(two)) == {Field.NOTICE_DAYS}
+
+    def test_a_date_written_in_words_is_in_its_quote_but_only_as_a_whole_date(self) -> None:
+        from pipeline.verify import check
+
+        pages = ["Il contratto decorre dal 1 febbraio 2026 e scade il 31 gennaio 2027."]
+        quote = "decorre dal 1 febbraio 2026 e scade il 31 gennaio 2027"
+        assert check(Field.START_DATE, found("2026-02-01", None, quote), pages).value == "2026-02-01"
+        assert check(Field.END_DATE, found("2027-01-31", None, quote), pages).value == "2027-01-31"
+        # Parts taken from two dates are not a date the contract states.
+        assert check(Field.END_DATE, found("2027-02-01", None, quote), pages).value is None
+        assert check(Field.END_DATE, found("2027-01-30", None, quote), pages).value is None
+
     def test_agreement_keeps_only_what_rules_and_model_both_say(self) -> None:
         from pipeline.system import combine
 

@@ -47,10 +47,12 @@ def wrong_clause(f: Field, quote: str, pages: list[str] | None = None) -> bool:
     return bool(_NOT_A_RENEWAL_NOTICE.search(text))
 
 
-def _values(pattern: re.Pattern[str], text: str) -> set[str]:
+def _values(pattern: re.Pattern[str], text: str, skip: list[tuple[int, int]] | None = None) -> set[str]:
     out = set()
-    for numbers, unit in pattern.findall(text):
-        unit = unit.lower()
+    for m in pattern.finditer(text):
+        if skip and any(m.start(1) < end and start < m.end(1) for start, end in skip):
+            continue
+        numbers, unit = m.group(1), m.group(2).lower()
         for word in re.findall(_WORD, re.sub(r"\(\w+\)", " ", numbers), re.I):
             for n in numbers_in(word):
                 out.add(f"{n * 12} mesi" if unit.startswith("ann") else f"{n} {unit}")
@@ -61,5 +63,9 @@ def conflicting_fields(pages: list[str]) -> dict[Field, set[str]]:
     """Fields for which the text states more than one value, with the values seen."""
     text = re.sub(r"\s+", " ", " ".join(pages))
     periods = _values(_PERIOD, text) | ({"tempo indeterminato"} if _OPEN_ENDED.search(text) else set())
-    found = {Field.NOTICE_DAYS: _values(_NOTICE, text), Field.RENEWAL_MONTHS: periods}
+    # A number the renewal rule reads as the renewal's length is not a notice, even after a
+    # "disdetta": a heading such as "Rinnovo tacito e disdetta" runs into "si rinnova per
+    # periodi di 12 mesi" in a PDF's text (found in the live test, 09/12/2026).
+    renewal_lengths = [m.span(1) for m in _PERIOD.finditer(text)]
+    found = {Field.NOTICE_DAYS: _values(_NOTICE, text, renewal_lengths), Field.RENEWAL_MONTHS: periods}
     return {f: values for f, values in found.items() if len(values) > 1}

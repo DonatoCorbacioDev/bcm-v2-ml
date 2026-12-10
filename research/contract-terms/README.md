@@ -86,6 +86,18 @@ differences are found / not found, not different values, so the agreement keeps 
 single-run numbers above and in the notebooks are best read as ranges. The fixes were written
 looking at seen documents: a third blind set is needed before claiming the error rate again.
 
+**Two guard fixes from the live test (09/12/2026).** A test contract written for the live app
+showed its notice and its dates found by both rules and model, then dropped by two guards: a
+heading "Rinnovo tacito e disdetta" ran into "si rinnova per periodi di 12 mesi", so the
+conflict guard read the renewal's 12 months as a second notice; and the date guard wanted the
+month in digits, so "1 febbraio 2026" never passed. Now a number the renewal rule reads as the
+renewal's length is not counted as a notice, and a date passes when the whole date is written
+out in the quote (day, month name, year, in that order). Measured on the same model answers for
+all 29 labelled documents, before and after: rules, model and agreement give identical counts
+on dev, blind and blind2 (no new term, no new error), and
+on the test contract all five terms are kept. The backend's `ContractTermsGuards` has the same
+two fixes.
+
 ## Privacy
 
 Real contracts will be needed to measure what matters. They are handled as a client's would be:
