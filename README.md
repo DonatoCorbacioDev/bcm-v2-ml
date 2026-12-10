@@ -38,7 +38,7 @@ flowchart LR
     live -->|a live case the guards miss| dev
 ```
 
-The Python pipeline in `research/contract-terms/pipeline` and the backend's Java guards are kept equal on purpose: a change is made in both, measured here on the labelled contracts with the same model answers, and only then shipped. The last loop of this kind was the live test of December 2026: two guards fixed, identical counts before and after.
+The Python pipeline in `research/contract-terms/pipeline` and the backend's Java guards are kept equal on purpose: a change is made in both, measured here on the labelled contracts with the same model answers, and only then shipped. The last loop of this kind was the live test of December 2026: two guards fixed, identical counts before and after. Once a blind set has been used to choose or fix something it is no longer blind: after these changes a new, never-used set is needed before claiming an error rate.
 
 ## Architecture
 
