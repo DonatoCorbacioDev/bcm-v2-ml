@@ -196,3 +196,41 @@ def test_claims_normalize_uuid_text_to_lowercase(monkeypatch, keypair):
     claims = verify_internal_claims(org_id=None, manager_id=None, x_internal_claims=token)
 
     assert (claims.org_id, claims.manager_id) == (uid(171), uid(42))
+
+
+# ── The reason a caller reads in the 401 ─────────────────────────────────────
+
+from app.security import _uuid_claim
+from app.services.scope import require_org
+
+
+def test_api_key_refusal_says_why(monkeypatch):
+    monkeypatch.setattr(settings, "INTERNAL_API_KEY", "expected-test-key")
+    with pytest.raises(HTTPException) as exc:
+        verify_internal_api_key(x_internal_api_key="wrong-test-key")
+    assert exc.value.detail == "Invalid or missing internal API key"
+
+
+def test_missing_claims_refusal_says_why(monkeypatch, keypair):
+    monkeypatch.setattr(settings, "INTERNAL_CLAIMS_PUBLIC_KEY", keypair[1])
+    with pytest.raises(HTTPException) as exc:
+        verify_internal_claims(org_id=None, manager_id=None, x_internal_claims=None)
+    assert exc.value.detail == "Missing internal claims"
+
+
+def test_bad_signature_refusal_says_why(monkeypatch, keypair):
+    monkeypatch.setattr(settings, "INTERNAL_CLAIMS_PUBLIC_KEY", keypair[1])
+    with pytest.raises(HTTPException) as exc:
+        verify_internal_claims(org_id=None, manager_id=None, x_internal_claims="not-a-token")
+    assert exc.value.detail == "Invalid internal claims"
+
+
+def test_a_claim_that_is_not_text_is_refused_with_its_reason():
+    with pytest.raises(ValueError, match="^claim is not a string$"):
+        _uuid_claim(7)
+
+
+def test_no_organization_is_refused_with_its_reason():
+    with pytest.raises(ValueError, match="^org_id is required: every query is scoped to one organization$"):
+        require_org(None)
+    assert require_org(uid(1)) == uid(1)

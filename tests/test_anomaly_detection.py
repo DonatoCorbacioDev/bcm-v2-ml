@@ -137,3 +137,95 @@ class TestComputeAnomalies:
         with pytest.raises(ValueError):
             compute_anomalies(db, org_id=None)
         db.execute.assert_not_called()
+
+
+# ── Exact limits and model inputs ─────────────────────────────────────────────
+
+from unittest.mock import patch
+
+import numpy as np
+
+from tests import tenant_db as t
+
+
+@pytest.mark.parametrize("score, level", [(-0.2001, "HIGH"), (-0.2, "MEDIUM"), (-0.0501, "MEDIUM"), (-0.05, "LOW")])
+def test_severity_limits_belong_to_the_milder_level(score, level):
+    assert _severity(score) == level
+
+
+def test_five_records_are_already_enough():
+    rows = [_row(uid(i), uid(50), 1, 2024, 100.0) for i in range(4)] + [_row(uid(9), uid(50), 1, 2024, 90000.0)]
+    assert compute_anomalies(_make_db(rows), org_id=uid(1)) != []
+
+
+class _FakeForest:
+    """Records what the service feeds the model and flags the rows it is told to."""
+    def __init__(self, **kwargs):
+        self.kwargs = kwargs
+        _FakeForest.last = self
+
+    def fit(self, X):
+        self.X = X
+
+    def predict(self, X):
+        return np.array([-1 if s < 0 else 1 for s in _FakeForest.scores])
+
+    def decision_function(self, X):
+        return np.array(_FakeForest.scores)
+
+
+@patch("app.services.anomaly_detection.IsolationForest", _FakeForest)
+def test_model_settings_features_and_output_fields():
+    rows = [
+        _row(uid(1), uid(50), 3, 2024, 100.0, "Alfa"),
+        _row(uid(2), uid(50), 6, 2024, None, "Alfa"),
+        _row(uid(3), uid(51), 9, 2024, 250.0, "Beta"),
+        _row(uid(4), uid(51), 12, 2024, 100.0, "Beta"),
+        _row(uid(5), uid(51), 1, 2025, 100.0, "Beta"),
+    ]
+    _FakeForest.scores = [0.1, -0.3, -0.1, 0.2, 0.3]
+
+    result = compute_anomalies(_make_db(rows), org_id=uid(1))
+
+    assert _FakeForest.last.kwargs == {"contamination": 0.1, "random_state": 42, "n_jobs": -1}
+    months = np.array([3, 6, 9, 12, 1], dtype=float)
+    expected = np.column_stack([
+        [100.0, 0.0, 250.0, 100.0, 100.0],
+        np.sin(2 * np.pi * months / 12),
+        np.cos(2 * np.pi * months / 12),
+    ])
+    np.testing.assert_allclose(_FakeForest.last.X, expected)
+    assert result == [
+        {"financialValueId": uid(2), "contractId": uid(50), "customerName": "Alfa", "month": 6,
+         "year": 2024, "financialAmount": 0.0, "anomalyScore": -0.3, "severity": "HIGH"},
+        {"financialValueId": uid(3), "contractId": uid(51), "customerName": "Beta", "month": 9,
+         "year": 2024, "financialAmount": 250.0, "anomalyScore": -0.1, "severity": "MEDIUM"},
+    ]
+
+
+# ── On a real database: whose records are read ───────────────────────────────
+
+@patch("app.services.anomaly_detection.IsolationForest", _FakeForest)
+def test_anomalies_read_only_the_organization_and_name_the_counterparty():
+    db = t.new_session()
+    alfa = t.counterparty(db, 1, "Alfa", t.ORG_A)
+    gamma = t.counterparty(db, 3, "Gamma", t.ORG_B)
+    a1 = t.contract(db, 1, t.ORG_A, t.MGR_1, alfa)
+    a2 = t.contract(db, 2, t.ORG_A, t.MGR_2, alfa)
+    b1 = t.contract(db, 3, t.ORG_B, t.MGR_1, gamma)
+    for n in range(5):
+        t.value(db, n, a1, t.ORG_A, 2024, n + 1, 100.0 + n)
+    t.value(db, 5, a2, t.ORG_A, 2024, 6, 105.0)
+    for n in range(6, 12):
+        t.value(db, n, b1, t.ORG_B, 2024, n - 5, 9999.0)
+    db.commit()
+    _FakeForest.scores = [-0.1] * 6          # flag every row the query returned
+
+    result = compute_anomalies(db, org_id=t.ORG_A)
+    assert sorted((r["financialValueId"], r["customerName"], r["financialAmount"]) for r in result) == [
+        (uid(300 + n), "Alfa", 100.0 + n) for n in range(6)
+    ]
+
+    _FakeForest.scores = [-0.1] * 5
+    result = compute_anomalies(db, org_id=t.ORG_A, manager_id=t.MGR_1)
+    assert sorted(r["financialValueId"] for r in result) == [uid(300 + n) for n in range(5)]

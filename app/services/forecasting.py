@@ -108,11 +108,9 @@ def compute_forecast(
         .sum()
         .reset_index()
         .sort_values(["year", "month"])
-        .reset_index(drop=True)
     )
-    monthly["date"] = pd.to_datetime(
-        {"year": monthly["year"], "month": monthly["month"], "day": 1}
-    )
+    # The first of each month, as Prophet's monthly ("MS") steps expect.
+    monthly["date"] = pd.to_datetime(monthly["year"] * 100 + monthly["month"], format="%Y%m")
 
     historical = [
         {"month": row["date"].strftime("%Y-%m"), "amount": round(float(row["amount"]), 2)}

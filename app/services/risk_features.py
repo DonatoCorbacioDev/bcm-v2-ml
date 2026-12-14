@@ -57,7 +57,7 @@ def build_org_stats(contracts: list, contract_totals: dict) -> dict:
         org_amounts.setdefault(c.organization_id, []).append(contract_totals.get(c.id, 0.0))
     stats = {}
     for org_id, amounts in org_amounts.items():
-        arr = np.array(amounts, dtype=float)
+        arr = np.array([float(a) for a in amounts])
         std = float(np.std(arr, ddof=1)) if len(arr) > 1 else 1.0
         stats[org_id] = (float(np.mean(arr)), std if std > 0 else 1.0)
     return stats

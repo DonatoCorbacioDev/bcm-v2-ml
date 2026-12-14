@@ -1,0 +1,20 @@
+# Mutation testing (mutmut), launched by hand:
+#   mutmut run      then   mutmut results   /   mutmut show <name>
+# It needs the same environment as the tests (DB_URL, CORS_ORIGINS; see ci.yml).
+# Scope: the service's access checks and the numbers it returns.
+[tool.pytest.ini_options]
+# pytest's defaults plus mutmut's working copy, which holds a second set of tests.
+norecursedirs = ["*.egg", ".*", "_darcs", "build", "CVS", "dist", "node_modules", "venv", "{arch}", "mutants"]
+
+[tool.mutmut]
+source_paths = ["app/"]
+only_mutate = [
+    "app/security.py",
+    "app/services/scope.py",
+    "app/services/risk_scoring.py",
+    "app/services/risk_features.py",
+    "app/services/forecasting.py",
+    "app/services/anomaly_detection.py",
+]
+pytest_add_cli_args_test_selection = ["tests/"]
+also_copy = ["model/", "data/", "scripts/"]

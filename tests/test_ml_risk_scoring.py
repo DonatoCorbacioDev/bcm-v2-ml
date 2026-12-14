@@ -352,3 +352,31 @@ class TestComputeMlRiskScores:
             ml_risk_scoring.compute_ml_risk_scores(db, org_id=uid(1), manager_id=uid(42))
         db.query.return_value.filter.assert_called_once()
         db.query.return_value.filter.return_value.filter.assert_called_once()
+
+
+# ── build_org_stats / build_feature_row: exact values ────────────────────────
+
+from datetime import date as _date
+from types import SimpleNamespace
+
+from app.services.risk_features import build_feature_row, build_org_stats
+
+
+def test_org_stats_count_a_contract_without_amounts_as_zero():
+    contracts = [SimpleNamespace(id="c1", organization_id="o"), SimpleNamespace(id="c2", organization_id="o")]
+    mean, std = build_org_stats(contracts, {"c1": 0.5})["o"]
+    assert mean == 0.25
+    assert std == pytest.approx(0.353553, abs=1e-6)   # sample std, kept even below 1
+
+
+def test_org_stats_of_a_single_contract_use_a_spread_of_one():
+    # Without computing a sample spread of one value first (numpy would warn: no degrees of freedom).
+    import warnings
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")
+        assert build_org_stats([SimpleNamespace(id="c1", organization_id="o")], {"c1": 7.0}) == {"o": (7.0, 1.0)}
+
+
+def test_feature_row_counts_days_from_the_given_day():
+    row = build_feature_row(_date(2020, 1, 31), "ACTIVE", 0.0, 0, 0.0, None, {}, today=_date(2020, 1, 1))
+    assert row[0] == 30.0

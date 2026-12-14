@@ -289,3 +289,77 @@ def test_compute_risk_scores_manager_id_narrows_the_organization():
     contracts_q.filter.return_value.filter.assert_called_once()
     fv_q.filter.assert_called_once()
     fv_q.filter.return_value.filter.assert_called_once()
+
+
+# ── Exact limits ──────────────────────────────────────────────────────────────
+
+@pytest.mark.parametrize("days, expected", [
+    (-1, (1.0, ["EXPIRED"])),
+    (0, (0.8, ["EXPIRING_SOON"])),      # ends today: not expired yet
+    (29, (0.8, ["EXPIRING_SOON"])),
+    (30, (0.5, [])),
+    (89, (0.5, [])),
+    (90, (0.3, [])),
+    (179, (0.3, [])),
+    (180, (0.1, [])),
+])
+def test_expiry_score_limits(days, expected):
+    assert _expiry_score(date.today() + timedelta(days=days)) == expected
+
+
+def test_z_score_divides_by_the_spread_and_two_is_not_yet_unusual():
+    assert _z_score(200.0, "org", {"org": (100.0, 50.0)}) == (2.0, [])
+    assert _z_score(201.0, "org", {"org": (100.0, 50.0)}) == (2.02, ["UNUSUAL_VALUE"])
+
+
+# ── On a real database: what is scored, and the exact score ──────────────────
+
+from tests import tenant_db as t
+
+
+@pytest.fixture
+def two_orgs():
+    db = t.new_session()
+    alfa = t.counterparty(db, 1, "Alfa", t.ORG_A)
+    beta = t.counterparty(db, 2, "Beta", t.ORG_A)
+    a1 = t.contract(db, 1, t.ORG_A, t.MGR_1, alfa)
+    a2 = t.contract(db, 2, t.ORG_A, t.MGR_2, beta)
+    t.contract(db, 3, t.ORG_A, t.MGR_1)                 # no counterparty, no amounts
+    b1 = t.contract(db, 4, t.ORG_B, t.MGR_1, alfa)
+    t.value(db, 1, a1, t.ORG_A, 2024, 1, 60.0)
+    t.value(db, 2, a1, t.ORG_A, 2024, 2, 40.0)
+    t.value(db, 3, a2, t.ORG_A, 2024, 1, 300.0)
+    t.value(db, 4, b1, t.ORG_B, 2024, 1, 1_000_000.0)
+    t.value(db, 5, a1, t.ORG_B, 2024, 3, 5000.0)        # a stray row filed under B: not A's money
+    db.commit()
+    return db
+
+
+def test_risk_scores_read_only_the_organization_and_sum_each_contract(two_orgs):
+    # Totals 100, 300, 0: mean 133.33, sample std 152.75.
+    result = compute_risk_scores(two_orgs, org_id=t.ORG_A)
+    assert [(r["contractId"], r["customerName"], r["riskScore"]) for r in result] == [
+        (uid(202), "Beta", 0.2055),
+        (uid(203), None, 0.1764),
+        (uid(201), "Alfa", 0.0891),
+    ]
+
+
+def test_risk_scores_for_a_manager_cover_only_their_contracts_in_the_organization(two_orgs):
+    # MGR_1 also has a contract in organization B; totals 100 and 0: z = +-0.7071.
+    result = compute_risk_scores(two_orgs, org_id=t.ORG_A, manager_id=t.MGR_1)
+    assert sorted((r["contractId"], r["riskScore"]) for r in result) == [
+        (uid(201), 0.1543), (uid(203), 0.1543),
+    ]
+
+
+def test_risk_score_value_part_is_capped_at_three_standard_deviations():
+    db = t.new_session()
+    for n in range(11):
+        t.contract(db, n, t.ORG_A, t.MGR_1)
+    big = t.contract(db, 11, t.ORG_A, t.MGR_1)
+    t.value(db, 1, big, t.ORG_A, 2024, 1, 1200.0)
+    db.commit()
+    # z = 3.175 for the big one: 0.6 * 0.1 + 0.4 * 1.0; the others z = -0.2887.
+    scores = [r["riskScore"] for r in compute_risk_scores(db, org_id=t.ORG_A)]
+    assert scores == [0.46] + [0.0985] * 11

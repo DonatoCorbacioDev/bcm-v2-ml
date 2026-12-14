@@ -53,7 +53,7 @@ def compute_anomalies(db: Session, org_id: str | None, manager_id: str | None = 
             Counterparty.name.label("customer_name"),
         )
         .join(Contract, FinancialValue.contract_id == Contract.id)
-        .join(Counterparty, Contract.counterparty_id == Counterparty.id)
+        .join(Contract.counterparty)
         .where(FinancialValue.organization_id == org_id)
     )
     if manager_id is not None:
@@ -63,8 +63,8 @@ def compute_anomalies(db: Session, org_id: str | None, manager_id: str | None = 
     if len(rows) < _MIN_RECORDS:
         return []
 
-    amounts = np.array([r.financial_amount or 0.0 for r in rows], dtype=float)
-    months = np.array([r.month_value for r in rows], dtype=float)
+    amounts = np.array([float(r.financial_amount or 0.0) for r in rows])
+    months = np.array([float(r.month_value) for r in rows])
     month_sin = np.sin(2 * np.pi * months / 12)
     month_cos = np.cos(2 * np.pi * months / 12)
     X = np.column_stack([amounts, month_sin, month_cos])
