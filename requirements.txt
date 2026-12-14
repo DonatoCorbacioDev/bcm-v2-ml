@@ -8,10 +8,6 @@ pandas==3.0.3
 numpy==2.5.4
 scikit-learn==1.5.2
 imbalanced-learn==0.14.2
-# Used only by scripts/train_risk_model.py (the deployed model is a Random
-# Forest). Pinned like everything here so a rebuild never changes it unseen;
-# moving past 3.2.0 belongs with retraining the model.
-xgboost==3.2.0
 prophet==1.5.0
 joblib==1.6.0
 pydantic-settings==2.14.2

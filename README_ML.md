@@ -160,11 +160,16 @@ python scripts/analyze_anac.py --file path/to/anac_contratti.csv
 
 ## Dependencies
 
-| Library | Version | Purpose |
-|---------|---------|---------|
-| fastapi | 0.111.0 | REST API |
-| prophet | ≥1.1.5 | Time-series forecasting |
-| scikit-learn | 1.5.2 | RandomForest, LogisticRegression, Isolation Forest |
-| xgboost | ≥2.0.0 | Gradient boosting classifier |
-| sqlalchemy | 2.0.31 | DB access |
-| gunicorn | 22.0.0 | Production WSGI server (4 workers) |
+Exact versions are pinned in [`requirements.txt`](./requirements.txt) (the service, the
+only file the image installs) and [`scripts/requirements.txt`](./scripts/requirements.txt)
+(offline tools: seeding and training).
+
+| Library | Where | Purpose |
+|---------|-------|---------|
+| fastapi | service | REST API |
+| prophet | service | Time-series forecasting |
+| scikit-learn | service | RandomForest, LogisticRegression, Isolation Forest |
+| sqlalchemy | service | DB access |
+| gunicorn | service | Production WSGI server |
+| xgboost | scripts | Gradient boosting candidate in `train_risk_model.py` (not the deployed model) |
+| Faker | scripts | Synthetic data in `seed_synthetic_data.py` |

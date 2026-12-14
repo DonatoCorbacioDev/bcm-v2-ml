@@ -1,3 +1,14 @@
-# Extra dependency for scripts/seed_synthetic_data.py only - not needed by the app.
-# Install alongside the main deps: pip install -r requirements.txt -r scripts/requirements.txt
+# Offline tools in scripts/, never needed by the running service (the image
+# installs only ../requirements.txt). Install alongside the main deps:
+#   pip install -r requirements.txt -r scripts/requirements.txt
+# requirements-dev.txt includes this file, so CI tests the scripts too.
+
+# scripts/seed_synthetic_data.py
 Faker==40.32.0
+
+# scripts/train_risk_model.py: XGBoost is one of the candidate models; the
+# deployed model is a Random Forest and does not need it. Kept out of the
+# image on purpose: on Linux it pulls nvidia-nccl-cu12 (~420 MB, NVIDIA
+# proprietary licence) for GPUs the server does not have. Moving past 3.2.0
+# belongs with retraining the model.
+xgboost==3.2.0
