@@ -225,11 +225,30 @@ from inside the `ml` container when no local Python is available.
 ## Testing
 
 ```bash
+export DB_URL=sqlite:///./test.db CORS_ORIGINS=http://localhost:3000   # as in CI
 pytest --cov=app --cov-report=term-missing
 ```
 
-Coverage is ~100%. HTTP calls to Ollama are mocked in tests — no running
+Line coverage is 100%. HTTP calls to Ollama are mocked in tests — no running
 Ollama instance is required for the test suite or CI.
+
+**Tenant isolation is tested on a real database.** [`tests/tenant_db.py`](./tests/tenant_db.py)
+builds an in-memory SQLite database with two organizations, where one manager also has a
+contract in the other one. Forecast, risk scores and anomalies are run against it: an
+organization never reads the other's rows, and a manager only reads their own contracts
+inside their organization.
+
+**Mutation testing** (mutmut, configured in [`pyproject.toml`](./pyproject.toml), run by
+hand, needs the same environment variables as the tests):
+
+```bash
+mutmut run          # then: mutmut results, mutmut show <name>
+```
+
+It covers the access checks (`security.py`, `services/scope.py`) and the numbers the service
+returns (risk scoring and features, forecast, anomalies): 739/739 mutants killed. The first
+run found that turning the organization filter into its opposite broke no test, because
+those tests used a mocked session; the real-database tests above close that gap.
 
 ## License
 
