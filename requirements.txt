@@ -2,7 +2,7 @@ fastapi==0.165.0
 uvicorn[standard]==0.54.0
 sqlalchemy==2.1.9
 pymysql==1.2.4
-cryptography==50.0.2
+cryptography==51.0.1
 PyJWT==2.15.1
 pandas==3.1.2
 numpy==2.5.5
