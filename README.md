@@ -256,4 +256,4 @@ This project is published as a personal portfolio project - see [LICENSE](./LICE
 
 **This project itself is NOT open source.** It is licensed under a **Custom Non-Commercial License**: available for review and educational purposes, but commercial use, redistribution, or SaaS offerings are prohibited without written permission.
 
-For commercial licensing inquiries: donatocorbacio92@gmail.com
+For commercial licensing inquiries: dc@donatocorbacio.dev
