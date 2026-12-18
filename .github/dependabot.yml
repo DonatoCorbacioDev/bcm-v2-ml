@@ -17,6 +17,11 @@ updates:
       # Revisit once this project bumps its own Python version.
       - dependency-name: "xgboost"
         versions: [">=3.3.0"]
+      # model/risk_model.joblib was trained and saved with scikit-learn 1.5.2:
+      # scikit-learn does not support loading a model saved by another version.
+      # Move both together, retraining and checking the model (MODEL_CARD.md).
+      - dependency-name: "scikit-learn"
+        versions: [">=1.6.0"]
 
   # GitHub Actions used in the workflows under .github/workflows/
   - package-ecosystem: "github-actions"
