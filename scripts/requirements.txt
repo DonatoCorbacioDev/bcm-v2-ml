@@ -4,7 +4,7 @@
 # requirements-dev.txt includes this file, so CI tests the scripts too.
 
 # scripts/seed_synthetic_data.py
-Faker==40.69.0
+Faker==40.83.0
 
 # scripts/train_risk_model.py: XGBoost is one of the candidate models; the
 # deployed model is a Random Forest and does not need it. Kept out of the
